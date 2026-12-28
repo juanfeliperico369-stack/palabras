@@ -30,8 +30,8 @@ Continúas **Palabras** (`juanfeliperico369-stack/palabras`), de OneZero · Infi
 
 **Sigue, en este orden**
 1. Lo que reporte el autor al jugar en su celular.
-2. Unir a `main` cuando él lo pida: eso publica la página.
-3. Etiqueta `v1.0.0`: sube los paquetes de computador a Releases.
+2. La página ya está publicada. Cada unión a `main` la actualiza.
+3. Etiqueta `v1.0.0`, con permiso del autor: sube los paquetes de computador a Releases.
 4. Compras y anuncios reales en la prueba cerrada de Google Play.
 5. Revisión nativa, una lengua a la vez.
 6. AdMob en iPhone (`ios/Palabras/Tienda.swift`, caso `anuncio`).

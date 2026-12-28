@@ -4,7 +4,7 @@
 
 ![Palabras](web/tarjeta.png)
 
-- **Página y juego:** https://juanfeliperico369-stack.github.io/palabras/ (se publica al unir a `main`)
+- **Página y juego:** https://juanfeliperico369-stack.github.io/palabras/
 - **Interfaz:** español, inglés, francés, portugués, italiano, alemán, ruso, japonés, chino e hindi. **Para aprender:** esas y coreano.
 
 ## Armarlo

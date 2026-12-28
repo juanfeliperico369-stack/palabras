@@ -18,6 +18,18 @@ No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea
 | 9 | Tiendas, página y comunidad | Del autor | Cuentas, enlaces, publicación |
 | 10 | Estabilización total | No completado | Un mes sin cierres ni fallas graves |
 
+### Lo que sigue
+| Orden | Paso | Quién | Listo cuando |
+|---|---|---|---|
+| 1 | Jugar en celulares reales y corregir lo que duela | Autor reporta, IA corrige | Nadie se traba en los tres primeros niveles |
+| 2 | Versión `v1.0.0` en Releases con los paquetes de computador y el APK | IA, con permiso | El botón de descargas entrega archivos |
+| 3 | Nombre, enlace de donación y precio | Autor | `PREGUNTAS.md` contestado |
+| 4 | Cuenta de Google Play, productos y AdMob; prueba cerrada con 12 personas por 14 días | Autor abre, IA conecta | Una compra y un anuncio de prueba correctos |
+| 5 | Lectura nativa, una lengua por vez | Personas nativas | Cada lengua tiene quien responde por ella |
+| 6 | Steam e itch.io; después App Store y las demás | Autor abre, IA prepara | Una tienda estable antes de la otra |
+| 7 | Un mes sin fallas graves | Todos | Fase 10 cerrada |
+| 8 | Entrega 1: lenguas de aquí | Con sus hablantes | Historia y léxico aprobados por ellos |
+
 ## 2. Lo que pidió el autor
 | Pedido | Estado | Dónde |
 |---|---|---|
@@ -34,7 +46,7 @@ No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea
 | Donaciones | Del autor | Falta el enlace en `datos/enlaces.json` |
 | Abrir todo por 5 USD y piezas baratas | Completado | Faltan los productos en las tiendas |
 | Todo se consigue jugando | Completado | `BIBLIA.md` |
-| Web gratis, abierta y con descargas | En proceso | Lista; se publica al unir a `main` |
+| Web gratis, abierta y con descargas | En proceso | Publicada el 28 de diciembre; faltan las descargas en Releases |
 | Edición completa para PC y tiendas de pago | Completado | `dist/completo.html` y paquetes |
 | Sin internet y con partida propia | Completado | Archivo para guardar y traer |
 | Mundo libre sin fin y con coherencia | Completado | Semilla, nivel y repaso |
