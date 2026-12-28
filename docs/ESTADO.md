@@ -4,12 +4,14 @@
 | Qué | Resultado |
 |---|---|
 | Textos completos y tableros posibles en las once lenguas | 14 pruebas de 14 |
-| Recorridos en navegador: dos niveles completos y todas las pantallas | Sin errores en 11 combinaciones de lengua y tamaño, de 360 × 640 a 1280 × 800 |
+| Recorridos en navegador: dos niveles completos y todas las pantallas | Sin errores en 13 combinaciones de lengua y tamaño, de 360 × 640 a 1280 × 800 |
 | Android normal y completo, APK y AAB | Compilan y quedan firmados |
 | Computador | Abre en Windows, Mac (Apple Silicon) y Linux de verdad |
+| iPhone | Las dos ediciones compilan; la gratuita abre en el simulador |
 | Página oficial | Celular y computador, sin desbordes |
 
 ## Sin comprobar
+- Las apps de Android instaladas: compilan y tienen firma válida, pero no se han abierto en un equipo.
 - Celulares reales: rendimiento, voz, micrófono, gestos y vibración.
 - Compras y anuncios verdaderos. Hacen falta las cuentas.
 - Lectura de los textos por personas nativas.
