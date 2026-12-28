@@ -1,0 +1,20 @@
+PALABRAS
+
+Windows   Abre "Palabras.exe". Si aparece SmartScreen: "Más información" > "Ejecutar de todas formas" (el programa aún no lleva firma de editor).
+Linux     Abre "palabras". Si no arranca: chmod +x palabras
+Mac       La app aún no está firmada por Apple. Mueve "Palabras.app" a Aplicaciones y, en Terminal:
+          xattr -cr "/Applications/Palabras.app"
+          Si aún dice que está dañada: codesign --force --deep -s - "/Applications/Palabras.app"
+
+F11 o Alt+Enter: pantalla completa. Funciona sin internet y tu partida se queda en tu equipo.
+
+---
+Windows   Open "Palabras.exe". If SmartScreen appears: "More info" > "Run anyway" (not publisher-signed yet).
+Linux     Open "palabras". If it won't start: chmod +x palabras
+Mac       Not signed by Apple yet. Move "Palabras.app" to Applications, then in Terminal:
+          xattr -cr "/Applications/Palabras.app"
+          If it still says damaged: codesign --force --deep -s - "/Applications/Palabras.app"
+
+F11 or Alt+Enter: full screen. Works offline; your save stays on your computer.
+
+Electron (licencia MIT) y Chromium: ver LICENSE y LICENSES.chromium.html.

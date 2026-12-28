@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#14201b"><title>Palabras</title>
+<meta name="description" content="Un viaje por las palabras que no se dejan traducir. Arma palabras, aprende once lenguas de verdad y descubre qué quería decir la abuela de Nilo. Gratis y sin cuenta.">
+<link rel="canonical" href="__WEB__"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Palabras"><meta property="og:description" content="Un viaje por las palabras que no se dejan traducir."><meta property="og:url" content="__WEB__"><meta property="og:image" content="__WEB__tarjeta.png"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Alfa;src:url(letras/alfa.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bitter;font-weight:100 900;src:url(letras/bitter.woff2) format("woff2");font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Bitter;font-weight:100 900;src:url(letras/bitter-cir.woff2) format("woff2");font-display:swap;unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}
+@font-face{font-family:Bitter;font-weight:100 900;src:url(letras/bitter-ext.woff2) format("woff2");font-display:swap;unicode-range:U+100-130,U+132-151,U+154-2BA,U+1E00-1E9F,U+1EF2-1EFF}
+*{box-sizing:border-box;margin:0}
+:root{--t:#14201b;--p:#fff3d1;--x:#d8361f}
+html{background:var(--t);color:var(--t);font:500 1.0625rem/1.5 Bitter,"Noto Sans","Hiragino Sans","PingFang SC",sans-serif;scroll-behavior:smooth}
+a{color:inherit}:focus-visible{outline:4px solid #ffc93c;outline-offset:3px}
+h1,h2,.bot{font-family:Alfa,Bitter,"Noto Sans","Hiragino Sans","PingFang SC",sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+:lang(ru) h2,:lang(ru) .bot,:lang(hi) h2,:lang(ja) h2,:lang(zh) h2,:lang(hi) .bot,:lang(ja) .bot,:lang(zh) .bot{font-family:Bitter,"Noto Sans","Hiragino Sans","PingFang SC",sans-serif;font-weight:900}
+.hoja{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:max(14px,env(safe-area-inset-top)) 14px 14px;max-width:1500px;margin:auto}
+.v{position:relative;grid-column:span 6;overflow:hidden;background:var(--p);min-width:0}
+.v>img.f{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.heroe{min-height:min(92svh,820px);display:flex;flex-direction:column;justify-content:space-between;gap:1rem;isolation:isolate}
+.heroe>img.f{z-index:-1;object-position:30% 50%}
+.idi{align-self:flex-end;margin:14px;background:var(--p);font:700 1rem Bitter,sans-serif;color:inherit;border:0;padding:.6rem .8rem;min-height:44px;max-width:60vw}
+h1{padding:0 4vw;font-size:min(10.2vw,9.2rem);display:flex;gap:.05em;margin-top:-.2em}
+h1 span{background:var(--t);color:var(--p);padding:.12em .09em .04em;transform:rotate(-2deg)}h1 span:nth-child(3n+2){background:var(--x);color:#fff;transform:rotate(2deg) translateY(.04em)}h1 span:nth-child(3n){background:var(--p);color:var(--t);transform:rotate(1deg) translateY(-.05em)}
+.pie{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+.caja{background:var(--p);padding:1.1rem 1.25rem 1.25rem;max-width:32rem;margin:0 0 14px 14px;display:grid;gap:.9rem;justify-items:start}
+.caja p{font-size:1.3rem;line-height:1.3;font-weight:700}
+.quien{width:min(38vw,330px);height:auto;margin:0 3vw 0 0;flex:none;align-self:flex-end;display:block}
+.bot{display:inline-block;background:var(--x);color:#fff;text-decoration:none;font-size:1.3rem;padding:.75em 1.1em .65em;min-height:48px}.bot:hover{background:var(--t)}.bot.s{background:var(--t);font-size:1rem}.bot.s:hover{background:var(--x)}
+.cuento{padding:clamp(1.5rem,5vw,4rem);display:grid;gap:clamp(1rem,4vw,3rem);align-items:center;grid-template-columns:minmax(0,1fr) minmax(90px,230px)}
+.cuento p{font-size:clamp(1.25rem,2.5vw,1.95rem);line-height:1.4;max-width:34em;text-wrap:pretty}.cuento img{width:100%;height:auto}
+.c{height:clamp(300px,34vw,470px)}.c .r{position:absolute;inset-inline-start:0;bottom:0;background:var(--p);padding:.75rem 1.1rem .85rem;max-width:88%}
+.c h2{font-size:clamp(1.5rem,2.6vw,2.2rem)}.c .r p{line-height:1.35}
+@media (min-width:720px){.c{grid-column:span 3}.c.l{grid-column:span 4}.c.k{grid-column:span 2}}
+.fin{padding:clamp(1.5rem,5vw,4rem);display:grid;gap:2rem 3rem}
+.fin h2{font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.6rem}.fin p{max-width:38em}.fin p+p{margin-top:.6rem}
+@media (min-width:900px){.fin{grid-template-columns:1fr 1fr}}
+.filas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+footer{color:var(--p);padding:1.5rem 14px calc(2.5rem + env(safe-area-inset-bottom));max-width:1500px;margin:auto;font-size:.95rem;display:flex;flex-wrap:wrap;gap:.4rem 1.5rem}footer a{padding:.6rem 0}
+@media (max-width:560px){.cuento{grid-template-columns:1fr}.cuento img{width:150px;justify-self:end;margin-top:-1rem}.pie{flex-direction:column;align-items:stretch}.quien{width:46vw;margin:0 auto -1rem 45%;order:-1}.caja{margin:0;max-width:none}.heroe>img.f{object-position:24% 50%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="hoja">
+<section class="v heroe"><img class="f" src="arte/ciudad-0.webp" alt=""><select class="idi" aria-label="Idioma"></select><h1 aria-label="Palabras"></h1><div class="pie"><div class="caja"><p data-t="lema">Un viaje por las palabras que no se dejan traducir</p><a class="bot" href="jugar/" data-t="empezar">Empezar el viaje</a></div><img class="quien" src="arte/nilo.webp" width="600" height="600" alt="Nilo"></div></section>
+<section class="v cuento"><p id="cuento"></p><img src="arte/errata.webp" width="500" height="500" alt="Errata"></section>
+<div id="ciudades" style="display:contents"></div>
+<section class="v fin"><div><h2 data-t="cuaderno"></h2><p data-t="nadarepaso"></p><p data-t="privacidad1"></p><p data-t="partida2"></p></div><div id="baja"><h2 data-t="descargar"></h2><p data-t="gratis"></p><div class="filas"><a class="bot s" id="desc" href="#">Windows · Mac · Linux</a></div><div id="tiendas"></div></div><div id="dona" hidden><h2 data-t="donar"></h2><p data-t="donar2"></p><div class="filas"><a class="bot s" href="#" data-t="donar"></a></div></div></section>
+</main>
+<footer><span data-t="creditos1"></span><a href="privacidad.html" data-t="privacidad">Privacidad</a></footer>
+<script type="application/json" id="datos">__DATOS__</script>
+<script>
+const D = JSON.parse(document.getElementById('datos').textContent), $ = (s) => document.querySelector(s), nuevo = (t, x, c) => { const e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e; };
+for (const c of 'PALABRAS') $('h1').append(nuevo('span', c)); for (const e of $('h1').children) e.setAttribute('aria-hidden', 'true');
+const sel = $('.idi'); for (const l in D.lenguas) { const o = nuevo('option', D.lenguas[l]); o.value = l; sel.append(o); }
+const formas = ['l', 'k', '', '', 'k', 'l', 'l', 'k', '', ''];
+function pinta(l) {
+  const T = D.textos[l]; document.documentElement.lang = l; sel.value = l; for (const e of document.querySelectorAll('[data-t]')) e.textContent = T.ui[e.dataset.t]; $('#cuento').textContent = T.cuento;
+  $('#ciudades').replaceChildren(...T.ciudades.map((c, i) => { const v = nuevo('section', '', 'v c ' + formas[i]), f = nuevo('img', '', 'f'), r = nuevo('div', '', 'r'); f.src = `arte/ciudad-${i}.webp`; f.alt = ''; f.loading = 'lazy'; r.append(nuevo('h2', c[0]), nuevo('p', c[1] + ' · ' + c[2])); v.append(f, r); return v; }));
+}
+$('#desc').href = D.enlaces.descargas; const ts = Object.entries(D.enlaces.tiendas).filter((x) => x[1]); if (ts.length) { const f = nuevo('div', '', 'filas'); for (const [n, u] of ts) { const a = nuevo('a', n, 'bot s'); a.href = u; f.append(a); } $('#tiendas').append(f); } if (D.enlaces.donar) { $('#dona').hidden = false; $('#dona a').href = D.enlaces.donar; }
+const pide = new URLSearchParams(location.search).get('l'), quiero = [pide, ...navigator.languages].map((x) => (x || '').slice(0, 2)).find((x) => D.textos[x]) || 'es'; pinta(quiero); sel.onchange = () => pinta(sel.value);
+</script>
+</body>
+</html>

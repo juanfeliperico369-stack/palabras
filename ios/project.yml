@@ -1,0 +1,48 @@
+# Palabras para iPhone y iPad. npm run construir && brew install xcodegen && cd ios && xcodegen
+# La edición gratuita usa dist/normal.html y la de pago dist/completo.html (se copian como index.html al compilar).
+name: Palabras
+options:
+  bundleIdPrefix: com.onezero
+  deploymentTarget: { iOS: "15.0" }
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "10000"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    DEVELOPMENT_TEAM: ""
+targetTemplates:
+  App:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources: [Palabras]
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    info:
+      path: "${target_name}.plist"
+      properties:
+        CFBundleDisplayName: Palabras
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        LSApplicationCategoryType: public.app-category.word-games
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: { UIColorName: Fondo }
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: false }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+targets:
+  Palabras:
+    templates: [App]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.onezero.palabras } }
+    postBuildScripts:
+      - { name: Juego, basedOnDependencyAnalysis: false, script: 'cp "$SRCROOT/../dist/normal.html" "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/index.html"' }
+  PalabrasCompleto:
+    templates: [App]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: com.onezero.palabras.completo } }
+    postBuildScripts:
+      - { name: Juego, basedOnDependencyAnalysis: false, script: 'cp "$SRCROOT/../dist/completo.html" "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/index.html"' }

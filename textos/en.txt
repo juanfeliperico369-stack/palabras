@@ -1,0 +1,378 @@
+# ui
+lema=A journey through the words that refuse to be translated
+empezar=Start the journey
+seguir=Keep travelling
+hablo=I speak
+aprendo=I want to learn
+propia=It’s my own language: I want to know it better
+facil=Show how letters sound
+libre=Open world
+libre2=Endless trips to any city you like
+postal=Postcard of the day
+postal2=One a day, the same for everyone
+postalya=You’ve solved it. A new one arrives tomorrow.
+cuaderno=Notebook
+baul=Trunk
+ajustes=Settings
+general=The ten cities
+nivel=Level {n}
+oficio=Craft
+rango0=Apprentice
+rango1=Journeyman
+rango2=Master
+volver=Back
+continuar=Continue
+listo=Done
+cerrar=Close
+pistaletra=Reveal a letter
+mezclar=Shuffle the letters
+borrar=Delete
+oir=Listen
+despacio=Listen slowly
+sinvoz=This device has no voice for that language. You can install one in your system settings.
+extra=Good word: it doesn’t go here, but it counts
+yaesta=You already have that one
+noes=I don’t know that one
+sinpalabra=Tap a square to see what its word means
+sintipos=Not enough type. You earn it by playing.
+completo=Page set
+aprendidas=Words on this board
+anotadas=They’re in your notebook, ready for review
+parejas=Match each word with its meaning
+oido=Listen and choose
+lee=Read and choose
+escribe=Build the word that means
+frase=Put the sentence in order
+erratas=Errata changed a letter. Which word is misspelled?
+habla=Say it out loud
+hablaya=I said it
+grabar=Say it into the microphone
+escuchando=I’m listening…
+entendi=I heard: {t}
+parecido=Very good
+otravez=Almost. Listen and try again.
+bien=That’s it!
+era=It was {p}
+saltar=Skip
+pagina=Page {n}
+llevas=You take with you
+puesta=Put it on
+puestaya=In use
+lugar=Local word
+cierra=Level {n} complete
+palabras=Words
+delmundo=Of the world
+paginas=Pages
+letras=Letters
+repasar=Review
+porrepasar={n} to review today
+nadarepaso=Nothing to review today. Words come back just before you forget them.
+vacio=The words you find are kept here. Finish your first board.
+buscar=Search for a word
+sabidas={n} learned
+encamino={n} on the way
+nueva=new
+verletras=Tap a letter to hear it
+tinta=Ink
+papel=Paper
+ficha=Type
+tintero=Inkwell
+abrigo=Coat
+sombrero=Hat
+morral=Backpack
+mancha=Errata
+melodia=Melody
+marco=Frame
+fabrica=Original
+gananivel=Waiting for you at level {n}
+porTipos=Get it now for {n} type
+porPlata=Buy for {p}
+tienes=You have {n} type
+todo=Unlock everything
+todo2=No ads and everything open for good: the hundred levels, the hundred pieces and whatever comes next.
+todoya=Everything is unlocked. Thank you.
+restaurar=Restore my purchases
+donar=Support the project
+donar2=The game is free. If it kept you company, you can buy us a coffee.
+gratis=Everything can be earned by playing. Buying only saves you the walk.
+espera=The purchase is pending. It will unlock once the store confirms it.
+sintienda=The store couldn’t be opened. Check your connection.
+idiomas=Languages
+sonido=Sound
+musica=Music
+voz=Voice speed
+texto=Text size
+contraste=High contrast
+legible=Easier-to-read font
+quieto=Less motion
+zurda=Wheel on the left
+barrido=Play with a single button
+barrido2=Options light up one by one. Space, Enter or a tap picks one.
+vibrar=Vibration
+teclas=You can also type on a keyboard or use a gamepad.
+partida=Your game
+partida2=It lives only on this device. Save it to a file to take it elsewhere.
+exportar=Save to a file
+importar=Load from a file
+importado=Game restored
+malarchivo=That file isn’t a Palabras game
+borrartodo=Erase everything and start over
+seguro=Your journey and your notebook will be erased. Are you sure?
+sideseo=Yes, erase
+privacidad=Privacy
+privacidad1=Palabras doesn’t collect your data or ask for an account. Your game stays on your device.
+privacidad2=The microphone is used only when you tap it. Speech recognition is done by your browser or phone, which may send the audio to its own service.
+privacidad3=In the free store version, ads are served by Google, which may use your device’s advertising ID. You can change your choice here.
+anuncioper=Ad permissions
+creditos=Credits
+creditos1=Original story, art, music and code by OneZero · Infinite Tree.
+creditos2=Meanings come from Wiktionary (CC BY-SA 4.0) via kaikki.org, and word frequency from wordfreq (CC BY-SA 4.0). Fonts: Alfa Slab One, Bitter and Atkinson Hyperlegible (OFL).
+pausa=One moment
+pausa2=From the same house
+descargar=Download for computer
+tiendas=Get it from your store
+salto=Go to this level
+todoabierto=Everything is open here. Your story is at level {n}.
+compartir=Share
+compartido=Copied
+postalres=Palabras · postcard for {f} · {n} words in {l}
+fin=You’ve come full circle
+fin2=The workshop light stays on. The open world never ends.
+carta=Letter from Nilo
+otra=Another board
+instalar=Install
+bienvenida=Slide your finger across the letters to make words. You can also tap them one by one.
+bienvenida2=Every word brings its meaning and its voice. Tap a square and I’ll tell you what it’s looking for.
+opinion=Tell us what went wrong
+rueda=Letter wheel
+tablero=Board
+# ciudades
+Medellín|Typesetting|The missing word|Aurelia’s workshop
+New Orleans|Music|What gets said without lyrics|Odette, trombonist
+Lisbon|Navigation|Going back is also a heading|Graça, lighthouse keeper
+Lyon|Weaving and machines|The thread that thinks|Bastien, weaver
+Naples|Cooking|What’s given without counting|Rosaria, cook
+Leipzig|Books|The gap on the shelf|Mr Falk, archivist
+Irkutsk|Ice and water|What the cold keeps|Tamara, studies the lake
+Jaipur|Astronomy|The shadow that measures|Meera, astronomer
+Suzhou|Calligraphy|What’s left blank|Master Lin
+Kanazawa|Mending|The light left on|Mrs Aoki, restorer
+# paginas
+The blot|In my grandmother Aurelia’s print shop, an ink blot ate the Ñ off a sign. It had legs and no remorse. My grandmother named it Errata: the mistake nobody sees until it’s already in print.
+Before the sun|Spanish has a verb for getting up at dawn: madrugar. My grandmother did it every day, to correct what others had written. “At this hour,” she’d say, “words haven’t learned to lie yet.”
+The table, afterwards|Lunch was over and nobody got up. That’s sobremesa: the stretch when the food is gone and the hunger to tell each other things begins.
+My crew|In Medellín, your parche is your friends and also the plan. Mine was odd: an old printing press called Terca, a grandmother and a blot that ate letters.
+A big coat|To use something for the first time is estrenar. My grandmother gave me a coat to break in, and it was enormous. “It’s for where you’re going,” she said. I wasn’t going anywhere.
+Reading backwards|Componer is setting a text letter by letter, in lead and backwards, as in a mirror. That’s how I learned that to understand someone you have to stand on the other side.
+Three black coffees|In Colombia, a tinto is a black coffee. With tinto you welcome people, correct proofs and say goodbye. That night we had three, without saying much.
+Sitting up|To go a whole night without sleep, looking after someone, is desvelarse. Errata lay still at the foot of the bed. It was the only night she didn’t eat a single letter.
+Just one word|At daybreak my grandmother looked at me and said just one word: “abelú”. After that, nothing. I looked it up in forty dictionaries. It wasn’t in any of them.
+Where you return|Querencia is the place you go back to without thinking. I locked the workshop. If nobody here knew that word, somebody in the world would. Errata jumped into my backpack.
+Looking for something else|In New Orleans I was looking for a library and found a parade. There’s a word for finding something good while you’re after something else: serendipity. I put the map away.
+The extra roll|The baker gave me an extra roll: lagniappe. At home we say ñapa. Both were born from yapa, a Quechua word. My grandmother and this man gave things away with the same word.
+What they couldn’t take|Gumbo comes from Bantu languages, where it meant okra. The people who brought it came in chains. Everything was taken from them except what they called their food.
+The blue note|Odette plays the trombone. She taught me the blue note, a sound slightly lower than the page demands. “It’s not out of tune,” she said. “It’s sad on purpose.”
+The second line|At funerals here, a row of strangers dances behind the family: the second line. I danced for my grandmother among people who didn’t know her name. I told every one of them.
+What isn’t written|I asked where the score said swing. Odette laughed. “It isn’t written. It’s in between what’s written.” I thought of my grandmother, who corrected silences too.
+A hunch|A hunch is knowing something before you have reasons. Mine was this: abelú wasn’t a name. Nobody says a name that calmly.
+Rain has a name|Petrichor is the smell of earth when it starts to rain. Two scientists named it in 1964. So words get invented too. I kept that fact without knowing what for.
+First you listen|In a jam nobody’s in charge. You listen for a while, and then you come in. It’s the best lesson in conversation I’ve ever been given.
+Travel well|Farewell is used to say goodbye, but inside it says “travel well”. Odette played abelú: three rising notes. It sounded like a question.
+What’s missing keeps you company|In Lisbon ten people explained saudade to me, and no two agreed. I’ll keep Graça’s: “It’s the presence of what isn’t there.” That day I set out two cups.
+Making do|The lighthouse lamp broke and Graça fixed it with a spoon and a rubber band. That’s desenrascanço: getting out of a tangle with whatever’s at hand. Errata took notes.
+Fingers in your hair|A sailor from Bahia taught me cafuné: running your fingers slowly through someone’s hair. My grandmother used to do it. I never knew it had a name.
+The little polished stone|Azulejo doesn’t come from azul, blue. It comes from Arabic, from a small polished stone. Graça says some words are like that: you think you know their face and never ask where they’re from.
+The smell of the sea|Maresia is that salty smell that gets into your clothes and rusts the hinges. “The sea writes too,” said Graça. “It just takes its time.”
+The star and the hand|How high the North Star stands tells you how far north you are. Graça measures it with her arm stretched out. “Rumo, your heading, isn’t arriving,” she said. “It’s knowing which way you’re off.”
+What was already said|Fado comes from the Latin fatum: fate, what has already been spoken. A woman sang with her eyes closed and the whole bar lowered its voice. Even Errata.
+After the storm|It stormed all night. Then came bonança: the calm sea, as if asking forgiveness. I realised I’d gone a whole day without asking about abelú.
+A light for someone else|A farol is a light you turn on for someone who hasn’t arrived yet. My throat tightened and I didn’t know why. Graça did, but she didn’t tell me.
+See you in a moment|Até logo is see you later. Até já is see you in a moment. Graça told me até já, though we both knew it wasn’t so. Some lies keep you warm.
+Without my country around me|Dépaysement is what you feel far from everything familiar. In Lyon I asked for bread and got an explanation. I’d never been so lost, or so awake.
+Through the houses|Traboules are passages that run through the buildings. Weavers used them to carry silk without getting it wet. Bastien lives in one. He says every city has a reverse side.
+What the loom says|Here they call the loom bistanclaque, because that’s what it says when it works: bis, tan, claque. My grandmother claimed Terca talked too. I never answered her.
+Holes that think|In 1804, Jacquard ran a loom with cards of punched carton. Where there’s a hole, the thread goes through. The first computers later learned from that idea. A gap is information too.
+Walking without going|Flâner is walking with no destination and no guilt. I tried it for a whole afternoon. Errata found four misplaced accents on a single menu. She was happy.
+The puppet that answers back|Guignol was born in Lyon around 1808. He’s a puppet who says as a joke what the workers couldn’t say seriously. Sometimes the truth needs a hand inside it.
+On the staircase|L’esprit de l’escalier is the perfect reply that comes to you on the way down the stairs. I’ve had mine for months: I should have asked my grandmother, “What does it mean?”
+Seeing each other again|Retrouvailles is the joy of meeting again after a long time. Bastien welcomed his sister after eleven years. They said nothing. They took off their coats at the same moment.
+The weft|On the loom, the trame is the thread that comes and goes. In French it’s also the thread of a story. “The other one stays still,” Bastien explained, “and without it there’s no cloth. Who was waiting for you?”
+The warm cloth|Bastien wove abelú into an étoffe as wide as my hand. I ran my fingers over the letters and still didn’t understand. But the cloth was warm.
+A coffee for nobody|In Naples you can pay for a coffee for someone who’ll come later and can’t afford one: caffè sospeso, a suspended coffee. I left one. I never knew for whom. That’s the idea.
+The last bit of bread|Fare la scarpetta is wiping your plate clean with bread. In a fancy restaurant it’s frowned upon. In Rosaria’s kitchen, what’s frowned upon is leaving sauce.
+The after-lunch slump|Abbiocco is the sleepiness that drops on you after a big meal. Rosaria respects it like a saint. At three in the afternoon Naples closes its eyes and Errata snores.
+As much as it needs|Recipes say quanto basta: as much as it takes. I asked how much that was. “Taste it,” said Rosaria. I’d been measuring for months, and nobody had told me to taste.
+The cat lady|A gattara looks after cats that belong to nobody. The one here has nineteen and talks to each of them differently. There are languages with one speaker and nineteen listeners.
+Midday shade|Meriggiare is resting in the shade when the sun is highest. It isn’t laziness, it’s good aim. I slept under a lemon tree and dreamed of the workshop, with the lamp lit.
+If only, maybe|Magari means if only, and also maybe. I asked whether I’d ever understand abelú. “Magari,” said Rosaria, and served me more. She didn’t say which one she meant.
+The dough you inherit|Rosaria’s lievito madre is sixty years old. It’s a living dough: if nobody feeds it, it dies. “Same with words,” she said. I stood there looking at the flour.
+Two ways to love|Ti amo is for the person you’re in love with. For family and friends there’s ti voglio bene: I wish you well, I love you. In my house nobody ever said it. They served you soup.
+Moving with someone|Commuoversi is to be moved, and to move together. I served my first pasta to a man eating alone. He cried. He said it tasted like home. It did to me, too.
+Homesick for elsewhere|Fernweh is missing places you’ve never been. It’s the opposite of wanting to go home. In Leipzig I found out you can feel both in the same station.
+Time to let go|At five, Mr Falk closes the archive and says Feierabend. It isn’t just clocking off: it’s the part of the day that no longer belongs to work. My grandmother never had one.
+Onion fish|German printers call a letter that slipped in from another typeface a Zwiebelfisch, an onion fish. Errata looked at herself in the glass. I think it’s the first time anything has named her properly.
+At your fingertips|Fingerspitzengefühl is a fine touch: knowing in your fingertips how much force each thing wants. Falk turns five-hundred-year-old pages without them noticing.
+The ear worm|An Ohrwurm is a song that gets into your head and won’t leave. Bach worked in this city and still fills it. For months I’d had a different one, three notes long: a-be-lú.
+A bridge for donkeys|An Eselsbrücke, a donkey bridge, is a trick for remembering something. Falk asked what I remembered my grandmother by. The smell of ink. That’s my bridge.
+World-pain|Weltschmerz is the sadness of comparing the world with what it could be. “There’s no cure,” said Falk, “but you file it carefully, and the next day you work better.”
+An ear for language|Sprachgefühl is feeling that a sentence is right before you know the rule. I told him abelú. He repeated it twice. “It isn’t German,” he said. “But somebody loved it very much.”
+Fixing it until it breaks|Verschlimmbessern is making something worse by trying to improve it. I’d corrected abelú a hundred ways, moving its letters around until it was somebody else’s. Falk gently took away my pencil.
+The gap|Falk looked for abelú among millions of books. Nothing. Instead of apologising, he smiled: “Eine Lücke, a gap. Do you know how rare it is to find one?” And he asked me to take care of it.
+For no reason|Toska is a sadness with no direction, a longing without knowing for what. On the train to Irkutsk the snow went on forever. I didn’t feel cold. I felt toska, which is harder to dress for.
+The one who travels with you|A poputchik is someone who shares a stretch of the road with you. A man told me his whole life between two stations and got off without saying his name. I think he needed me.
+Why, why|A pochemuchka is a person, nearly always a child, who never stops asking why. That’s what Tamara calls me. “Don’t be offended,” she said. “That’s what science is, only with boots on.”
+Water glass|Lyod is ice. Baikal’s is so clear you can see the dark below. Under my feet lay about a fifth of all the liquid fresh water on the Earth’s surface. I walked very slowly.
+Open water|A polynya is a patch of water that doesn’t freeze in the middle of the ice. Seals breathe through it. We should all leave one open, said Tamara.
+Trusting to luck|Avos is trusting that it might just work out. Tamara hates it: on the ice, avos goes under. I’d crossed half the world for a single word. I didn’t tell her.
+With all your soul|Dushevny is said of things done with the soul: a talk, a soup, a house. I slept beside the stove. Errata, inside a boot.
+The seal nobody can explain|The nerpa is the only seal that lives only in fresh water. Nobody knows for certain how it got here. “Not everything that’s lost feels lost,” said Tamara.
+Be healthy|Zdravstvuy is hello, but inside it wishes you good health. People say it all day without remembering. I wondered: what was abelú wishing, inside?
+The echo|Tamara left me alone in the middle of the lake. I shouted abelú. The ice gave it back later and softer, in a voice I almost knew. Ekho is echo in Russian. I didn’t need a translation.
+With whatever there is|In Jaipur, Meera fixed the telescope with an umbrella: jugaad. I told her about desenrascanço. We realised that ingenuity doesn’t need a passport. Sometimes words don’t either.
+Yesterday and tomorrow|In Hindi, kal is yesterday and also tomorrow. Whatever isn’t today. The verb tells you which. I looked for my grandmother’s verb and didn’t have it: all she left me was the word.
+Zero|Shunya is emptiness, and also zero. In India they learned to write it and to count with it. I told Meera about the gap in Leipzig. “Then nothing’s missing,” she said. “You have a zero.”
+The shadow that measures|Jaipur’s largest sundial is twenty-seven metres tall. Chhaya is shadow, and there it walks a millimetre a second. It was the first time I ever saw time move.
+One of our own|Apnapan is being treated as one of the family. Meera’s mother didn’t ask whether I was hungry. She asked why I was so late.
+The road of tea|Chai and tea are the same Chinese word, which travelled by two roads: overland it became chai; by ship, tea. I drank three glasses wondering which road abelú had taken.
+With no date|Many people explain atithi, guest, as “one who comes without a date”. They set a plate for me before I’d knocked. Someone had left the light on over the door.
+Wanting to know|Jigyasa is the desire to know. Meera has been watching the same star for nine years. I asked what she’d discovered. “That I still want to look at it,” she said.
+I bow to you|Namaste says “I bow to you”. It’s a greeting that starts by lowering your head. That’s how I greeted Meera, her mother and the star. Errata bowed and fell over.
+Mind and heart|Man is the mind and also the heart: the place where you think by feeling. I’d spent a year looking for abelú with my head. Meera touched my chest and said nothing.
+What makes us cross paths|Yuanfen is what makes two people cross paths. It’s not enough: you also have to do something with the crossing. Master Lin received me as if I were right on time.
+A single character|They say the character yong, forever, holds the eight basic strokes of calligraphy. I wrote it three hundred times. She kept one. It wasn’t the best, it was the most honest.
+The blank|Liubai is leaving part of the page blank on purpose. “What you don’t paint speaks too,” she said. I looked at my notebooks: I hadn’t left abelú a single space to breathe.
+Add oil|Jiayou means come on, but it says “add oil”. People shout it at runners and at students. The master shouted it at Errata, who was learning not to eat the full stops.
+Borrowing the view|In Suzhou’s gardens, a window embraces the distant tower and makes it part of the garden. That’s jiejing: borrowing the scenery. It’s what I do with other people’s words.
+The one who knows your sound|Zhiyin is the one who understands your music. The story says Bo Ya broke his zither when the only man who truly heard it died. I didn’t want to break anything. I wanted to go on playing.
+Mountain and water|Landscape is shanshui: mountain and water. Neither is in charge. I thought of Medellín, which is exactly that. For the first time in a year I felt like going back.
+Sun and moon|Ming, brightness, joins the sun and the moon. “To see clearly you need both lights,” said the master: “the one that shows and the one that waits.” I wrote that down twice.
+A box inside another|Hui is to return, and it’s written as one square inside another. It looks like a house with someone in it. The master took my brush away. “You already know how to write that,” she said.
+Under one roof|Jia is house, family and home: a roof and, beneath it, a little pig. It says nothing about walls. Maybe that’s a home: a roof and someone to feed.
+Light between the leaves|Komorebi is sunlight slipping through the leaves. You can’t keep it. In Kanazawa I sat under some until it moved somewhere else.
+The golden wound|In kintsugi, broken things are joined with lacquer and powdered gold. Mrs Aoki doesn’t hide the crack: she signs it. I showed her my broken word. “There’s a piece missing,” she said. “Who has it?”
+The books that wait|Tsundoku is letting unread books pile up. Errata had been hiding something among mine for a long time. She pretended to be asleep. A blot is very bad at looking asleep.
+The silence between two things|Ma is the space between two things, the one that lets them be. With Mrs Aoki you can sit an hour without talking. Nothing was missing. At last I understood the silence of those three coffees.
+I’m home|When you come home you say tadaima: I’m back. Someone answers okaeri. Mrs Aoki lives alone and says it anyway. That afternoon I answered. It took her a while to turn around.
+The soul of what’s said|Kotodama is the belief that words have a soul, and that saying them makes something happen. I said abelú very quietly. Errata began to cry ink.
+The way back|Errata opened her mouth and gave back an old sheet, folded in four. She’d eaten it that first day. It was my grandmother’s handwriting. I bought my ticket home before I’d finished reading.
+The sheet|“Nilo’s Dictionary, age three,” it said. “Abelú: what Nilo calls the place where someone is waiting for you with the light on.” The word was mine. I’d invented it, and I’d forgotten it.
+A language for two|Every night my grandmother lulled me to sleep with those words. It was a language with two speakers. In the end she hadn’t left me a riddle. She was telling me where she’d be waiting.
+Now there are two of us|A language dies when only one person is left to speak it. That’s why I told you this one. Now you know it too, so there’s an us. The workshop light is on. Abelú.
+# cartas
+Today in {c} I got lost three times, and all three were worth it.
+It rained all morning in {c}. Errata took the chance to stretch.
+In {c} I sat on a bench to hear people talk, without understanding everything.
+I went back to {c}. The city remembered me better than I remembered it.
+I’m writing from {c}, with ink on my hand and cold coffee.
+A little girl asked me what “{p}” was. I showed her with my hands, and that was enough.
+I wrote “{p}” on a fogged-up window. It lasted longer than some things I’ve put on paper.
+I learned “{p}” from a man who said it softly, as if it could break.
+I said “{p}” wrong and we all laughed. From today on I won’t forget it.
+I found “{p}” on an old sign. A letter was missing. Errata swore it wasn’t her.
+Learning a language is being a child again, but with permission.
+Nobody speaks perfectly. We speak as far as affection reaches.
+What can’t be said travels too, only more slowly.
+Every new word is one more chair at the table.
+Understanding isn’t getting there first. It’s staying a little longer.
+I’m leaving the light on, in case you come by.
+# frases
+Hi, my name is Nilo.
+Nice to meet you.
+How are you today?
+I’m very well, thank you.
+Where are you from?
+I come from far away.
+I only speak a little.
+I don’t understand everything yet.
+Can you repeat that, please?
+See you tomorrow.
+Where is the station?
+I’d like a coffee, please.
+How much is this bread?
+I’m very hungry.
+The bill, please.
+What time is it?
+It’s three o’clock.
+It’s very cold today.
+I like this song.
+Do you want to dance with me?
+My grandmother used to live here.
+I’m looking for a word.
+I don’t know what it means.
+How do you say this?
+Write it down here, please.
+The train leaves at eight.
+I was late again.
+Sorry, I made a mistake.
+Can you help me?
+Of course I can.
+Let’s go to the beach.
+The sea is calm.
+There’s a light in the window.
+I have two brothers.
+My sister is taller than me.
+This book is very old.
+It rained all night yesterday.
+It will be sunny tomorrow.
+I have a headache.
+I need to rest a little.
+Have you eaten yet?
+The food is delicious.
+I had never tried this before.
+Who taught you to cook?
+I learned from my mother.
+Set the table, please.
+Be careful, it’s hot.
+It needs a little salt.
+Sit wherever you like.
+Make yourself at home.
+I like reading before I go to sleep.
+What are you reading?
+I lost my keys on the train.
+Somebody left the door open.
+I’d rather walk.
+It’s easier than it looks.
+Don’t be afraid of making mistakes.
+Speak more slowly, please.
+Now I understand what you’re saying.
+You are right.
+Why are you sad?
+I miss my friends.
+I’ll write you a letter.
+The lake is frozen.
+You can hear music in the distance.
+How long are you staying?
+I’m staying until Friday.
+It’s never too late to learn.
+Tell me a story.
+It’s a long story.
+Look at the stars.
+You can see that star all year round.
+When I was a child, I wanted to travel.
+If I had time, I would stay.
+I haven’t seen her for years.
+What matters is trying.
+Not everything can be translated.
+Every language sees things differently.
+I’m learning little by little.
+What would you do in my place?
+Write your name here.
+The garden is prettier in spring.
+I forgot your name.
+I’m glad you came.
+I hope you come back soon.
+Everything broken can be mended.
+Be quiet for a moment.
+I can’t find the words.
+Words travel too.
+Thank you for waiting for me.
+It’s time to go back.
+I wish I had asked sooner.
+It all began with a word.
+I found what I was looking for.
+I’m home now.
+Leave the light on.
+Someone is waiting for me.
+I’ll never forget this trip.
+Now there are two of us.
+There’s still so much left to say.

@@ -1,0 +1,378 @@
+# ui
+lema=Un viaggio tra le parole che non si lasciano tradurre
+empezar=Inizia il viaggio
+seguir=Riprendi il viaggio
+hablo=Io parlo
+aprendo=Voglio imparare
+propia=È la mia lingua: voglio scoprirla più a fondo
+facil=Lettere con il loro suono scritto
+libre=Mondo libero
+libre2=Viaggi senza fine, nella città che vuoi
+postal=Cartolina del giorno
+postal2=Una al giorno, la stessa per tutti
+postalya=L’hai già risolta. Domani ne arriva un’altra.
+cuaderno=Quaderno
+baul=Baule
+ajustes=Impostazioni
+general=Le dieci città
+nivel=Livello {n}
+oficio=Mestiere
+rango0=Apprendista
+rango1=Operaio esperto
+rango2=Maestro
+volver=Indietro
+continuar=Continua
+listo=Fatto
+cerrar=Chiudi
+pistaletra=Scopri una lettera
+mezclar=Mescola le lettere
+borrar=Cancella
+oir=Ascolta
+despacio=Ascolta piano
+sinvoz=Questo dispositivo non ha una voce per quella lingua. Puoi installarne una nelle impostazioni di sistema.
+extra=Bella parola: non va qui, ma vale
+yaesta=Quella c’è già
+noes=Non la conosco
+sinpalabra=Tocca una casella per vedere che cosa significa la sua parola
+sintipos=Ti mancano caratteri. Si guadagnano giocando.
+completo=Pagina composta
+aprendidas=Parole di questo schema
+anotadas=Sono nel tuo quaderno, pronte da ripassare
+parejas=Unisci ogni parola al suo significato
+oido=Ascolta e scegli
+lee=Leggi e scegli
+escribe=Componi la parola che significa
+frase=Metti in ordine la frase
+erratas=Errata ha cambiato una lettera. Quale parola è scritta male?
+habla=Dilla ad alta voce
+hablaya=L’ho detta
+grabar=Dilla al microfono
+escuchando=Ti ascolto…
+entendi=Ho capito: {t}
+parecido=Molto bene
+otravez=Quasi. Ascoltala e riprova.
+bien=Proprio così!
+era=Era {p}
+saltar=Salta
+pagina=Pagina {n}
+llevas=Porti con te
+puesta=Usala
+puestaya=In uso
+lugar=Parola del posto
+cierra=Livello {n} completato
+palabras=Parole
+delmundo=Dal mondo
+paginas=Pagine
+letras=Lettere
+repasar=Ripassa
+porrepasar={n} da ripassare oggi
+nadarepaso=Oggi non c’è niente da ripassare. Le parole tornano poco prima che tu le dimentichi.
+vacio=Le parole che trovi restano qui. Finisci il tuo primo schema.
+buscar=Cerca una parola
+sabidas={n} imparate
+encamino={n} in cammino
+nueva=nuova
+verletras=Tocca una lettera per ascoltarla
+tinta=Inchiostro
+papel=Carta
+ficha=Caratteri
+tintero=Calamaio
+abrigo=Cappotto
+sombrero=Cappello
+morral=Zaino
+mancha=Errata
+melodia=Melodia
+marco=Cornice
+fabrica=Di sempre
+gananivel=Ti aspetta al livello {n}
+porTipos=Prendila subito per {n} caratteri
+porPlata=Compra per {p}
+tienes=Hai {n} caratteri
+todo=Sblocca tutto
+todo2=Senza pubblicità e tutto aperto per sempre: i cento livelli, i cento pezzi e quelli che verranno.
+todoya=Hai già tutto aperto. Grazie.
+restaurar=Ripristina i miei acquisti
+donar=Sostieni il progetto
+donar2=Il gioco è gratis. Se ti ha fatto compagnia, puoi offrirci un caffè.
+gratis=Tutto si ottiene giocando. Comprare accorcia solo la strada.
+espera=L’acquisto è in attesa. Si aprirà quando il negozio lo confermerà.
+sintienda=Non è stato possibile aprire il negozio. Controlla la connessione.
+idiomas=Lingue
+sonido=Suono
+musica=Musica
+voz=Velocità della voce
+texto=Dimensione del testo
+contraste=Contrasto elevato
+legible=Carattere più leggibile
+quieto=Meno movimento
+zurda=Ruota a sinistra
+barrido=Gioca con un solo pulsante
+barrido2=Le opzioni si illuminano una alla volta. Spazio, Invio o un tocco per scegliere.
+vibrar=Vibrazione
+teclas=Puoi anche scrivere con la tastiera o usare un controller.
+partida=La tua partita
+partida2=Vive solo su questo dispositivo. Salvala in un file per portarla altrove.
+exportar=Salva in un file
+importar=Carica da un file
+importado=Partita recuperata
+malarchivo=Quel file non è una partita di Palabras
+borrartodo=Cancella tutto e ricomincia
+seguro=Il viaggio e il quaderno verranno cancellati. Sicuro?
+sideseo=Sì, cancella
+privacidad=Privacy
+privacidad1=Palabras non raccoglie i tuoi dati e non chiede un account. La partita resta sul tuo dispositivo.
+privacidad2=Il microfono si usa solo se lo tocchi. Il riconoscimento vocale lo fa il tuo browser o il tuo telefono, che può inviare l’audio al proprio servizio.
+privacidad3=Nella versione gratuita dei negozi la pubblicità è di Google, che può usare l’identificatore pubblicitario del tuo dispositivo. Qui puoi cambiare il tuo consenso.
+anuncioper=Consensi pubblicitari
+creditos=Crediti
+creditos1=Storia, disegni, musica e codice originali di OneZero · Infinite Tree.
+creditos2=I significati vengono dal Wikizionario (CC BY-SA 4.0), tramite kaikki.org, e la frequenza d’uso da wordfreq (CC BY-SA 4.0). Caratteri: Alfa Slab One, Bitter e Atkinson Hyperlegible (OFL).
+pausa=Un momento
+pausa2=Dalla stessa casa
+descargar=Scarica per il computer
+tiendas=Trovalo nel tuo negozio
+salto=Vai a questo livello
+todoabierto=Qui è tutto aperto. La tua storia è al livello {n}.
+compartir=Condividi
+compartido=Copiato
+postalres=Palabras · cartolina del {f} · {n} parole in {l}
+fin=Hai fatto il giro completo
+fin2=La luce della bottega resta accesa. Il mondo libero non finisce.
+carta=Lettera di Nilo
+otra=Un altro schema
+instalar=Installa
+bienvenida=Fai scorrere il dito sulle lettere e componi parole. Puoi anche toccarle una per una.
+bienvenida2=Ogni parola porta il suo significato e la sua voce. Tocca una casella e ti dico che cosa cerca.
+opinion=Racconta che cosa non va
+rueda=Ruota di lettere
+tablero=Schema
+# ciudades
+Medellín|Tipografia|La parola che mancava|La bottega di Aurelia
+New Orleans|Musica|Quello che si dice senza parole|Odette, trombonista
+Lisbona|Navigazione|Anche tornare è una rotta|Graça, guardiana del faro
+Lione|Tessitura e macchine|Il filo che pensa|Bastien, tessitore
+Napoli|Cucina|Quello che si dà senza contare|Rosaria, cuoca
+Lipsia|Libri|Il vuoto sullo scaffale|Il signor Falk, archivista
+Irkutsk|Ghiaccio e acqua|Quello che il freddo conserva|Tamara, studia il lago
+Jaipur|Astronomia|L’ombra che misura|Meera, astronoma
+Suzhou|Calligrafia|Quello che si lascia in bianco|La maestra Lin
+Kanazawa|Riparare|La luce accesa|La signora Aoki, restauratrice
+# paginas
+La macchia|Nella bottega di mia nonna Aurelia, una macchia d’inchiostro mangiò la Ñ di un’insegna. Aveva le zampe e nessun rimorso. La nonna la chiamò Errata: l’errore che nessuno vede finché non è stampato.
+Prima del sole|Lo spagnolo ha un verbo per alzarsi con l’alba: madrugar. La nonna lo faceva per correggere quello che scrivevano gli altri. «A quest’ora», diceva, «le parole non sanno ancora mentire».
+La tavola, dopo|Il pranzo era finito e nessuno si alzava. È la sobremesa: il tempo in cui non c’è più niente da mangiare e comincia la fame di raccontarsi le cose.
+La mia compagnia|A Medellín il parche sono gli amici, e anche il programma della serata. Il mio era strano: una vecchia pressa di nome Terca, una nonna e una macchia che mangiava lettere.
+Un cappotto grande|Usare qualcosa per la prima volta si dice estrenar. La nonna mi diede da inaugurare un cappotto enorme. «È per dove stai andando», mi disse. Io non stavo andando da nessuna parte.
+Leggere al contrario|Componer è montare un testo lettera per lettera, in piombo e al contrario, come allo specchio. Così ho imparato che per capire qualcuno bisogna mettersi dall’altra parte.
+Tre caffè neri|In Colombia un tinto è un caffè nero. Con il tinto si accoglie, si corregge e si saluta la gente. Quella notte ne bevemmo tre, senza parlare molto.
+Vegliare|Passare la notte senza dormire per badare a qualcuno è desvelarse. Errata rimase ferma ai piedi del letto. Fu l’unica notte in cui non mangiò nemmeno una lettera.
+Una sola parola|All’alba la nonna mi guardò e disse una sola parola: «abelú». Poi, più niente. La cercai in quaranta dizionari. Non era in nessuno.
+Dove si torna|La querencia è il posto dove si torna senza pensarci. Chiusi a chiave la bottega. Se qui nessuno conosceva quella parola, qualcuno nel mondo l’avrebbe conosciuta. Errata saltò nel mio zaino.
+Cercare un’altra cosa|A New Orleans cercavo una biblioteca e trovai una parata. C’è una parola per quando trovi il buono mentre cerchi altro: serendipity. Misi via la mappa.
+Il pane in più|Il fornaio mi diede un pane in più: lagniappe. A casa mia si dice ñapa. Tutte e due sono nate da yapa, una parola quechua. Mia nonna e questo signore regalavano con la stessa parola.
+Quello che non gli tolsero|Gumbo viene da lingue bantu, dove era il nome dell’ocra. La gente che la portò arrivava in catene. Le tolsero tutto, tranne il modo di chiamare il proprio cibo.
+La nota blu|Odette suona il trombone. Mi ha insegnato la blue note, un suono un po’ più basso di quello che chiede il foglio. «Non è stonata», disse. «È triste apposta».
+La seconda fila|Ai funerali, qui, dietro la famiglia balla una fila di sconosciuti: la second line. Ballai per mia nonna tra gente che non sapeva il suo nome. Lo dissi a tutti.
+Quello che non è scritto|Chiesi dove diceva swing nello spartito. Odette rise. «Non è scritto, sta in mezzo a quello che è scritto». Pensai a mia nonna, che correggeva anche i silenzi.
+Un presentimento|Hunch è sapere una cosa prima di avere le ragioni. Il mio era questo: abelú non era un nome. Nessuno dice un nome con tanta calma.
+La pioggia ha un nome|Petrichor è l’odore della terra quando comincia a piovere. Lo battezzarono due scienziati nel 1964. Dunque le parole si inventano anche. Tenni da parte quel dato senza sapere perché.
+Prima si ascolta|In una jam non comanda nessuno. Si ascolta un po’ e poi si entra. È la migliore lezione di conversazione che mi abbiano dato.
+Fa’ buon viaggio|Farewell si usa per dire addio, ma dentro dice «fa’ buon viaggio». Odette suonò abelú: tre note che salgono. Sembrava una domanda.
+Quello che manca e fa compagnia|A Lisbona dieci persone mi hanno spiegato saudade, ognuna a modo suo. Mi tengo quella di Graça: «È la presenza di quello che non c’è». Quel giorno misi due tazze.
+Cavarsela|Si guastò la lampada del faro e Graça la riparò con un cucchiaio e un elastico. È il desenrascanço: uscire dal pasticcio con quello che c’è a portata di mano. Errata prese appunti.
+Dita tra i capelli|Un marinaio di Bahia mi insegnò cafuné: passare piano le dita tra i capelli di qualcuno. Mia nonna lo faceva. Non avevo mai saputo che avesse un nome.
+La pietruzza levigata|Azulejo non viene da azul, blu. Viene dall’arabo, da una pietruzza levigata. Graça dice che ci sono parole così: credi di conoscerne la faccia e non hai mai chiesto da dove vengono.
+L’odore del mare|La maresia è quell’odore di sale che si infila nei vestiti e arrugginisce i cardini. «Anche il mare scrive», disse Graça, «solo che ha pazienza».
+La stella e la mano|L’altezza della stella polare dice quanto sei a nord. Graça la misura con la mano tesa. «Rumo, la rotta, non è arrivare», disse. «È sapere da che parte sbagli».
+Quello che era già detto|Fado viene dal latino fatum: il destino, quello che è già stato detto. Una donna cantò a occhi chiusi e tutto il bar abbassò la voce. Perfino Errata.
+Dopo la tempesta|Ci fu tempesta tutta la notte. Poi, bonança: il mare calmo, come se chiedesse scusa. Mi accorsi che da un giorno intero non chiedevo di abelú.
+Una luce per l’altro|Un farol è una luce che si accende per qualcuno che non è ancora arrivato. Mi si strinse la gola e non seppi perché. Graça sì, ma non me lo disse.
+A tra un attimo|Até logo è a più tardi. Até já è a tra un attimo. Graça mi disse até já, anche se sapevamo tutti e due che non era vero. Ci sono bugie che tengono caldo.
+Senza il mio paese intorno|Dépaysement è quello che si sente lontano da ciò che si conosce. A Lione chiesi del pane e mi diedero una spiegazione. Non ero mai stato così perso, né così sveglio.
+Dentro le case|Le traboules sono passaggi che attraversano i palazzi. I tessitori ci passavano con la seta perché non si bagnasse. Bastien vive in uno di quelli. Dice che ogni città ha un rovescio.
+Quello che dice il telaio|Qui il telaio lo chiamano bistanclaque, perché è quello che dice quando lavora: bis, tan, claque. La nonna diceva che anche Terca parlava. Io non le ho mai risposto.
+Buchi che pensano|Nel 1804 Jacquard guidò un telaio con schede di carton perforato. Dove c’è un buco, passa il filo. Da quell’idea impararono poi i primi computer. Anche un vuoto è un’informazione.
+Camminare senza andare|Flâner è camminare senza meta e senza colpa. Ci provai un pomeriggio intero. Errata trovò quattro accenti sbagliati in un solo menù. Era felice.
+Il burattino che risponde|Guignol nacque a Lione intorno al 1808. È un burattino che dice per scherzo quello che gli operai non potevano dire sul serio. A volte la verità ha bisogno di una mano dentro.
+Sulle scale|L’esprit de l’escalier è la risposta perfetta che arriva quando stai già scendendo le scale. Io ce l’ho da mesi: dovevo chiedere a mia nonna «che cosa vuol dire?».
+Rivedersi|Retrouvailles è la gioia di ritrovarsi dopo tanto tempo. Bastien accolse sua sorella dopo undici anni. Non si dissero niente. Si tolsero il cappotto nello stesso momento.
+La trama|Sul telaio la trama è il filo che va e viene. Anche nelle storie. «L’altro filo sta fermo», mi spiegò Bastien, «e senza di lui non c’è tela. Chi aspettava te?».
+La stoffa tiepida|Bastien tessé abelú in una étoffe larga come la mia mano. Passai le dita sulle lettere e continuai a non capire. Ma la stoffa era tiepida.
+Un caffè per nessuno|A Napoli si paga un caffè per qualcuno che verrà dopo e non può permetterselo: il caffè sospeso. Ne lasciai uno. Non seppi per chi. È proprio questa l’idea.
+L’ultimo pezzo di pane|Fare la scarpetta è pulire il piatto con il pane. In un ristorante elegante sta male. Nella cucina di Rosaria sta male lasciare il sugo.
+Il sonno del pranzo|L’abbiocco è il sonno che ti cade addosso dopo aver mangiato tanto. Rosaria lo rispetta come un santo. Alle tre del pomeriggio Napoli chiude gli occhi ed Errata russa.
+Quello che serve|Le ricette dicono quanto basta. Chiesi quanto fosse. «Assaggia», mi disse Rosaria. Misuravo da mesi, e nessuno mi aveva detto di assaggiare.
+La signora dei gatti|Una gattara si prende cura dei gatti che non sono di nessuno. Quella del quartiere ne ha diciannove e a ognuno parla in modo diverso. Ci sono lingue con un solo parlante e diciannove ascoltatori.
+L’ombra di mezzogiorno|Meriggiare è riposare all’ombra quando il sole è più alto. Non è pigrizia, è mira. Dormii sotto un limone e sognai la bottega, con la lampada accesa.
+Speriamo, forse|Magari vuol dire speriamo, e anche forse. Chiesi se un giorno avrei capito abelú. «Magari», disse Rosaria, e me ne servì ancora. Non chiarì quale dei due.
+L’impasto che si eredita|Il lievito madre di Rosaria ha sessant’anni. È un impasto vivo: se nessuno lo nutre, muore. «Con le parole è uguale», disse. Rimasi a guardare la farina.
+Due modi di amare|Ti amo è per l’amore di coppia. Per la famiglia e gli amici c’è ti voglio bene, che nella mia lingua non ha un gemello. A casa mia non lo si diceva mai. Si serviva la minestra.
+Muoversi con l’altro|Commuoversi porta dentro la parola muoversi, e insieme. Servii la mia prima pasta a un signore che mangiava da solo. Pianse. Disse che sapeva di casa sua. Anche per me.
+Nostalgia di lontano|Fernweh è sentire la mancanza di posti dove non si è mai stati. È il contrario di voler tornare. A Lipsia scoprii che si possono sentire tutte e due le cose nella stessa stazione.
+L’ora di mollare|Alle cinque il signor Falk chiude l’archivio e dice Feierabend. Non è solo l’uscita: è la parte del giorno che non appartiene più al lavoro. Mia nonna non l’ha mai avuta.
+Pesce cipolla|I tipografi tedeschi chiamano Zwiebelfisch, pesce cipolla, la lettera infilatasi da un altro carattere. Errata si guardò in un vetro. Credo che sia la prima volta che qualcosa la nomina bene.
+Sulla punta delle dita|Fingerspitzengefühl è il tatto fine: sapere sui polpastrelli quanta forza chiede ogni cosa. Falk gira pagine di cinquecento anni senza che se ne accorgano.
+Il verme dell’orecchio|Ohrwurm è la canzone che entra in testa e non esce più. Bach lavorò in questa città e la riempie ancora. Io ne avevo un’altra da mesi, di tre note: a-be-lú.
+Un ponte per asini|Eselsbrücke, ponte degli asini, è un trucco per ricordare qualcosa. Falk mi chiese che cosa mi ricordava mia nonna. L’odore dell’inchiostro. Quello è il mio ponte.
+Dolore del mondo|Weltschmerz è la tristezza di confrontare il mondo con quello che potrebbe essere. «Non si cura», disse Falk, «ma si archivia con attenzione, e il giorno dopo si lavora meglio».
+Orecchio per la lingua|Sprachgefühl è sentire che una frase è giusta prima di sapere la regola. Gli dissi abelú. La ripeté due volte. «Non è tedesco», disse. «Ma qualcuno le ha voluto molto bene».
+Aggiustare fino a rompere|Verschlimmbessern è peggiorare una cosa volendo migliorarla. Avevo corretto abelú in cento modi, spostando le lettere finché non era diventata di qualcun altro. Falk mi tolse la matita con affetto.
+Il vuoto|Falk cercò abelú tra milioni di libri. Niente. Invece di scusarsi, sorrise: «Eine Lücke, un vuoto. Sa quanto è raro trovarne uno?». E mi chiese di averne cura.
+Senza motivo|Toska è una tristezza senza direzione, un desiderio senza sapere di che cosa. Sul treno per Irkutsk la neve non finiva mai. Non sentii freddo. Sentii toska, e per quella non c’è cappotto.
+Chi viaggia con te|Un popučik è chi divide con te un pezzo di strada. Un signore mi raccontò tutta la sua vita tra due stazioni e scese senza dire il suo nome. Credo che fosse lui ad avere bisogno di me.
+Perché, perché|Una počemučka è una persona, quasi sempre un bambino, che non smette di chiedere perché. Tamara mi chiama così. «Non offenderti», disse. «La scienza è questo, ma con gli stivali».
+Vetro d’acqua|Lëd è ghiaccio. Quello del Bajkal è così limpido che si vede il buio del fondo. Sotto i miei piedi c’era quasi un quinto dell’acqua dolce liquida della superficie del mondo. Camminai pianissimo.
+Acqua aperta|Una polynia è un pezzo d’acqua che non gela in mezzo al ghiaccio. Le foche respirano da lì. Tutti dovremmo lasciarne una aperta, disse Tamara.
+Alla buona sorte|Avos’ è confidare che magari vada bene. Tamara lo odia: sul ghiaccio, avos’ affonda. Io avevo attraversato mezzo mondo per una sola parola. Non glielo dissi.
+Con tutta l’anima|Duševnyj si dice di quello che si fa con l’anima: una chiacchierata, una zuppa, una casa. Dormii accanto alla stufa. Errata, dentro uno stivale.
+La foca che nessuno spiega|La nerpa è l’unica foca che vive solo in acqua dolce. Nessuno sa con certezza come sia arrivata qui. «Non tutto quello che è perso si sente perso», disse Tamara.
+Che tu stia in salute|Zdravstvuj è ciao, ma dentro augura salute. La gente lo dice tutto il giorno senza pensarci. Mi chiesi: che cosa augurava abelú, dentro?
+L’eco|Tamara mi lasciò solo in mezzo al lago. Gridai abelú. Il ghiaccio la restituì più tardi e più piano, con una voce che quasi conoscevo. Echo è eco in russo. Non ebbi bisogno di traduzione.
+Con quello che c’è|A Jaipur Meera riparò il telescopio con un ombrello: jugaad. Io le parlai di desenrascanço. Capimmo che l’ingegno non ha bisogno del passaporto. A volte nemmeno le parole.
+Ieri e domani|In hindi kal è ieri e anche domani. Quello che non è oggi. Il verbo chiarisce quale dei due. Cercai il verbo di mia nonna e non l’avevo: mi aveva lasciato solo la parola.
+Lo zero|Shunya è vuoto, e anche zero. In India impararono a scriverlo e a contarci. Raccontai a Meera del vuoto di Lipsia. «Allora non ti manca niente», disse. «Hai uno zero».
+L’ombra che misura|La meridiana più grande di Jaipur è alta ventisette metri. Chhaya è ombra, e lì cammina di un millimetro al secondo. È la prima volta che ho visto muoversi il tempo.
+Sentirsi di casa|Apnapan è essere trattati come uno di casa. La mamma di Meera non mi chiese se avevo fame. Mi chiese perché arrivavo così tardi.
+La strada del tè|Chai e tè sono la stessa parola cinese, che ha viaggiato per due strade: via terra è diventata chai; in nave, tè. Ne bevvi tre bicchieri pensando a quale strada avesse preso abelú.
+Senza data|Molti spiegano atithi, ospite, come «chi arriva senza data». Mi misero un piatto prima che bussassi. Qualcuno aveva lasciato accesa la luce dell’ingresso.
+La voglia di sapere|Jigyasa è il desiderio di sapere. Meera guarda la stessa stella da nove anni. Le chiesi che cosa avesse scoperto. «Che ho ancora voglia di guardarla», mi disse.
+Mi inchino a te|Namasté dice «mi inchino a te». È un saluto che comincia abbassando la testa. Salutai così Meera, la sua mamma e la stella. Errata si inchinò e cadde.
+Mente e cuore|Man è la mente e anche il cuore: il posto dove si pensa sentendo. Da un anno cercavo abelú con la testa. Meera mi toccò il petto e non disse niente.
+Quello che ci fa incontrare|Yuanfen è ciò che fa incrociare due persone. Non basta: bisogna anche farne qualcosa, di quell’incrocio. La maestra Lin mi accolse come se arrivassi in orario.
+Un solo carattere|Dicono che il carattere yong, sempre, riunisca gli otto tratti di base della calligrafia. Lo scrissi trecento volte. La maestra ne tenne uno. Non il migliore: il più sincero.
+Il bianco|Liubai è lasciare apposta una parte in bianco. «Anche quello che non dipingi parla», disse la maestra. Guardai i miei quaderni: non avevo lasciato ad abelú nemmeno uno spazio per respirare.
+Aggiungi olio|Jiayou è forza, ma dice «aggiungi olio». Lo gridano ai corridori e a chi studia. La maestra lo gridò a Errata, che stava imparando a non mangiarsi i punti.
+Farsi prestare il paesaggio|Nei giardini di Suzhou una finestra abbraccia la torre lontana e la fa diventare parte del giardino. È jiejing: prendere in prestito il paesaggio. Io faccio così con le parole degli altri.
+Chi conosce il tuo suono|Zhiyin è chi capisce la tua musica. La storia racconta che Bo Ya spezzò la sua cetra quando morì l’unico che lo ascoltava davvero. Io non volevo spezzare niente. Volevo continuare a suonare.
+Montagna e acqua|Paesaggio si dice shanshui: montagna e acqua. Nessuna delle due comanda. Pensai a Medellín, che è proprio questo. Per la prima volta in un anno ebbi voglia di tornare.
+Sole e luna|Ming, chiarezza, unisce il sole e la luna. «Per vedere chiaro servono tutte e due le luci», disse la maestra: «quella che mostra e quella che aspetta». Scrissi quella frase due volte.
+Una scatola nell’altra|Hui è tornare, e si scrive con un quadrato dentro un altro. Sembra una casa con qualcuno dentro. La maestra mi tolse il pennello. «Questo lo sai già scrivere», disse.
+Sotto un tetto|Jia è casa e famiglia: un tetto e, sotto, un maialino. Non dice niente dei muri. Forse una casa è questo: un tetto e qualcuno a cui dare da mangiare.
+Luce tra le foglie|Komorebi è la luce del sole che filtra tra le foglie. Non si può conservare. A Kanazawa mi sedetti sotto una finché non si spostò altrove.
+La ferita d’oro|Nel kintsugi ciò che è rotto si unisce con lacca e polvere d’oro. La signora Aoki non nasconde la crepa: la firma. Le mostrai la mia parola rotta. «Manca un pezzo», disse. «Chi ce l’ha?».
+I libri che aspettano|Tsundoku è lasciare che i libri si ammucchino senza leggerli. Da tempo Errata nascondeva qualcosa tra i miei. Fece finta di dormire. Una macchia è pessima a fingere di dormire.
+Il silenzio tra due cose|Ma è lo spazio tra due cose, quello che le lascia essere. Con la signora Aoki si può stare un’ora senza parlare. Non mancava niente. Finalmente capii il silenzio di quei tre caffè.
+Sono a casa|Entrando in casa si dice tadaima: sono tornato. Qualcuno risponde okaeri. La signora Aoki vive sola e lo dice lo stesso. Quella sera risposi io. Ci mise un po’ a voltarsi.
+L’anima di ciò che si dice|Kotodama è la credenza che le parole abbiano un’anima, e che dicendole succeda qualcosa. Dissi abelú a bassa voce. Errata cominciò a piangere inchiostro.
+Il ritorno|Errata aprì la bocca e restituì un vecchio foglio, piegato in quattro. L’aveva mangiato il primo giorno. Era la calligrafia di mia nonna. Comprai il biglietto di ritorno senza finire di leggerlo.
+Il foglio|«Dizionario di Nilo, tre anni», diceva. «Abelú: così Nilo chiama il posto dove qualcuno ti aspetta con la luce accesa». La parola era mia. L’avevo inventata, e l’avevo dimenticata.
+Una lingua per due|Ogni sera la nonna mi cullava con quelle parole. Era una lingua di due parlanti. Alla fine non mi aveva lasciato un enigma. Mi stava dicendo dove mi aspettava.
+Adesso siamo in due|Una lingua muore quando resta una sola persona a parlarla. Per questo te l’ho raccontata. Adesso la conosci anche tu, quindi siamo noi. La luce della bottega è accesa. Abelú.
+# cartas
+Oggi a {c} mi sono perso tre volte, e tutte e tre ne valeva la pena.
+Ha piovuto tutta la mattina a {c}. Errata ne ha approfittato per stiracchiarsi.
+A {c} mi sono seduto su una panchina a sentire parlare la gente, senza capire tutto.
+Sono tornato a {c}. La città si ricordava di me meglio di quanto io ricordassi lei.
+Scrivo da {c}, con la mano macchiata e il caffè freddo.
+Una bambina mi ha chiesto che cos’era «{p}». Gliel’ho mostrato con le mani e le è bastato.
+Ho scritto «{p}» su un vetro appannato. È durata più di altre cose che ho scritto su carta.
+Ho imparato «{p}» da un signore che la diceva piano, come se fosse fragile.
+Ho sbagliato a dire «{p}» e abbiamo riso tutti. Da oggi non la dimentico più.
+Ho trovato «{p}» su una vecchia insegna. Mancava una lettera. Errata ha giurato che non era stata lei.
+Imparare una lingua è tornare bambini, ma con il permesso.
+Nessuno parla perfettamente. Parliamo fin dove arriva l’affetto.
+Anche quello che non si può dire viaggia, solo più lentamente.
+Ogni parola nuova è una sedia in più a tavola.
+Capire non è arrivare primi. È restare un po’ di più.
+Lascio la luce accesa, nel caso passassi.
+# frases
+Ciao, mi chiamo Nilo.
+Piacere di conoscerti.
+Come stai oggi?
+Sto molto bene, grazie.
+Di dove sei?
+Vengo da molto lontano.
+Parlo solo un po’.
+Non capisco ancora tutto.
+Puoi ripetere, per favore?
+Ci vediamo domani.
+Dov’è la stazione?
+Vorrei un caffè, per favore.
+Quanto costa questo pane?
+Ho molta fame.
+Il conto, per favore.
+Che ore sono?
+Sono le tre.
+Oggi fa molto freddo.
+Mi piace questa canzone.
+Vuoi ballare con me?
+Mia nonna abitava qui.
+Sto cercando una parola.
+Non so che cosa significa.
+Come si dice questo?
+Scrivilo qui, per favore.
+Il treno parte alle otto.
+Sono arrivato tardi un’altra volta.
+Scusa, mi sono sbagliato.
+Mi puoi aiutare?
+Certo che sì.
+Andiamo in spiaggia.
+Il mare è calmo.
+C’è una luce alla finestra.
+Ho due fratelli.
+Mia sorella è più alta di me.
+Questo libro è molto vecchio.
+Ieri ha piovuto tutta la notte.
+Domani ci sarà il sole.
+Mi fa male la testa.
+Ho bisogno di riposare un po’.
+Hai già mangiato?
+Il cibo è molto buono.
+Non l’avevo mai assaggiato prima.
+Chi ti ha insegnato a cucinare?
+Ho imparato da mia madre.
+Apparecchia la tavola, per favore.
+Attento, è caldo.
+Manca un po’ di sale.
+Siediti dove vuoi.
+Fai come a casa tua.
+Mi piace leggere prima di dormire.
+Che cosa stai leggendo?
+Ho perso le chiavi sul treno.
+Qualcuno ha lasciato la porta aperta.
+Preferisco camminare.
+È più facile di quanto sembri.
+Non avere paura di sbagliare.
+Parla più piano, per favore.
+Adesso capisco quello che dici.
+Hai ragione.
+Perché sei triste?
+Mi mancano i miei amici.
+Ti scriverò una lettera.
+Il lago è ghiacciato.
+Si sente musica in lontananza.
+Quanto tempo ti fermi?
+Resto fino a venerdì.
+Non è mai troppo tardi per imparare.
+Raccontami una storia.
+È una lunga storia.
+Guarda le stelle.
+Quella stella si vede tutto l’anno.
+Da bambino volevo viaggiare.
+Se avessi tempo, resterei.
+Non la vedo da anni.
+L’importante è provarci.
+Non tutto si può tradurre.
+Ogni lingua guarda in modo diverso.
+Sto imparando a poco a poco.
+Che cosa faresti al mio posto?
+Scrivi qui il tuo nome.
+Il giardino è più bello in primavera.
+Ho dimenticato il tuo nome.
+Sono contento che tu sia venuto.
+Spero che tu torni presto.
+Tutto ciò che è rotto si può riparare.
+Fai silenzio un momento.
+Non trovo le parole.
+Anche le parole viaggiano.
+Grazie per avermi aspettato.
+È ora di tornare.
+Magari avessi chiesto prima.
+Tutto è cominciato con una parola.
+Ho trovato quello che cercavo.
+Sono arrivato a casa.
+Lascia la luce accesa.
+Qualcuno mi sta aspettando.
+Non dimenticherò mai questo viaggio.
+Adesso siamo in due.
+C’è ancora tanto da dire.
