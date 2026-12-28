@@ -1,0 +1,10 @@
+{
+  "name": "palabras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Palabras: un viaje por las palabras que no se dejan traducir.",
+  "scripts": {
+    "construir": "node tools/construir.mjs",
+    "prueba": "node --test pruebas/nucleo.mjs"
+  }
+}

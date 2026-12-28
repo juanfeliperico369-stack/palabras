@@ -1,0 +1,12 @@
+node_modules/
+dist/
+llave-privada/
+*.jks
+*.keystore
+keystore.properties
+publicidad.properties
+local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/*/assets/
