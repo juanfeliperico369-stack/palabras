@@ -22,7 +22,7 @@ No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea
 | Orden | Paso | Quién | Listo cuando |
 |---|---|---|---|
 | 1 | Jugar en celulares reales y corregir lo que duela | Autor reporta, IA corrige | Nadie se traba en los tres primeros niveles |
-| 2 | Versión `v1.0.0` en Releases con los paquetes de computador y el APK | IA, con permiso | El botón de descargas entrega archivos |
+| 2 | Versión `v1.0.0` en Releases con los paquetes de computador y el APK | Autor la crea; el flujo sube los paquetes | El botón de descargas entrega archivos |
 | 3 | Nombre, enlace de donación y precio | Autor | `PREGUNTAS.md` contestado |
 | 4 | Cuenta de Google Play, productos y AdMob; prueba cerrada con 12 personas por 14 días | Autor abre, IA conecta | Una compra y un anuncio de prueba correctos |
 | 5 | Lectura nativa, una lengua por vez | Personas nativas | Cada lengua tiene quien responde por ella |

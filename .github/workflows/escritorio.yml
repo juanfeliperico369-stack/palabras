@@ -40,13 +40,21 @@ jobs:
           cat r.json
       - uses: actions/upload-artifact@v4
         with: { name: "${{ matrix.zip }}", path: paquete/, compression-level: 0, retention-days: 14 }
+  # Los seis paquetes se arman aquí: así publicar no depende de que haya un Mac libre
   publicar:
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: abrir
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions: { contents: write }
     steps:
-      - uses: actions/download-artifact@v4
-        with: { path: p, merge-multiple: true }
-      - run: gh release create "$GITHUB_REF_NAME" p/*.zip --repo "$GITHUB_REPOSITORY" --title "Palabras $GITHUB_REF_NAME" --notes "Windows, Mac y Linux. Las instrucciones están en LEEME.txt."
-        env: { GH_TOKEN: "${{ github.token }}" }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          npm run -s construir; npm run -s prueba; mkdir -p zips paquete
+          for z in win32-x64 win32-arm64 darwin-x64 darwin-arm64 linux-x64 linux-arm64; do curl -fsSL --retry 3 -o "zips/electron-v$V-$z.zip" "https://github.com/electron/electron/releases/download/v$V/electron-v$V-$z.zip"; done
+          python3 escritorio/armar.py zips dist/web/jugar/index.html escritorio/icono.png paquete
+          test "$(ls paquete/*.zip | wc -l)" = 6
+          gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "Palabras ${GITHUB_REF_NAME#v}" --notes "Windows, Mac y Linux. Las instrucciones están en LEEME.txt."
+          gh release upload "$GITHUB_REF_NAME" paquete/*.zip --clobber
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
