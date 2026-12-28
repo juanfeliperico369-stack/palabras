@@ -10,7 +10,6 @@ similar
 uno||m|60|Primer número natural, equivalente a la cantidad del conjunto no vacío más pequeño posible
 poder|||57|Tener la capacidad o facultad que permite hacer algo
 hacer|||61|Originar, crear, dar nacimiento
-desear|||40|Querer una cosa con mucho anhelo
 eso
 no
 tiempo||m|60|Magnitud física básica que permite medir la duración de eventos o de procesos de cambio
@@ -468,7 +467,7 @@ medio||m
 presente
 presente||m|50|El momento actual en que se habla o se vive
 deseo||m|49|Atracción por algo hasta el punto de quererlo obtener o alcanzar
-desear
+desear|||40|Querer una cosa con mucho anhelo
 hora||f|54|Cada una de las 24 partes de igual duración en que se divide el día, a su vez subdivididas cada una de ellas en 60…
 abajo|||50|Hacia un lugar o parte inferior, o en un lugar o parte inferior
 romperse|||34|Romper (uso pronominal de ...)
@@ -5198,3 +5197,4 @@ prado||m|40|Terreno donde se deja crecer o se siembra la hierba para que paste e
 extraoficial
 estambre||m
 adaptador||m|31|Dícese de quién o lo qué adapta
+alergia||f|36|Reacción de defensa exagerada del organismo en contra de diversas sustancias extrañas a él (alérgenos) introducidas por…

@@ -10,7 +10,6 @@ gerecht|||44|übereinstimmend mit objektiven Rechtsnormen oder subjektivem Recht
 Eins||f|50|die natürliche Zahl zwischen Null und Zwei
 können|||61|etwas zu tun vermögen
 tun|||56|eine Handlung ausführen
-wollen|||57|entschieden haben und deswegen vorhaben beziehungsweise den Vorsatz haben, etwas zu tun, um etwas zu erlangen oder zu…
 jener
 Nein||n|55|eine negative Antwort, eine endgültige Ablehnung
 Zeit||f|60|der stetige Ablauf von Zeiteinheiten
@@ -31,7 +30,7 @@ sehen|||57|aktiv und passiv wahrnehmen über das Sinnesorgan Auge
 auf
 erster|||50
 Rücken||m|48|hintere Fläche des Oberkörpers
-wollen
+wollen|||57|entschieden haben und deswegen vorhaben beziehungsweise den Vorsatz haben, etwas zu tun, um etwas zu erlangen oder zu…
 gehen|||56|sich schreitend, schrittweise fortbewegen
 mit
 gut
@@ -5198,3 +5197,4 @@ Wiese||f|41|gehölzfreie Grasfluren auf häufig feuchten Böden, in denen Gräse
 inoffiziell
 Garn||n|32|gesponnener Faden
 Adapter||m|34|technische Einrichtung zur Anpassung zwischen zwei miteinander zu verbindenden Komponenten mit unterschiedlicher…
+Allergie||f|34|heftige Immunreaktion auf normalerweise harmlose Substanzen oder Umweltstoffe

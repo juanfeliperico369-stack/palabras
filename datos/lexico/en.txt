@@ -10,7 +10,6 @@ like|||64|Similar
 one|||65|The digit or figure 1
 can|||65|To know how to
 do
-will|||64|Used to express the future tense, sometimes with an implication of volition or determination when used in the first…
 that
 no
 time|||63|The inevitable progression into the future with the passing of present and past events
@@ -5198,3 +5197,4 @@ meadow|||36|A field or pasture
 unofficial
 yarn|||36|A twisted strand of fibre used for knitting or weaving
 adapter|||36|One who is capable of adapting to differing situations
+allergy|||36|A disorder of the immune system causing adverse reactions to substances (allergens) not harmful to most and marked by…

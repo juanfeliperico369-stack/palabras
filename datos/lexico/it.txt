@@ -10,7 +10,6 @@ simile|||51|che somiglia
 uno||m|61|numero dopo zero e prima di due
 potere|||52|avere la capacità di fare qualcosa
 fare|||62|realizzare o portare a termine qualcosa
-volere|||44|eseguire un compito con fermezza e determinazione in cambio di un favore
 quello
 no
 tempo||m|60|dimensione in cui si concepisce e si misura il passare degli eventi
@@ -31,7 +30,7 @@ vedere|||57|distinguere con l'occhio ciò che ci circonda
 su
 primo|||58|che non è preceduto da altro/altri; che precede il secondo
 schiena||f|44|il dorso di un animale
-volere
+volere|||44|eseguire un compito con fermezza e determinazione in cambio di un favore
 andare|||56|muoversi da un luogo verso un altro luogo
 con
 bene
@@ -5198,3 +5197,4 @@ prato||m
 ufficioso|||27
 filo||m
 adattatore||m
+allergia||f|34|risposta immunitaria condotta contro antigeni ambientali innocui (allergeni)

@@ -10,7 +10,6 @@ semelhante
 um||m
 conseguir|||52|obter
 fazer|||62|dar existência ou forma a
-desejar|||43|querer realizar algo
 esse
 não||m|71|negação
 tempo||m|60|continuum linear não-espacial no qual os eventos se sucedem irreversivelmente
@@ -468,7 +467,7 @@ meio||m
 presente
 presente||m|52|momento atual
 desejo||m|49|aquilo que se deseja
-desejar
+desejar|||43|querer realizar algo
 hora||f|56|período de sessenta minutos de tempo; unidade de medida de tempo
 abaixo|||51|em lugar menos alto
 partir
@@ -5198,3 +5197,4 @@ prado||m
 extraoficial
 fio||m|43|linha
 adaptador||m|30|aquele que adapta
+alergia||f|38|sensibilidade anormal do organismo perante certas substâncias

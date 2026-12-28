@@ -10,7 +10,6 @@ comme
 un||m
 pouvoir|||55|Être capable de ; avoir la faculté de ; être en état de ; être en mesure de
 faire
-vouloir|||49|Avoir l’intention, la volonté de faire quelque chose, s’y déterminer
 ça
 non||m|61|Réponse de non
 temps||m|60|Durée des choses, marquée par certaines périodes, et principalement par la révolution apparente du soleil 
@@ -31,7 +30,7 @@ voir|||59|Percevoir l’image des objets par l’organe de la vue
 sur
 premier|||57|Adjectif numéral ordinal correspondant au nombre 1
 dos||m|49|Partie du corps humain située au-dessus du postérieur, depuis le cou jusqu’aux reins
-vouloir
+vouloir|||49|Avoir l’intention, la volonté de faire quelque chose, s’y déterminer
 aller|||56|Se déplacer jusqu'à un endroit
 avec
 bien
@@ -5198,3 +5197,4 @@ pré||m|44|Champ où pousse de l’herbe (naturelle ou cultivée), où l’on re
 officieux|||31|Qui est prompt à rendre de bons offices, serviable
 fil||m
 adaptateur||m
+allergie||f|34|Réaction anormale, inadaptée, exagérée ou même excessive du système immunitaire de l’organisme, consécutive à un…
