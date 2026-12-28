@@ -10,3 +10,6 @@ android/.gradle/
 android/build/
 android/app/build/
 android/app/src/*/assets/
+ios/*.xcodeproj
+ios/*.plist
+__pycache__/

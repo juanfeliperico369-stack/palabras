@@ -1,0 +1,36 @@
+# Compila Palabras para iPhone y iPad (sin firmar) y la abre en un simulador.
+name: iOS
+on:
+  push:
+    paths: ["ios/**", ".github/workflows/ios.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm run -s construir && brew install xcodegen && cd ios && xcodegen
+      - name: Compilar las dos ediciones para iPhone
+        working-directory: ios
+        run: |
+          set -o pipefail; mkdir -p ../salida
+          for e in Palabras PalabrasCompleto; do
+            xcodebuild -project Palabras.xcodeproj -scheme $e -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | grep -E "error|warning: |BUILD" || exit 1
+            test -s build/Build/Products/Release-iphoneos/$e.app/index.html
+            mkdir -p p/Payload && cp -R build/Build/Products/Release-iphoneos/$e.app p/Payload/ && (cd p && zip -qry ../../salida/$e-sin-firmar.ipa Payload) && rm -rf p
+          done
+      - name: Abrir en el simulador
+        working-directory: ios
+        run: |
+          xcodebuild -project Palabras.xcodeproj -scheme Palabras -configuration Debug -sdk iphonesimulator -derivedDataPath sim CODE_SIGNING_ALLOWED=NO build | tail -3
+          U=$(xcrun simctl list devices available | grep -m1 -oE "iPhone 1[5-9][^(]*\([0-9A-F-]{36}" | grep -oE "[0-9A-F-]{36}$")
+          xcrun simctl boot "$U"; xcrun simctl bootstatus "$U" -b; xcrun simctl install "$U" sim/Build/Products/Debug-iphonesimulator/Palabras.app
+          xcrun simctl launch "$U" com.onezero.palabras; sleep 20; xcrun simctl io "$U" screenshot ../salida/iphone.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ios, path: salida/, retention-days: 14 }

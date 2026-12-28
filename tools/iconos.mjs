@@ -1,0 +1,22 @@
+// Dibuja con el arte del juego los iconos de todas las plataformas y la portada de las tiendas. Uso: node tools/construir.mjs && node tools/iconos.mjs
+import { createRequire } from 'node:module'; const { chromium } = createRequire('/opt/node22/lib/node_modules/')('playwright'); import { mkdirSync, rmSync } from 'node:fs'; import { execFileSync } from 'node:child_process';
+const R=new URL('../',import.meta.url).pathname; const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1200,height:1200}}); await p.goto('file://'+R+'dist/web/jugar/index.html'); await p.waitForTimeout(1500);
+const pinta=async(w,h,html,ruta,limpio)=>{await p.setViewportSize({width:w,height:h}); await p.evaluate((h)=>{let d=document.getElementById('ic')||document.body.appendChild(Object.assign(document.createElement('div'),{id:'ic'}));d.style.cssText='position:fixed;inset:0;z-index:9999';d.innerHTML=h;document.body.style.background='transparent';document.documentElement.style.background='transparent';document.getElementById('fondo').style.display='none';document.getElementById('app').style.display='none';document.querySelectorAll('dialog').forEach(x=>x.remove());},html); await p.waitForTimeout(150); await p.screenshot({path:ruta,omitBackground:true});};
+const er=await p.evaluate(()=>errata(-1,'come','Ñ')); const ni=await p.evaluate(()=>nilo({},'feliz')); const pal=await p.evaluate(()=>PALETA[0]);
+const rayos=Array.from({length:18},(_,i)=>`<path d="M-26-440L0-640L26-440Z" transform="rotate(${i*20})" fill="#D8371F"/>`).join('');
+const sol=`<svg viewBox="-512 -512 1024 1024" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><rect x="-1200" y="-1200" width="2400" height="2400" fill="#F2B632"/>${rayos}<circle r="390" fill="#D8371F"/></svg>`;
+const mancha=(t)=>`<div style="position:absolute;left:50%;top:51%;width:${t}%;height:${t}%;transform:translate(-50%,-50%);display:grid">${er.replace('<svg','<svg style="width:100%;height:100%"')}</div>`;
+mkdirSync(R+'web',{recursive:true}); const res=R+'android/app/src/main/res/';
+for(const [n,t] of [[192,82],[512,82]]) await pinta(n,n,sol+mancha(t),`${R}web/icono-${n}.png`);
+await pinta(512,512,sol+mancha(60),R+'web/icono-maskable-512.png'); await pinta(180,180,sol+mancha(80),R+'web/apple-touch-icon.png');
+mkdirSync(R+'ios/Palabras/Assets.xcassets/AppIcon.appiconset',{recursive:true}); await pinta(1024,1024,sol+mancha(78),R+'ios/Palabras/Assets.xcassets/AppIcon.appiconset/icono-1024.png');
+await pinta(512,512,sol+mancha(80),R+'escritorio/icono.png');
+for(const [d,m] of [['mdpi',1],['hdpi',1.5],['xhdpi',2],['xxhdpi',3],['xxxhdpi',4]]){mkdirSync(res+'mipmap-'+d,{recursive:true});await pinta(108*m,108*m,mancha(56),`${res}mipmap-${d}/ic_launcher_foreground.png`);await pinta(48*m,48*m,`<div style="position:absolute;inset:0;border-radius:22%;overflow:hidden">${sol+mancha(84)}</div>`,`${res}mipmap-${d}/ic_launcher.png`);}
+const letrero=[...'PALABRAS'].map((c,i)=>`<span style="display:inline-block;padding:.14em .16em .02em;margin:0 .03em;background:${i%3===1?'#D8371F':i%3===2?'#FFF1CF':'#14201B'};color:${i%3===2?'#14201B':'#FFF1CF'};transform:rotate(${[-4,3,-2,4,-3,2,-4,3][i]}deg)">${c}</span>`).join('');
+const card=(w,h,f)=>`${sol.replace('xMidYMid slice','xMidYMid slice')}<div style="position:absolute;left:0;right:0;top:9%;text-align:center;white-space:nowrap;font:400 ${f}px/1 Alfa">${letrero}</div><div style="position:absolute;left:8%;bottom:0;height:66%">${ni.replace('<svg','<svg style="height:100%;width:auto"')}</div><div style="position:absolute;right:9%;bottom:3%;height:52%">${er.replace('<svg','<svg style="height:100%;width:auto"')}</div>`;
+await pinta(1200,630,card(1200,630,108),R+'web/tarjeta.png'); mkdirSync(R+'docs/tienda',{recursive:true}); await pinta(1024,500,card(1024,500,92),R+'docs/tienda/portada-1024x500.png');
+// Láminas de la página oficial
+const D=R+'web/arte/'; mkdirSync(D,{recursive:true}); const webp=async(w,h,html,n)=>{const f=`${D}${n}.png`;await pinta(w,h,html,f);execFileSync('convert',[f,'-quality','78',`${D}${n}.webp`]);rmSync(f);};
+await webp(600,600,ni.replace('<svg','<svg style="width:100%;height:100%"'),'nilo'); await webp(500,500,er.replace('<svg','<svg style="width:100%;height:100%"'),'errata');
+for(let c=0;c<10;c++) await webp(1500,620,(await p.evaluate((c)=>panorama(c),c)).replace('<svg','<svg preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%"'),'ciudad-'+c);
+await b.close();

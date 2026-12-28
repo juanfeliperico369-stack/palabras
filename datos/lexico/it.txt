@@ -324,6 +324,7 @@ ragione||f|54|insieme degli obiettivi e delle ambizioni di uno stato in ambito e
 detto||m|58|conciso aforisma
 forma||f|54|struttura morfologica di una parola
 sviluppo||m|52|crescita, maturazione di un essere vivente
+cuore||m|53|organo muscolare, nei vertebrati, cavo e a forma di cono situato nell'uomo tra i polmoni, sterno e diaframma, con la…
 verbale|||41|documento redatto che attesta la veridicità di quanto è stato detto in una riunione di persone
 chiudere|||47|porre in aderenza le parti distinte o aperte di una cosa in modo da impedire il passaggio o l'utilizzo
 vicino
@@ -364,7 +365,6 @@ programma||m|52|progetto dettagliato di quanto si intende fare
 veramente|||52|davvero
 corrente||m|48|movimento di masse di materia aeriforme o liquida
 corrente
-vittoria||f|50|conseguimento di un risultato positivo tra coloro che si combattono in uno scontro armato o hanno un "confronto" in una…
 qui|||59|in questo luogo
 esempio||m|55|un caso rappresentativo del gruppo o dell'insieme
 esperienza||f
@@ -392,7 +392,6 @@ morso||m|37|atto del mordere, dello stringere o strappare di qualcosa coi denti
 azione||f|50|l'attitudine umana di cambiare la realtà per vari obiettivi
 stesso|||58
 trasparente
-cuore||m|53|organo muscolare, nei vertebrati, cavo e a forma di cono situato nell'uomo tra i polmoni, sterno e diaframma, con la…
 principale
 divertimento||m
 divertente
@@ -402,10 +401,8 @@ madre||f|53|il genitore di sesso femminile di una persona
 strada||f
 costare|||36|avere un prezzo
 tagliare|||43|dividere usando una lama affilata o un altro arnese
-licenziare
 campo|||54|appezzamento di terreno destinato a coltura o al pascolo
 
-multa||f|42|pagamento in denaro previsto per chi commette illeciti amministrativi o penali di lieve entità
 riposo|||44|sospensione di uno sforzo
 riposare|||39|definizione mancante; se vuoi, aggiungila tu
 estate||f|48|la stagione fra il 22 giugno e il 22 settembre nell'emisfero boreale, mentre nell'emisfero australe inizia il 22…
@@ -432,7 +429,7 @@ comprendere
 simile
 periodo||m
 posizione||f|52|insieme di quantità misurabili per definire dove si trova un punto nello spazio rispetto ad un sistema di riferimento
-disco||m|46|un oggetto rotondo relativamente sottile
+registrazione||f
 contabilità||f
 invecchiare
 club||m|49|circolo o gruppo composto da soci orientati verso uno scopo comune
@@ -547,7 +544,6 @@ quadro||m|47|oggetto, pezzo, spazio di forma quadrata
 ammontare||m|37|somma complessiva
 guidare|||45|condurre, muovere un veicolo o un animale
 mangiare|||50|nutrirsi di alimenti solidi o semisolidi
-feltro||m|30|tessuto composto molto compatto usato per la produzione di capi di abbigliamento (cappelli) formato da peli di animali…
 taglia|||44|misura di un capo di vestiario
 veloce|||48|ratto e presto nel moto
 medio|||49|centrale
@@ -582,7 +578,6 @@ certo
 primo
 ruolo||m|52|atteggiamento assunto da un individuo, a seconda della funzione esercitata e del modo di interagire con la compagine…
 cane||m|49|animale domestico usato per la caccia, difesa, compagnia, soccorso, pet therapy ed altre attività
-fase||f|50|lasso di tempo in cui si muta qualcosa
 serio|||49|poco propenso alla burla
 lingua||f|52|organo muscolare del corpo rivestito di mucosa, che può muoversi in tutte le direzioni, adagiato sul pavimento della…
 sangue||m|51|fluido biologico che apporta ossigeno, nutrienti ai tessuti, insieme ad anticorpi e altri fattori organici, tra cui…
@@ -593,7 +588,6 @@ figo|||43|settentrionale: vedi fico
 decisione||f|49|opzione esecutiva
 godere|||42|assaporare qualcosa
 situazione||f
-registrare
 aggiungere
 articolo||m|53|parte variabile del discorso, che precede il sostantivo, concordando con esso in numero e genere e precisandone il…
 tecnologia||f
@@ -626,13 +620,12 @@ probabile|||46|che può essere provato facilmente; che è verosimile, possibile
 moderno|||45|del tempo presente, attuale o contemporaneo
 ritorno||m|50|il tornare, il venire di nuovo
 morire|||50|cessare di vivere
-dado||m|35|cubetto d'avorio, plastica o legno con facce numerate da uno a sei con puntini dipinti o con piccole cavità usato…
 figlia||f|51
 letto||m|54|mobile composto da un fusto, di una rete o di molle sui quali viene appoggiato il materasso al fine di riposare o…
 voce||f|53|suono umano prodotto dalla laringe, dove hanno sede le corde vocali
 sicuro
 cassaforte||f
-disco||m
+disco||m|46|un oggetto rotondo relativamente sottile
 scrittura||f|45|atto dello scrivere
 perdita||f|48|mancanza di qualcosa avuta in precedenza
 ospedale||m|48|istituzione col fine di fornire assistenza medica, ricovero e cura nei confronti dei pazienti
@@ -698,18 +691,14 @@ fiume||m|48|corso d'acqua che scorre prevalentemente in pianura o, comunque, nel
 rispetto||m|55|deferenza nei riguardi di qualcuno
 
 funzionario||m
-bastone||m|40|pezzo di legno più o meno lavorato, usato per appoggiarsi camminando, per colpire, per eseguire esercizi ginnici
+personale||m|52|complesso di dipendenti di un ente ma anche di fabbriche, società, negozi, ecc
 codice||m|51|raggruppamento di norme riguardanti una sezione del diritto
-piccone||m|28
 straniero
 aumentare|||47|accrescere, aggiungendo
 aumento||m|49|crescita reale o figurata di una specifica quantità di beni o di prezzi
 giuridico|||41|che riguarda il diritto
-coperchio||m|36|definizione mancante; se vuoi, aggiungila tu
-coprire|||43|sovrastare qualcosa con un oggetto fino ad impedirne la vista
 elezione||f|43|voto mediante il quale una persona è nominata a un ufficio
 sembrare|||45|cosa che è o che si crede... che si immagina sia in un determinato modo
-farcire
 album||m|48|volume destinato alla raccolta di autografi-ricordo, cartoline, fotografie, francobolli, figurine, ed altri usi…
 studente||m|45|chi è regolarmente iscritto in un corso di studi
 magazzino||m|42|struttura logistica col compito di raccogliere e conservare merci e di permetterne la spedizione
@@ -747,6 +736,7 @@ trattamento||m
 campagna||f|50|estensione di terreno ove spaziano campi fuori dei centri abitati
 croce||f|47|segno grafico costituito da due linee che si intersecano nel loro punto medio
 attraversare
+credito||m|47|libertà di un creditore di eseguire una prestazione per conto di un debitore
 catena||f|45|serie di elementi connessi l'uno nell'altro e mobili
 regione||f|53|territorio caratterizzato da fattori geografici omogenei: ambiente, morfologia, fauna, flora etc
 enorme|||48|di quantità quasi impossibile
@@ -758,12 +748,11 @@ viaggiare|||44|andare in luoghi e paesi lontani, peregrinare, fare un viaggio
 viaggio||m|52|il muoversi da un posto ad un altro
 velocità||f|48|modalità di moto, movimento, talvolta di prestazione, capacità o sistema, è il risultato del rapporto fra lo spazio…
 ghiaccio||m|44|nome comune usato per designare l'acqua allo stato solido
-contento|||45|chi ha soddisfazione; chi è accontentato, soddisfatto, allegro
-contenuto||m|48|tutto quello che si trova all'interno di un contenitore
 individuo|||43|un elemento di un popolo o comunità
 messaggio||m|51|comunicazione scritta oppure orale trasmessa indirettamente tramite altre persone o altri strumenti di comunicazione
 interessante
 previo|||34|che viene prima
+mercato||m
 goccia||f|40|piccola parte di liquido di forma tendenzialmente sferica che cade quando non esce a spillo da una fontana o simili
 considerare
 non potere
@@ -777,12 +766,10 @@ aiuto
 
 abbassare|||40|portare in basso
 meraviglioso
-castellano
 minuto||m|47|sessantesima parte di un'ora oppure l'intervallo di tempo che corrisponde a sessanta secondi
 natura||f|51|sistema totale degli esseri viventi, animali e vegetali, e delle cose inanimate, che presentano un ordine, realizzano…
 completare
 visita||f|50|atto del visitare
-scala||f|47|struttura fissa o mobile formata da gradini e collocata obliquamente rispetto al piano, che permette di superare a…
 vendere|||46|cedere, in cambio di moneta, la proprietà e/o l'uso di qualcosa
 oscurità||f|37|assenza di luce
 nota||f|51|appunto scritto
@@ -803,7 +790,6 @@ movimento||m|51|spostamento di una persona o di un oggetto
 programmare
 super|||48|che possiede qualità fisiche superiori ad altri del suo genere od è particolarmente difficile da annientare
 raccogliere
-correre
 immagazzinare
 carico||m|48|ciò che si trasporta
 caricare|||40|immettere dati o programmi da un CD nella memoria centrale di un PC
@@ -846,7 +832,6 @@ capo||m
 bar||m|48|locale aperto al pubblico ove si possono consumare bevande e cibi leggeri
 annuale|||44|relativo ad un intero anno
 fuoco||m
-credito||m|47|libertà di un creditore di eseguire una prestazione per conto di un debitore
 battaglia||f|49|combattimento tra soldati
 regola||f|47|modalità ordinata e costante di svolgimento di un fatto
 governare|||41|comandare un ente politico, economico o familiare, studiandone le norme e decidendo quali mettere in pratica
@@ -861,8 +846,6 @@ pavimento||m|43|in un ambiente chiuso, la superficie sulla quale si cammina, gen
 laurea||f|46|corona d’alloro con la quale, in età antica e a seconda delle epoche, si cingeva il capo di imperatori, massimi poeti e…
 raggiungere
 di successo
-interlinea||f
-fiera||f|45|raduno di venditori ambulanti o fornitori, clienti, compratori, ecc che ha luogo periodicamente in una determinata…
 lasciare
 viaggio
 positivo|||47|ciò che è reale, concreto, sperimentale, contrapponendosi a ciò che è astratto
@@ -878,7 +861,6 @@ meraviglia||f
 ballo||m|44|movimento essenzialmente dei piedi e quindi del corpo a ritmo di musica o del canto
 ballare|||42|muovere il corpo, in particolare i piedi, in maniera ritmata al suono di una data musica
 padrone||m|44|chi possiede qualcosa
-azione||f
 accesso||m|50|porta o ingresso
 peggiore|||46|più cattivo di altri
 weekend||m|46|sinonimo di fine settimana, ultimi due giorni della settimana (generalmente sabato e domenica), soprattutto in…
@@ -886,9 +868,7 @@ civile
 qualcuno
 professionista
 difesa||f|50|atto e risultato di difendere o di essere difeso
-seme vincente||m
 significativo
-ventaglio||m|34|strumento portatile, che, quando lo si agita, si impiega per spingere l'aria verso la persona in maniera di rinfrescarsi
 spiaggia||f|47|parte di costa bassa emersa o sommersa, che risente dell'influenza delle maree nella sua estensione, costituita da…
 apprendimento
 sforzo||m|45|uso di forze maggiore di quello solito
@@ -981,6 +961,7 @@ prova||f
 agenzia||f|46|società che negozia definiti affari per altri mediante compenso
 significato||m
 costa||f|50|zona di terraferma prospiciente il mare dove le onde vanno ad infrangersi
+partita||f|50|gara sportiva tra due squadre
 piede||m|46|parte estrema degli arti inferiori del corpo umano
 tempo||m
 massa||f|49|quantità di materia, inerzia, peso, stazza
@@ -1172,7 +1153,7 @@ produrre|||46|generare in massa
 orientale|||46|che è posto verso est rispetto ai quattro punti cardinali terrestri o della volta celeste
 decidere|||47|prendere una decisione
 punteggio||m|42|punteggiamento
-scala
+scala|||47|struttura fissa o mobile formata da gradini e collocata obliquamente rispetto al piano, che permette di superare a…
 nuovo
 separare|||38|dividere qualcosa o qualcuno
 autobus||m|45|mezzo di trasporto pubblico che permette a vari utenti, in cambio di pagamento, di spostarsi all'interno delle città o…
@@ -1210,7 +1191,7 @@ mela||f|41|frutto del melo, di forma sferica con buccia sottile di svariati colo
 carta||f
 capo||m
 rotto|||46|che è stato danneggiato
-bastone||m
+bastone||m|40|pezzo di legno più o meno lavorato, usato per appoggiarsi camminando, per colpire, per eseguire esercizi ginnici
 attaccare|||43|mettere insieme due cose
 volume||m|48|quantità di spazio tridimensionale compresa in una superficie chiusa
 magia||f|44|potere soprannaturale che permette di compiere azioni normalmente impossibili
@@ -1273,6 +1254,7 @@ reazione||f|47|attività o atteggiamento di replica a circostanze avverse
 a priori
 esistere|||43|essere al mondo, nella realtà
 sport||m|50|insieme di competizioni individuali o collettive di natura fisica, svolte in cambio o meno di compenso, per impegnare e…
+vittoria||f|50|conseguimento di un risultato positivo tra coloro che si combattono in uno scontro armato o hanno un "confronto" in una…
 nocciolo||m|35|pianta da frutto della famiglia delle Betulacee cespugliosa che fornisce le nocciole
 menzionare
 medicina||f|47|arte e scienza di definire, curare e prevenire alterazioni di salute
@@ -1496,6 +1478,7 @@ confine||m|46|limite geografico tra territori contigui
 camion||m|42|veicolo a ruote di dimensioni medio-grandi destinato al trasporto di cose oppure se opportunamente attrezzato allo…
 dibattito||m|45|discussione pubblica su un determinato argomento
 fuga||f|46|partenza improvvisa e rapida da un luogo per timore di un evento sfavorevole, dannoso o letale
+fase||f|50|lasso di tempo in cui si muta qualcosa
 tardi|||50|a ora avanzata
 conflitto||m|46|discordia, contrasto tra individui o entità, che può essere gestito pacificamente, con accordi o cappellandosi a regole…
 discussione||f
@@ -1877,7 +1860,7 @@ promuovere
 duro|||46|che oppone resistenza a ogni tipo di pressione; difficile da penetrare
 estrazione||f
 contatore||m|35|chi fa calcoli
-personale||m|52|complesso di dipendenti di un ente ma anche di fabbriche, società, negozi, ecc
+personale||m
 mugnaio||m|26
 vendita al dettaglio
 parlante||mf|35|chi parla
@@ -2402,6 +2385,7 @@ preparazione||f
 reclamo||m|38|lamentela atta a renedere noto un disagio arrecato alla propria persona
 registrazione||f
 esposizione||f
+felice
 vabbè|||44
 otto|||49
 domani
@@ -2852,7 +2836,7 @@ annullare
 esaminare|||40|guardare con attenzione
 costume||m|44|morale comune
 tropicale|||37|relativo ai tropici
-contenuto||m
+contenuto||m|48|tutto quello che si trova all'interno di un contenitore
 brevetto||m|37|attestazione pubblica che notifica il nome di chi ha fatto un'invenzione, cui spetta trarne benefici economici
 senza fine
 attivare|||39|fare funzionare
@@ -3087,7 +3071,6 @@ strega||f|40|donna che la superstizione ritiene dotata di poteri soprannaturali 
 sostituire
 patata||f|38|pianta appartenente alle Solanacee proveniente dall'America
 preferenza||f
-divano||m|43|sedile per più persone, imbottito e provvisto di braccioli e spalliera
 
 marmellata||f
 armonia||f|41|consonanza di suoni
@@ -4276,6 +4259,7 @@ certezza||f|44|quello che si reputa vero
 
 barbiere||m|37|chi per lavoro taglia i capelli e rade la barba (a clienti maschili)
 falco||m|37|uccello rapace di media taglia, la sua classificazione scientifica è falco ( tassonomia)
+coperchio||m|36|definizione mancante; se vuoi, aggiungila tu
 disco combinatore||m
 appetito|||38|sensazione di avere bisogno di mangiare
 sottomarino||m
@@ -4291,6 +4275,7 @@ fuggire|||43|allontanarsi correndo
 
 marcio|||37|andato a male, guastato, putrido, in decomposizione
 gemma||f
+divano||m|43|sedile per più persone, imbottito e provvisto di braccioli e spalliera
 eclissi||f|37|evento astronomico che avviene quando un corpo celeste, per esempio un pianeta o un satellite, si colloca tra una…
 regolare
 carpentiere||m
@@ -4371,6 +4356,7 @@ esploratore||m
 verbale
 schizzo|||34|macchia che si forma quando un liquido o una sostanza colpisce qualcosa schizzando
 corrispondenza
+licenziare
 governativo
 terapeutico
 dare un'occhiata
@@ -4500,6 +4486,7 @@ premessa||f|40|precisazione introduttiva che serve ad anticipare un argomento
 riciclaggio dei rifiuti
 metrica||f|34|struttura ritmica di una composizione in versi
 contabile||m|38|esperto di contabilità
+canna
 tingere|||28
 assemblea|||45|riunione di persone che discutono di problemi d'interesse comune
 duchessa|||37|moglie del duca
@@ -5198,3 +5185,16 @@ circostanza||f
 
 accusa||f|45|attribuzione di una colpa
 nipote||f
+astronauta||mf
+granata|||38|gradazione scura di rosso simile al bordeaux
+smeraldo||m|33|pietra preziosa contenente berillio, cromo, ossigeno e silicio, usata per produrre gioielli
+biondo rame||m
+linfa||f|34|liquido opalino, nei vasi linfatici e negli spazi interstiziali dei tessuti, che trasporta cellule immunitarie dal…
+cavalla||f|29
+fattibile|||35|che si può fare
+condannare
+miniatura||f|36|prodotto di piccoli e minuscoli quadri
+prato||m
+ufficioso|||27
+filo||m
+adattatore||m

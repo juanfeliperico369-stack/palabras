@@ -254,7 +254,7 @@ history|||54|The aggregate of past events, both unrecorded and recorded
 research|||54|Diligent inquiry or examination to seek or revise facts, principles, theories, applications, etc
 research
 large|||54|Of considerable or relatively great size or extent
-win
+win|||54|To reach some destination or object, despite difficulty or toil (now usually intransitive, with preposition or locative…
 wrong|||54|Incorrect or untrue
 room|||54|Space for something, or to carry out an activity
 university
@@ -324,6 +324,7 @@ reason|||53|That which causes something: an efficient cause, a proximate cause
 saying|||54|A proverb or maxim
 form|||53|The shape or visible structure of a thing or person
 development
+heart|||53|A muscular organ that pumps blood through the body, traditionally thought to be the seat of emotion
 minutes|||53|The official notes kept during a meeting
 close|||54|To move a thing, or part of a thing, nearer to another so that the gap or opening between the two is removed
 close
@@ -364,7 +365,6 @@ program|||53|A set of structured activities; a plan of action
 really|||60|In a way or manner that is real, not unreal
 current|||53|The generally unidirectional movement of a gas or fluid
 current
-win|||54|An individual victory
 here|||60|In, on, or at this place (a place perceived to be close to the speaker); compare there
 example|||53|Something that is representative of all such things in a group
 experience
@@ -392,7 +392,6 @@ bit|||54|A small amount of something
 action|||52|The effort of performing or doing something
 self|||52|One individual's personality, character, demeanor, or disposition
 clear|||52|Transparent in colour
-heart|||53|A muscular organ that pumps blood through the body, traditionally thought to be the seat of emotion
 main|||52|Of chief or leading importance; prime, principal
 fun|||53|Amusement, enjoyment or pleasure
 fun
@@ -402,10 +401,8 @@ mother|||52|A female parent, especially of a human
 road|||52|A way used for travelling between places, originally one wide enough to allow foot passengers and horses to travel, now…
 cost
 cut|||52|To perform an incision on, for example with a knife
-fire
 field|||52|A land area free of woodland, cities, and towns; an area of open country
 plan|||53|A drawing showing technical details of a building, machine, etc
-fine|||52|A fee levied as punishment for breaking the law
 rest|||52|Relief from work or activity by sleeping; sleep
 rest
 summer|||52|One of four seasons, traditionally the second, marked by the longest and typically hottest days of the year due to the…
@@ -547,7 +544,6 @@ picture|||51|A representation of anything (as a person, a landscape, a building)
 amount|||51|The total, aggregate or sum of material (not applicable to discrete numbers or units or items in standard English)
 drive
 eat|||51|To consume (something solid or semi-solid, usually food) by putting it into the mouth and swallowing it
-felt|||51|A cloth or stuff made of matted fibres of wool, or wool and fur, fulled or wrought into a compact substance by rolling…
 size|||51|The dimensions or magnitude of a thing; how big something is
 fast|||51|Firmly or securely fixed in place; stable
 middle
@@ -582,7 +578,6 @@ certain|||52|Sure in one's mind, positive; absolutely confident in the truth of 
 original
 role|||52|A character or part played by a performer or actor
 dog|||51|The species Canis familiaris (sometimes designated Canis lupus familiaris), domesticated for thousands of years and of…
-stage|||51|A phase
 serious|||51|Without humor or expression of happiness; grave in manner or disposition
 language|||51|A body of words, and set of methods of combining them (called a grammar), understood by a community and used as a form…
 blood|||51|A vital liquid flowing in the bodies of many types of animals that usually conveys nutrients and oxygen
@@ -593,7 +588,6 @@ cool|||52|Of a mildly low temperature
 decision|||51|The act of deciding
 enjoy|||51|To receive pleasure or satisfaction from something
 situation|||51|The combination of circumstances at a given moment; a state of affairs
-record
 add|||51|To join or unite (e
 article|||51|A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal…
 technology
@@ -625,8 +619,7 @@ council|||51|A committee that leads or governs (e.g. city council, student counc
 likely|||52|Probable; having a greater-than-even chance of occurring
 modern|||51|Pertaining to a current or recent time and style; not ancient
 return|||52|The act of returning
-die
-die|||51|An isohedral polyhedron, usually a cube, with numbers or symbols on each side and thrown in games of chance
+die|||51|To stop living; to become dead; to undergo death
 daughter|||51|One’s female offspring
 bed|||51|A piece of furniture, usually flat and soft, on which to rest or sleep
 voice|||51|Sound uttered by the mouth, especially by human beings in speech or song
@@ -680,7 +673,7 @@ minister|||50|A person who is trained to preach, to perform religious ceremonies
 piece|||50|A part of a larger whole, usually in such a form that it is able to be separated from other parts
 while
 build|||50|To form (something) by combining materials or parts
-straight
+straight|||50|Not crooked, curly, or bent; having a constant direction throughout its length
 card|||50|A playing card
 box|||50|A cuboid space; a cuboid container, often with a hinged lid
 ball|||50|A solid or hollow sphere, or roughly spherical mass
@@ -700,16 +693,12 @@ release|||51|The event of setting (someone or something) free (e
 officer|||50|One who has a position of authority in a hierarchical organization, especially in military, police or government…
 staff|||51|A long, straight, thick wooden rod or stick, especially one used to assist in walking
 code|||51|A short textual designation, often with little relation to the item it represents
-pick|||51|A tool used for digging; a pickaxe
 foreign|||51|Located outside a country or place, especially one's own
 increase
 increase|||51|An amount by which a quantity is increased
 legal|||51|Relating to the law or to lawyers
-cover|||51|A lid
-cover
 election|||51|A process of choosing a leader, members of parliament, councillors, or other representatives by popular vote
 seem|||51|To appear; to look outwardly; to be perceived as
-stuff|||51|To fill by packing or crowding something into; to cram with something; to load to excess
 album|||50|A book specially designed to keep photographs, stamps, or autographs
 student|||50|A person who studies or learns about a particular subject
 store|||50|A place where items may be accumulated or routinely kept
@@ -747,6 +736,7 @@ treatment|||50|The process or manner of treating someone or something
 campaign|||50|A series of operations undertaken to achieve a set goal
 cross|||50|A geometrical figure consisting of two straight lines or bars intersecting each other such that at least one of them is…
 cross
+credit|||50|Reliance on the truth of something said or done; faith; trust
 range|||51|A line or series of mountains, buildings, etc
 region|||50|Any considerable and connected part of a space or surface
 huge|||51|Very large
@@ -758,12 +748,11 @@ travel
 travel|||50|The act of traveling; passage from place to place
 speed|||50|The state of moving quickly or the capacity for rapid motion
 ice|||50|Water in frozen (solid) form
-content
-content|||50|That which is contained
 individual
 message|||50|A communication, or what is communicated; any concept or information conveyed
 interesting
 previous|||50|Prior; occurring before something else, either in time or order
+fair|||50|A community gathering to celebrate and exhibit local achievements
 drop|||50|A small quantity of liquid, just large enough to hold its own rounded shape through surface tension, especially one…
 consider|||50|To think about seriously
 cannot|||51|Can not; be unable to (whether due to physical inability, logical impossibility, etc.)
@@ -777,12 +766,10 @@ help
 truth|||50|True facts, genuine depiction or statements of reality
 lower
 amazing|||51|Causing wonder and amazement; very surprising
-lord|||51|One possessing similar mastery over others
 minute|||50|A unit of time which is one sixtieth of an hour (sixty seconds)
 nature|||50|The way things are, the totality of all things in the physical universe and their order, especially the physical world…
 complete|||51|To finish; to make done; to reach the end
 visit|||50|A single act of visiting
-straight|||50|Something that is not crooked or bent such as a part of a road or track
 sell|||50|To transfer goods or provide services in exchange for money
 dark|||50|A complete or (more often) partial absence of light
 note|||50|A mark or token by which a thing may be known
@@ -802,8 +789,7 @@ clean
 movement|||50|Physical motion between points in space
 code
 super|||51|Of excellent quality, superfine
-pick
-race
+pick|||51|To grasp and pull with the fingers or fingernails
 store
 charge|||50|The amount of money levied for a service
 charge
@@ -846,7 +832,6 @@ leader|||50|Any person who leads or directs
 bar|||49|A solid, more or less rigid object of metal or wood with a uniform cross-section smaller than its length
 annual|||49|Happening once every year
 focus|||50|A point at which reflected or refracted rays of light converge
-credit|||50|Reliance on the truth of something said or done; faith; trust
 battle|||49|A contest, a struggle
 rule|||49|A regulation, law, guideline
 rule
@@ -861,8 +846,6 @@ floor|||49|The interior bottom or surface of a house or building; the supporting
 degree|||49|A completed curriculum of study in tertiary education
 reach|||49|To extend, stretch, or thrust out (for example a limb or object held in the hand)
 successful
-leading|||50|Vertical space added between lines; line spacing
-fair|||50|A community gathering to celebrate and exhibit local achievements
 drop
 tour|||50|A journey through a particular building, estate, country, etc
 positive|||50|Included, present, characterized by affirmation
@@ -878,7 +861,6 @@ wonder|||49|A sense of awe, astonishment and curiosity, inspired by unexpected e
 dance|||49|A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction
 dance
 master|||49|Someone who has control over something or someone
-stock|||49|A store or supply
 access|||50|A way or means of approaching or entering; an entrance; a passage
 worst|||49|Most inferior; doing the least good
 weekend|||49|The break in the working week, usually two days including the traditional holy or sabbath day
@@ -886,9 +868,7 @@ civil|||49|Having to do with people and government office as opposed to the mili
 someone
 professional
 defense|||49|The action of defending or protecting from attack, danger, or injury
-trump|||49|The suit, in a game of cards, that outranks all others
 significant
-fan|||49|A hand-held device consisting of concertinaed material, or slats of material, gathered together at one end, that may be…
 beach|||49|The shore of a body of water, especially when sandy or pebbly
 learning|||49|An act in which something is learned
 effort|||49|The work involved in performing an activity; exertion
@@ -981,6 +961,7 @@ active|||49|Having the power or quality of acting
 agency|||49|The capacity, condition, or state of acting or of exerting power
 meaning|||49|The denotation, referent, or idea connected with a word, expression, or symbol
 coast|||49|The edge of the land where it meets an ocean, sea, gulf, bay, or large lake
+stock|||49|A store or supply
 foot|||49|A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at the…
 weather|||49|The short-term state of the atmosphere at a specific time and place, including the temperature, relative humidity…
 mass|||49|A quantity of matter cohering so as to make one body, or an aggregation of particles or things which collectively make…
@@ -1273,6 +1254,7 @@ reaction|||47|An action or statement in response to a stimulus or other event
 prior|||48|Coming before in order or time; earlier, former, previous
 exist|||47|to be; have existence; have being or reality
 sport|||47|Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics
+victory|||47|The condition or state of having won a battle or competition, or having succeeded in an effort
 core|||47|The central part of a fruit, containing the kernels or seeds
 mention
 medicine|||47|A substance which specifically promotes healing when ingested or consumed in some way; a pharmaceutical drug
@@ -1496,6 +1478,7 @@ border|||47|The line or frontier area separating political or geographical regio
 truck|||46|A small wheel or roller, specifically the wheel of a gun carriage
 debate|||46|An argument, or discussion, usually in an ordered or formal setting, often with more than two people, generally ending…
 escape|||46|The act of leaving a dangerous or unpleasant situation
+phase|||46|A distinguishable part of a sequence or cycle occurring over time
 late
 conflict|||46|A clash or disagreement, often violent, between two or more opposing groups or individuals
 argument|||46|A fact or statement used to support a proposition; a reason
@@ -2402,6 +2385,7 @@ preparation
 complaint|||43|The act of complaining
 registration
 exposure|||44|The condition of being exposed, uncovered, or unprotected
+pleased|||44|Happy, content
 whatever|||51|A holophrastic expression used to dismiss something that the speaker doesn't care about, doesn't think important, or…
 eight|||50|A numerical value equal to 8; the number occurring after seven and before nine
 tomorrow
@@ -3087,7 +3071,6 @@ witch|||41|A person (now usually particularly a woman) who uses magical or super
 substitute
 potato|||41|The edible starchy tuber of the plant species Solanum tuberosum
 preference
-couch|||42|An item of furniture, often upholstered, for the comfortable seating of more than one person; a sofa
 anonymous|||42|Lacking a name; not named, for example an animal not assigned to any species 
 jam|||42|A sweet mixture of fruit boiled with sugar and allowed to congeal. Often spread on bread or toast or used in jam tarts
 harmony|||41|Agreement or accord
@@ -4276,6 +4259,7 @@ certainty|||38|The state of being certain
 supervision
 barber|||38|A person whose profession is cutting the hair and beards of usually male customers
 hawk|||38|A diurnal predatory bird of the family Accipitridae, smaller than an eagle
+lid|||38|The top or cover of a container
 dial|||39|A graduated, circular scale over which a needle moves to show a measurement (such as speed)
 appetite|||39|A desire to eat food or consume drinks
 submarine|||38|A boat that can go underwater
@@ -4291,6 +4275,7 @@ flee|||38|To run away; to escape
 cheese
 rotten|||38|Of perishable items, overridden with bacteria and other infectious agents
 gem|||39|A precious stone, usually of substantial monetary value or prized for its beauty or shine
+sofa|||38|An upholstered seat with a raised back and one or two raised ends, long enough to comfortably accommodate two or more…
 eclipse|||38|An alignment of astronomical objects whereby one object comes between the observer (or notional observer) and another…
 regulate|||39|To dictate policy
 carpenter|||38|A person skilled at carpentry, the trade of cutting and joining timber in order to construct buildings or other…
@@ -4371,6 +4356,7 @@ explorer|||38|One who explores something
 verbal|||39|Of or relating to words
 splash|||38|The sound made by an object hitting a liquid
 correspondence
+dismiss|||38|To discharge; to end the employment or service of
 governmental
 therapeutic
 glance
@@ -4500,6 +4486,7 @@ premise|||38|A proposition antecedently supposed or proved
 recycling|||38|The practice of sorting and collecting waste materials for new use
 metric|||39|A way to measure something
 accountant
+cane|||38|The slender, flexible main stem of a plant such as bamboo, including many species in the grass family Gramineae
 dye
 congregation
 duchess|||38|The wife or widow of a duke
@@ -5198,3 +5185,16 @@ circumstance
 absorption
 accusation
 granddaughter
+astronaut|||36|A member of the crew of a spaceship or other spacecraft that travels beyond Earth's atmosphere, or someone trained to…
+crimson|||36|A deep, slightly bluish red
+emerald|||36|Any of various green gemstones, especially a green transparent form of beryl, highly valued as a precious stone
+auburn|||37|A dark reddish-brown colour, often used to describe hair colour
+sap|||36|The juice of plants of any kind, especially the ascending and descending juices or circulating fluid essential to…
+mare|||36|An adult female horse
+feasible|||37|Able to be done in practice
+condemn|||37|To strongly criticise or denounce; to excoriate
+miniature|||37|Greatly diminished size or form; reduced scale
+meadow|||36|A field or pasture
+unofficial
+yarn|||36|A twisted strand of fibre used for knitting or weaving
+adapter|||36|One who is capable of adapting to differing situations

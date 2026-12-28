@@ -324,6 +324,7 @@ Grund||m|54|Ereignis, welches ein Darauffolgendes hervorgerufen hat
 Sprichwort||n
 Form||f
 Entwicklung||f
+Herz||n|50|das Zentralorgan für den Blutkreislauf
 Protokoll||n|41|schriftliche Aufzeichnung oder Niederschrift nach einem genau definierten Schema
 schließen|||47
 nah|||46|räumlich wenig entfernt
@@ -364,7 +365,6 @@ Programm||n|50|Folge von Anweisungen für eine Maschine (häufig für einen Comp
 wirklich|||58|verstärkt oder betont die Satzaussage
 Strom||m|47|allgemein eine Menge (Informationen, Menschen, Teilchen, Wasser), die sich fließend in eine bestimmte Richtung bewegt
 aktuell|||49|jetzt, in dieser Zeit, in diesem Moment
-Erfolg||m|52|das Gelingen einer Sache
 hier|||63|an diesem Ort
 Beispiel||n|54|Einzelfall, der zufällig aus einer Menge genommen wurde, der als Erklärung oder Nachweis dient
 Erfahrung||f|50|Kenntnis, die jemand durch wiederholte Praxis in einem bestimmten Gebiet bekommt
@@ -392,7 +392,6 @@ Gebiss||n|32|die Gesamtheit der Zähne
 Handlung||f
 Selbst||n|59|die eigene Person in ihrer Gesamtheit
 klar|||56|frei von Unreinheiten oder generell Störendem
-Herzchen||n|32|Diminutiv von Herz
 hauptsächlich
 Spaß||m|52
 lustig|||48|Komik, Witz besitzend; amüsant
@@ -402,10 +401,8 @@ Mutter||f|53|weiblicher Elternteil, der seine Kinder aufzieht und versorgt; Frau
 Straße||f
 kosten|||52|etwas (zum Beispiel in Form von Geld) wert sein, einen Wert oder bestimmten Preis haben
 einschneiden
-feuern|||35|heizen, ein Feuer machen und es unterhalten
 Feld||n|46|Acker; eine Fläche, auf der Pflanzen für eine Ernte angebaut werden
 Plan||m|49|ein durchdachtes Vorhaben, eine Idee oder Vorstellung einer Vorgehensweise
-Geldstrafe||f
 Ruhe||f|49|Abwesenheit von Ablenkung, Störung, Geräusch und Bewegung; (fast völlige) Stille und Bewegungslosigkeit
 ruhen|||39|sich erholen, eine Pause machen
 Sommer||m|51|wärmste Jahreszeit, liegt zwischen Frühling und Herbst, meteorologisch vom 1. Juni bis 31. August
@@ -432,7 +429,7 @@ einschließen
 ähnlich
 Zeitraum||m|45|eine abgegrenzte, abgeschlossene, genau bestimmte Zeit
 Stellung||f|45|berufliche Position
-Schallplatte||f
+Aufnahme||f
 Konto||n|44|Datenstruktur, meist in Form einer Tabelle, die beliebig viele Zeilen und zwei Spalten (Soll und Haben) aufweist
 altern|||34
 Verein||m
@@ -477,7 +474,7 @@ runter|||46|herunter; nach unten
 zerbrechen
 Ergebnis||n|50|das, was bei einem Vorgang herauskommt
 Ausbildung||f
-Klausel||f|35|Boolesche Funktion, die ausschließlich durch die disjunktive Verknüpfung von Literalen gebildet wird
+Begriff||m|49|gedankliche oder semantische Einheit als Konzept, das alle Merkmale eines Gegenstandes oder Sachverhaltes vereint
 hören|||51|mit den Ohren
 Gewalt||f|49|erhebliche oder übermäßige Kraft, dies bei gezieltem Tun gegen Widerstände, oft ohne Legitimation
 zwingen|||42|mit Druck/Gewalt zu etwas bringen
@@ -547,7 +544,6 @@ Bild||n|54|zweidimensionale Darstellung und Wiedergabe in Form eines Gemäldes, 
 Anzahl||f|48|einige; ein gewisser Anteil einer Gesamtzahl
 fahren|||52|sich mit einem Fahrzeug zu Lande fortbewegen
 essen|||53|feste Nahrung oral einnehmen
-Filz||n|33|wirrer Faserstoff, der aus nicht gesponnenen (Tier)haaren oder Wolle durch Zusammenpressen hergestellt wird
 Größe||f|48
 schnell|||55|eine hohe Geschwindigkeit habend, das Gegenteil von langsam
 mittlere|||42
@@ -582,7 +578,6 @@ sicher
 original|||46|ursprünglich, nicht nachgemacht, nicht imitiert
 Rolle||f|52|drehbares, kreisförmiges Rad oder Walze, zum Beispiel
 Hund||m|49|Haustier, dessen Vorfahre der Wolf ist
-Stufe||f|44|meist einzelner Teil einer Treppe, der zum Höher- oder Tiefersteigen dient, Trittfläche
 ernst|||52|ohne Spaß, ohne Scherz, ohne Humor, ohne Ironie
 Sprache||f|51|das Vermögen, die allgemeine Fähigkeit zu sprechen, sich zu verständigen
 Blut||n|47|dem Stoffwechsel dienende, im Körper zirkulierende rote Flüssigkeit
@@ -593,7 +588,6 @@ cool|||48|sich einer ruhigen, beherrschten Aktion oder Art entsprechend verhalte
 Entscheidung||f
 genießen|||46
 Situation||f|50|die Summe momentaner Umstände, die bestimmend auf das Handeln einwirkt
-eintragen|||38|etwas schriftlich festhalten, zum Beispiel in eine Liste oder ein Heft einschreiben
 hinzufügen
 Artikel||m|52|bestimmte Art von Ware
 Technologie||f
@@ -626,7 +620,6 @@ wahrscheinlich
 modern|||42|der Zeit entsprechend, neuzeitlich
 Rückkehr||f|45|das Zurückkommen von einem (entfernten) Aufenthalt in die gewohnte Gegend, nach Hause, eine erneute Ankunft in der…
 sterben|||48|aufhören zu leben
-Würfel||m|37|regelmäßiger geometrischer Körper mit sechs quadratischen Flächen, bei dem alle Winkel 90 Grad betragen
 Tochter||f|51|weiblicher, direkter Nachkomme, direkte Nachkommin
 Bett||n|49|ein Möbelstück, in dem man schläft
 Stimme||f
@@ -649,7 +642,7 @@ Stürmer||m|40|Offensivspieler, dessen Hauptaufgabe darin besteht, Tore zu schie
 verschiedene
 Überprüfung||f
 Ziel||n|52|Ausrichtung oder Endpunkt einer Bestrebung
-Erfolg||m
+Erfolg||m|52|das Gelingen einer Sache
 super
 immer|||62|zu jeder Zeit
 Übung||f|42|Lerntechnik zur aktiven Aneignung einer bestimmten Fertigkeit, das praktische Üben
@@ -698,18 +691,14 @@ Fluss||m|44|größeres, fließendes Gewässer
 Achtung||f|45|Respekt, Ehrfurcht und/oder Wertschätzung vor jemandem oder etwas
 Entlassen||n|44
 Funktionär||m
-Stab||m|39|länglicher zylindrischer Gegenstand
+Personal||n
 Code||m|45|ein System von Übereinkünften, das die eindeutige Zuordnung von Zeichen und Zeichenfolgen zweier verschiedener…
-Hacke||f|33|Gartengerät zum Auflockern der Erde
 fremd|||40|nicht bekannt, fremdartig
 steigen
 Erhöhung||f|42|das Erhöhen, das Höhermachen von etwas
 juristisch
-Deckel||m|39|Vorrichtung zum Abdecken oder Verschließen
-decken|||43|mit der wasserabweisenden Außenschicht versehen
 Wahl||f
 scheinen|||46|Licht aussenden
-füllen
 Album||n|48|Behältnis, ursprünglich in Buchform, das mehrere Sammelobjekte enthalten kann
 Student||m|41|Person, die an einer Universität oder Fachhochschule studiert
 Lager||n|46|Raum oder Gebäude zur geordneten Unterbringung von Waren
@@ -747,6 +736,7 @@ Behandeln||n|44
 Einsatz||m|51|abgegrenzte Aktion zur Erledigung einer Aufgabe
 Kreuz||n|45|für Jesus Christus, für das Christentum, für die christlichen Kirchen, für den Klerus, für die Kreuzigung
 kreuzen|||36|Tiere oder Pflanzen verschiedener Art, Rasse, Gattung oder Sorte zur Paarung beziehungsweise geschlechtlichen…
+Kredit||m|42|meist gegen Zahlung von Zinsen zur Verfügung gestelltes fremdes Kapital
 Gebirge||n|39|zusammenhängende Berggruppe
 Bezirk||m|44|abgegrenztes Gebiet, abgegrenzter Bereich
 riesig|||40|überdimensional groß
@@ -758,12 +748,11 @@ reisen|||47|sich von einem Ort zum nächsten bewegen; eine Reise unternehmen
 Reise||f|49|Fortbewegung von einem Ausgangspunkt zu einem entfernten Ort mit dortigem Aufenthalt und wieder zurück
 Geschwindigkeit||f
 Eis||n|46|Wasser im festen Aggregatzustand; gefrorenes Wasser
-zufrieden
-Stoff||m|44|das Material, die Materie
 Individuum||n
 Nachricht||f
 interessant
 vorhergehend
+Markt||f
 Tropfen||m|42|kleine, kompakte Menge Flüssigkeit; flüssiger Körper mit geschlossener Phasengrenzfläche
 überlegen|||45|jemanden/sich oder etwas mit einer Decke, einem Tuch oder dergleichen zudecken, bedecken
 nicht können
@@ -777,12 +766,10 @@ Hilfe
 Wahrheit||f|49|was wahr ist, was Bestand hat
 herunterlassen
 erstaunlich
-
 Minute||f|48|der 60. Teil einer Stunde
 Natur||f|49|Welt der Natur (im Gegensatz zu der durch den Menschen geschaffenen Welt der Kultur)
 beenden|||44|mit etwas aufhören, etwas zum Abschluss bringen, eine Tätigkeit einstellen
 Besuch||m|49|vorübergehendes Aufsuchen des Aufenthaltsorts einer Person, vorübergehendes Aufsuchen eines Gebäudes oder einer…
-Straße||f
 verkaufen|||48|einen Gegenstand, eine Ware gegen Geld abgeben
 Dunkelheit||f
 Notiz||f|36|kurze schriftliche Aufzeichnung
@@ -803,7 +790,6 @@ Bewegung||f|49|Zustand jenseits der Ruhe
 programmieren
 super|||52|außergewöhnlich, sehr gut
 pflücken|||32|mit den Fingern abrupfen oder abbrechen
-rasen|||41|sich (übermäßig) schnell bewegen
 lagern|||40|etwas für eine spätere Verwendung an einem vorgesehenen Ort ablegen
 Sturmangriff||m
 aufladen|||35|etwas auf etwas – meist ein Fahrzeug – bringen, heben oder laden
@@ -846,7 +832,6 @@ Anführer||m|40|Person, die eine Gruppe leitet
 Bar||f|46|Maßeinheit für den Druck; 1 bar = 10⁵ N/m² = 10⁵ Pa
 jährlich|||46|jedes Jahr; von Jahr zu Jahr; Jahr für Jahr
 Fokus||m|44|Punkt, in dem sich achsenparallel einfallende Strahlen nach der Brechung durch eine Linse bzw
-Ehre||f|45|innere Würde, die ein Mensch sich selbst gegenüber empfindet
 Kampf||m
 Regel||f|50|Verhaltensvorschrift
 herrschen|||39|Macht über jemand oder etwas ausüben
@@ -861,8 +846,6 @@ Boden||m|50|die Erdoberfläche
 Diplom||n|40|Urkunde, mit der jemand für eine bestimmte Leistung/Leistungen geehrt wird
 erreichen|||50|zu jemandem oder zu etwas hingelangen
 erfolgreich
-Zeilenabstand||m
-Jahrmarkt||m|32|ursprünglich ein nur einmal, nunmehr auch mehrmals im Jahr zur selben Zeit stattfindender mehrtägiger Markt mit…
 fallen lassen
 Tour||f|47|Reise, Weg oder Bewegung mit in der Regel identischem Ausgangs- und Zielort
 positiv|||48|erfreulich, erwünscht, wünschenswert; gut
@@ -878,7 +861,6 @@ Wunder||n|47|etwas, das über das alltägliche Verständnis hinausgeht; eine Üb
 Tanz||m|44|Bewegungsablauf, der zu Musik oder rhythmischen Geräuschen ausgeführt wird
 tanzen|||44|sich rhythmisch bewegen, meist zu Musik
 Meister|||48|gewerblich-technische Meister seines Fachs, der seinerseits einen angehenden Gesellen oder Facharbeiter ausbilden darf
-Aktie||f|41|Anteilsschein am Grundkapital einer Aktiengesellschaft
 Zugang||m|46|das Herangehen an etwas, das Hineingehen in etwas
 schlechteste
 Wochenende||n
@@ -886,9 +868,7 @@ zivil|||35|der bürgerlichen Gesellschaft, keiner militärischen Organisation an
 einer
 professionell||m
 Verteidigung||f
-Trumpf||m|34|stechende Farbe oder bestimmte, bevorrechtigte Karte, Trumpfkarte
 signifikant
-Fächer||m|39|Gegenstand zum Zuwedeln von kühlender Luft
 Strand||m|44|in ein Gewässer hineinragender, langgestreckter, flacher, sandiger oder kiesiger Streifen Land, besonders der bespülte…
 Lernen||n|51|Erwerb von Fähigkeiten, Fertigkeiten oder Kenntnissen
 Aufwand||m|44|die benötigte Energie oder Arbeit, um eine Handlung durchzuführen oder etwas herzustellen
@@ -981,6 +961,7 @@ aktiv|||49|in einer bestimmten Hinsicht tätig, engagiert
 Agentur||f|43|Büro, das Vermittlungsdienstleistungen erbringt oder die Interessenvertretung für seine Kunden übernimmt
 Bedeutung||f|50|Sinn einer Information, Handlung oder Sache
 Küste||f|43|Grenzsaum zwischen Land und Meer
+Lager
 Fuß||m|48
 Wetter||n|48|aktueller Zustand der Atmosphäre an einem bestimmten Ort und zu einer bestimmten Zeit
 Masse||f|47|die Ursache, dass der Materie Trägheit und Schwere (Gravitation) eigen sind
@@ -1184,7 +1165,7 @@ Punkt||m|50|etwas in jeder Richtung sehr Kleines, das fast keinen Platz einnimmt
 geduldig|||37|Geduld habend
 Patient||m|42|kranke Person, die medizinisch behandelt oder betreut wird
 glücklich|||49|Glück oder Erfolg habend
-Begriff||m|49|gedankliche oder semantische Einheit als Konzept, das alle Merkmale eines Gegenstandes oder Sachverhaltes vereint
+Begriff||m
 Geburt||f|45|Zeitpunkt nach der Entbindung
 Software||f|46|Programm oder deren Gesamtheit zur Verwendung auf einem Computer oder einem anderen Gerät mit steuerbaren Schaltkreisen
 Brücke||f|46|künstlicher Weg zur Überquerung eines Hindernisses
@@ -1273,6 +1254,7 @@ Reaktion||f|46|Handlung beziehungsweise Wirkung, die aus einer vorhergehenden Ha
 a priori
 bestehen|||48|erfolgreich absolvieren
 Sport||m|50|intensive körperliche und/oder geistige Betätigung mit Leistungsanspruch
+Sieg||m|49|das Gewinnen eines (Wett-)Kampfes/eines Spiels/einer militärischen Auseinandersetzung
 Kerngehäuse||m
 erwähnen|||42
 Medizin||f|46|wissenschaftliche Heilkunde
@@ -1391,7 +1373,7 @@ Sessel||m|38|einsitziges Polstermöbelstück
 Strahl||m|35|einseitig infinite Linie, die an einem festen Punkt beginnt
 fliegen|||47|sich ohne Bodenkontakt in der Luft, im freien Raum fortbewegen (mithilfe von Flügeln, eines Antriebs, eines Flugzeugs…
 einladen
-Ehre||f
+Ehre||f|45|innere Würde, die ein Mensch sich selbst gegenüber empfindet
 Untersuchung||f
 Einöde||f|30|einsame Gegend, abgelegener Ort
 erste|||56
@@ -1496,6 +1478,7 @@ Grenze||f
 LKW||m|45
 Debatte||f|45|Streitgespräch, das bestimmten Regeln folgt
 Flucht||f|45|rasches Entfliehen von einer Sache, die Gefahr oder Unglück verheißt
+Phase||f|45|stetig verlaufender Entwicklungsabschnitt oder stetiger zeitlicher Ablauf
 spät
 Konflikt||m|44|Gegensatz von Meinungen oder Interessen
 Diskussion||f
@@ -2370,7 +2353,7 @@ reflektieren
 Ufer||n|42|Randbereich zwischen Gewässer und Land
 Infektion||f|40|Übertragung von Krankheitserregern
 Beteiligung||f
-Herz||n|50|das Zentralorgan für den Blutkreislauf
+Herz||n
 verbinden|||43|mit einer Binde abdecken, mit einem Verband versorgen
 aggressiv|||40|angriffslustig und gewaltbereit
 Jacke||f|42|ein Bekleidungsstück für Männer und Frauen, welches zum Bedecken des Oberkörpers vorgesehen ist
@@ -2402,6 +2385,7 @@ Vorbereitung||f
 Klage||f|43|sprachlich gefasste Äußerung unlustvoller Gefühle von Schmerz, Leid oder Trauer, etwa über den Tod eines Menschen
 Registrierung||f
 Kontakt||m
+froh
 naja|||48|na ja
 acht|||50|die Kardinalzahl zwischen sieben und neun
 morgen|||54|am Tag nach dem heutigen Tag; am folgenden, kommenden Tag
@@ -2653,7 +2637,7 @@ Tunnel||m|42|längere Unterführung, Durchbruch durch Bergmassive oder unter beb
 Streifen||m|43|ein langer, schmaler, farblich abgehobener Abschnitt von einer Fläche
 Popularität||f
 munizipal
-Stab||m
+Stab||m|39|länglicher zylindrischer Gegenstand
 Foto||n|50|mit Hilfe eines Fotoapparates erzeugtes Bild – Kurzform für Fotografie
 fotografieren
 Gaunersprache||f
@@ -3087,7 +3071,6 @@ Hexe||f|38|weibliches, bösgesinntes und dämonisches Märchen- oder Sagenwesen 
 ersetzen
 Kartoffel||f|37|eine Nutzpflanze mit weiß-bläulichen Blüten und grünen Beeren
 Vorliebe||f|37|ein besonderes Interesse für eine Person oder Sache
-Sofa||n|42|gepolstertes Sitzmöbel für mindestens zwei Personen mit Arm- und Rückenlehnen
 namenlos|||27
 Marmelade||f|36|mit Zucker eingekochtes Fruchtmark beziehungsweise eingekochte reife Früchte oder Beeren, die als Brotaufstrich…
 Harmonie||f|39|gute Übereinstimmung, vor allem zwischen Partnern
@@ -3566,7 +3549,7 @@ Verneinung||f
 plötzlich|||50
 Funke||m|36|kleines, in der Luft verbrennendes glühendes Teilchen
 Wut||f|43|starke Gemütserregung, ein Gefühl großen Ärgers, oft in Verbindung mit aggressivem Verhalten
-rasen
+rasen|||41|sich (übermäßig) schnell bewegen
 Foul||n|35|Regelverstoß, bei dem der Gegenspieler mit unfairen und unsportlichen Mitteln benachteiligt wird
 Milliarde|||38
 betteln|||36|inständig um etwas bitten
@@ -4246,7 +4229,7 @@ Quiz||n|36|Frage-und-Antwort-Spiel, bei dem die Antworten meist innerhalb einer 
 Satz||m|49|abgeschlossener, nach grammatischen Regeln aufgebauter, sprachlich geäußerter Gedanke
 zufällig
 Nickel||n|36|silbrig-weißes chemisches Element mit der Ordnungszahl 28, das zur Serie der Übergangsmetalle gehört
-Würfel||m
+Würfel||m|37|regelmäßiger geometrischer Körper mit sechs quadratischen Flächen, bei dem alle Winkel 90 Grad betragen
 Yacht||f|35|schnelles und leichtes Segel- oder Motorschiff, welches für sportliche und Freizeitaktivitäten genutzt wird
 Anpassung||f|41|das Sicheinstellen auf jemanden; Vorgang oder Ergebnis des sich Einstellens auf etwas
 Nichte||f|37|Tochter der Schwester oder des Bruders , im weiteren Sinne auch des Schwagers oder der Schwägerin
@@ -4276,6 +4259,7 @@ Gewissheit||f
 Aufsicht||f|39|die Beobachtung, Kontrolle, Überwachung von etwas
 Barbier||m|30|Bezeichnung für einen veralteten Beruf
 Bussard||m|25
+Deckel||m|39|Vorrichtung zum Abdecken oder Verschließen
 Wählscheibe||f
 Appetit|||38|Lust zu, am Essen, das Verlangen zu essen
 Unterseeboot||n
@@ -4291,6 +4275,7 @@ fliehen|||41|schnelles Verlassen eines Ortes beispielsweise aufgrund befürchtet
 Spaghetti|||36
 faul
 Edelstein||m
+Sofa||n|42|gepolstertes Sitzmöbel für mindestens zwei Personen mit Arm- und Rückenlehnen
 Finsternis||f
 regeln|||48|anordnen oder vereinbaren, wie etwas auszuführen sei, um einen gewünschten Zustand zu erreichen
 Zimmermann||m
@@ -4371,6 +4356,7 @@ Forscher||m
 wörtlich|||39|im genauen Wortlaut
 Platschen||n
 Briefwechsel||m
+entlassen|||44|jemandem erlauben zu gehen
 
 therapeutisch
 blicken|||42|seinen Blick auf jemanden/etwas wenden und es bewusst wahrnehmen
@@ -4500,6 +4486,7 @@ Voraussetzung||f
 Recycling||n|35|Wiederverwertung von Abfallstoffen zur Herstellung von neuen Produkten
 Metrik||f|30|allgemein: Messsystem, Verfahren zur Messung quantifizierbarer Einheiten, Größen
 Buchhalter||m
+Rohr||n
 färben
 Gemeindeversammlung||f
 Herzogin||f|36|weibliche Person, die die Würde/das Amt eines Herzogs innehat
@@ -5198,3 +5185,16 @@ Umstand||m|40|Situation und besondere Verhältnisse, die für ein Geschehen beme
 Absorption||f
 Anklage||f
 Enkelin||f|36|weibliches Kind von Sohn oder Tochter (Kindes-Kind) oder weibliche Nachfahrin der zweiten Generation
+Astronaut||m|33|Weltraumfahrer (besonders der westlichen Weltgemeinschaft), der an einem Raumflug teilnimmt
+Purpur||n|29
+Smaragd||m|29
+Rotbraun||n|28
+Saft||m
+Stute||f|35|weibliches Tier der Familien Pferde (Equidae) und Kamele (Camelidae)
+machbar|||38|so, dass man es durchführen/machen kann
+verurteilen
+Miniatur||f|33|kleines Bild
+Wiese||f|41|gehölzfreie Grasfluren auf häufig feuchten Böden, in denen Gräser und Kräuter vorherrschen, meistens landwirtschaftlich…
+inoffiziell
+Garn||n|32|gesponnener Faden
+Adapter||m|34|technische Einrichtung zur Anpassung zwischen zwei miteinander zu verbindenden Komponenten mit unterschiedlicher…

@@ -324,6 +324,7 @@ raison||f|55|Faculté intellectuelle par laquelle l’homme connaît, juge et se
 dicton||m|32|Mot ou phrase qui a pris la forme d'une référence à l'expérience, au savoir des anciens
 forme||f|54|Aspect extérieur, configuration caractéristique ou particulière d’une chose
 développement||m
+cœur||m|52|Organe musculaire, creux et pulsatile assurant la circulation sanguine dans le corps humain ou animal
 procès-verbal||m
 fermer|||45|Clore ce qui était ouvert, par une porte, un couvercle, une trappe, etc
 proche|||50|Qui est voisin, qui est près de quelqu’un, de quelque chose
@@ -364,7 +365,6 @@ programme||m|52|Écrit donnant le détail d’un événement ou d’une successi
 vraiment|||58|Effectivement ; véritablement , d’une manière vraie ; réellement
 courant||m|50|Déplacement ordonné d’un fluide
 présent
-victoire||f|50|Avantage qu’on remporte sur les ennemis dans une guerre, dans une bataille
 ici|||57|Il marque la proximité immédiate dans l’espace par rapport à soi
 exemple||m|54|Ce qui peut servir de modèle, ce qui peut être imité
 expérience||f
@@ -392,7 +392,6 @@ mors||m|29|Ensemble des pièces de fer qui servent à brider un cheval, comme l�
 action||f|52|Opération par laquelle se produit un effet ; influence de l’être qui agit
 soi||m|49|En Thaïlande, rue ou ruelle d’importance secondaire, qui coupe perpendiculairement une rue ou route principale (thanon…
 clair|||49|Qui a l’éclat du jour, de la lumière
-cœur||m|52|Organe musculaire, creux et pulsatile assurant la circulation sanguine dans le corps humain ou animal
 principal
 amusement||m|34|Ce qui amuse
 amusant|||40|Qui amuse, qui divertit
@@ -402,10 +401,8 @@ mère||f|54|Femme qui a donné naissance à au moins un enfant
 route||f|52|Voie praticable par les voitures en dehors des agglomérations
 coûter|||39|Valoir tel ou tel prix d’achat
 couper|||45|Diviser un corps continu, avec quelque chose de tranchant
-mettre à la porte
 champ||m|48|Parcelle de terre utilisée pour l’agriculture
 schéma||m|41|Tracé figurant d’une façon simplifiée la disposition d’un bâtiment, d’un appareil, d’un organe, etc
-amende||f|43|Peine pécuniaire imposée par la justice
 repos||m|44|Privation, cessation de mouvement, d’activité ou d’effort
 se reposer
 été||m|62|La plus chaude des quatre saisons de l’année
@@ -432,7 +429,7 @@ comprendre
 similaire|||43|Qui est homogène
 période||f|52|Temps qu’une chose met à accomplir les phases de sa durée
 place||f
-disque||m|45|Disque intervertébral. Cartilage entre deux vertèbres
+enregistrement||m
 compte||m|56|Action de compter, dénombrement, calcul opéré sur tel ou tel ensemble de choses ; résultat de cette action
 vieillir|||35|Devenir vieux
 club||m|52|Association groupant des membres ayant des activités collectives, des intérêts communs
@@ -477,7 +474,7 @@ heure||f|54|Unité de mesure du temps, compatible avec le Système international
 se rompre
 résultat||m|50|Ce qui résulte, ce qui s’ensuit d’une délibération, d’un principe, d’une opération, d’un évènement, etc
 entraînement||m
-limite||f|49|Restriction ; point réel fini au-delà duquel on ne doit pas aller
+terme||m|52|Fin d’un espace à parcourir
 entendre|||50|Percevoir un son
 force||f|52|Faculté naturelle d’agir vigoureusement, en particulier en parlant de l’être humain et des animaux
 forcer|||43|Briser, rompre, ouvrir quelque chose avec violence
@@ -547,7 +544,6 @@ image||f|51|Représentation d’êtres ou d’objets par le dessin, la peinture,
 montant||m|47|Pièce de bois, de pierre ou de fer, posée verticalement dans certains ouvrages de menuiserie, de serrurerie, etc
 conduire|||46|Mener, guider, diriger vers un lieu déterminé
 manger|||50|Mâcher et avaler un aliment dans le but de se nourrir
-feutre||m|32|Étoffe non tissée constituée de poils ou de fibres de laine agglomérées ensemble par soufflage, et mise sous pression…
 taille||f|49|Coupe ; manière dont on coupe certaines choses, dont elles sont taillées
 rapide|||48|Qui se meut avec vitesse
 moyen|||53|Qui se situe entre deux extrémités
@@ -582,7 +578,6 @@ certain|||51|Indubitable
 original
 rôle||m|51|Rouleau de papier, de parchemin, sur lequel on écrivait des actes, des titres
 chien||m|49|Mammifère carnivore de la famille des Canidés, apparenté au loup (dont il est considéré comme une sous-espèce) et…
-étape||f|47|Lieux d'arrêt et de repos le long d'un trajet
 sérieux|||50|Qui est grave ; qui agit avec réflexion
 langue||f|51|Organe musculaire charnu et mobile, situé à l’intérieur de la bouche, et permettant de percevoir le sens du goût et…
 sang||m|50|Organe liquide constitué de globules rouges, de cellules immunitaires (globules blancs) et de plaquettes sanguines…
@@ -593,7 +588,6 @@ chouette|||41|Qui plaît (à celui qui emploie le mot) ; sympa
 décision||f|50|Action de décider ou résultat de cette action
 profiter de
 situation||f|53|Position d’une ville, d’un château, d’une maison, d’un jardin, etc
-enregistrer
 ajouter|||47|Mettre en plus
 article||m|54|Phalange de la main ou du pied
 technologie||f
@@ -626,7 +620,6 @@ probable|||44|Qui a une apparence de vérité, qui paraît fondé en raison
 moderne|||47|Qui est soit de notre temps, soit d’un temps plus ou moins rapproché du nôtre, par opposition à antique, à ancien
 retour||m|53|Tour en sens contraire
 mourir|||48|Cesser de vivre ; devenir mort
-dé||m
 fille||f
 lit||m|50|Meuble sur lequel on se couche pour dormir, généralement composé d’un cadre de bois ou de métal, qu’on garnit d’un…
 voix||f
@@ -698,18 +691,14 @@ fleuve||m|43|Cours d’eau qui se jette généralement dans la mer ou dans l’o
 respect||m|49|Sentiment de considération, d’égard envers quelqu’un ou quelque chose, manifesté par une attitude déférente envers…
 lâcher||m|42|Action de lâcher dans l'espace environnant ; lâchage
 fonctionnaire||m
-bâton||m|41|Morceau de bois assez long, qu’on peut tenir à la main et qui sert d’appui, d'arme, de hampe et peut être utilisé à…
+personnel||m|50|Ensemble des personnes attachées à un service public, à une entreprise privée, à une maison 
 code||m|50|Ensemble de lois ou d’ordonnances relatives à une matière spéciale ou réunies par le législateur
-pioche||f|33|Outil composé d'un fer emmanché, à une pointe d'un côté et un tranchant de l'autre, ou, à deux pointes
 étranger
 augmenter|||46|Rendre une quantité plus grande
 
 juridique|||44|Relatif au droit
-couvercle||m|35|Pièce fixée ou non à un récipient et qui s’adapte à son ouverture pour le fermer plus ou moins hermétiquement
-couvrir|||43|Garnir, revêtir, pour protéger ou orner en appliquant, en déposant quelque chose
 élection||f|48|Action d’élire, choix fait par la voie des suffrages
 paraître|||43|Être exposé à la vue ; se faire ou se laisser voir ; se manifester
-bourrer|||31|Garnir de bourre
 album||m|49|Classeur, cahier ou registre destiné à recevoir des photographies, des dessins, des autographes, des cartes postales…
 étudiant||m|45|Celui qui suit les cours d’une université ou d’un autre établissement d’enseignement supérieur
 entrepôt||m|37|Lieu où l’on met des marchandises en dépôt
@@ -747,6 +736,7 @@ traitement||m
 campagne||f|51|Plaine, pays plat et découvert, considérée surtout par rapport à sa culture, à ses productions
 croix||f|46|Intersection formée par deux éléments qui se croisent
 traverser|||42|Passer à travers, d’un côté à l’autre
+crédit||m|47|Réputation d’être solvable et de bien payer, qui fait que l’on trouve aisément à emprunter
 chaîne|||48|Succession d’anneaux ou maillons, enserrés les uns dans les autres
 région||f|53|Vaste territoire ; étendue de pays
 énorme|||47|Très grand; qui excède de beaucoup la grandeur ou la grosseur habituelle
@@ -758,12 +748,11 @@ voyager|||43|Faire un ou des voyages, se déplacer selon un itinéraire d’une 
 voyage||m|50|Action de se déplacer par un chemin plus ou moins long pour se rendre d’une ville dans une autre, d’un pays dans un…
 vitesse||f|49|Allure, rapidité lors d’un mouvement
 glace||f|46|ou Eau à l’état solide
-content|||47|Satisfait, heureux
-contenu||m|47|Ensemble de choses se trouvant à l’intérieur d’un récipient ou d’un ensemble
 individu||m|45|Entité autonome qui ne peut être ni partagée ni divisée sans perdre les caractéristiques qui lui sont propres
 message||m|51|Charge ou commission de dire ou de porter quelque chose
 intéressant
 précédent
+marché||m
 goutte||f|40|Très petite quantité d’un liquide qui se détache avec une forme sphérique
 considérer
 ne pas pouvoir
@@ -777,12 +766,10 @@ marquer|||43|Distinguer une chose d’une autre au moyen d’une marque
 vérité||f|50|Caractère de ce qui est vrai, conformité d’un récit, d’une relation avec un fait, de ce que l’on dit avec ce que l’on…
 faire descendre
 étonnant|||43|Qui étonne, qui surprend
-châtelain|||32|Résident d’un château de plaisance
 minute||f|47|Unité de mesure de temps, compatible avec le Système international, et qui compte soixante secondes
 nature||f|51|Ensemble des êtres et des choses, monde, univers. Ensemble en tant qu’ordonné et régi par des lois
 accomplir|||41|Achever entièrement
 visite||f|49|Action d’aller voir quelqu’un par civilité ou par devoir
-suite||f
 vendre|||48|Aliéner une chose, transporter, céder à quelqu’un la propriété d’une chose pour un certain prix, contre une somme…
 noir||m
 note||f|50|Marque que l’on inscrit en quelque endroit d’un livre, d’un écrit
@@ -803,7 +790,6 @@ mouvement||m|51|Transport d’un corps ou d’une de ses parties d’un lieu, d�
 programmer
 super|||53|Très bien, épatant
 cueillir|||34|Détacher des fruits, des fleurs, des légumes de leurs branches ou de leurs tiges
-s'élancer
 stocker|||37|Conserver en dépôt, entreposer
 charge||f|50|Ce qui pèse
 charger|||41|Garnir d’une charge
@@ -846,7 +832,6 @@ chef||m
 bar||m|46|Comptoir où se servent les boissons
 annuel|||43|Qui dure un an
 foyer||m
-crédit||m|47|Réputation d’être solvable et de bien payer, qui fait que l’on trouve aisément à emprunter
 lutte||f
 règle||f|47|Instrument de bois, de métal ou de quelque autre matière, qui sert à guider la main quand on veut tracer des lignes…
 régler
@@ -861,8 +846,6 @@ sol||m
 diplôme||m|44|Charte, titre, acte émané de princes ou de seigneurs, et relatif à des privilèges, à des fondations, etc
 atteindre|||47|Toucher de loin au moyen d’un projectile
 ayant du succès
-interligne||m
-foire||f|41|Fête populaire qui a lieu à certaines dates de l’année
 laisser tomber
 voyage||m
 positif|||44|Qui est certain, constant et sûr
@@ -878,7 +861,6 @@ merveille||f|40|Chose qui cause une grande admiration
 danse||f|47|Mouvement du corps exécuté en cadence, à pas mesurés, et au son d’instruments ou de la voix
 danser|||42|Exécuter une danse
 maître||m|50|Personne qui exerce son autorité
-action||f
 accès||m|50|Action, endroit, ou facilité plus ou moins grande d’accéder dans un lieu, physique ou virtuel
 pire|||51|Comparatif de mauvais. Plus mauvais, plus défectueux, plus nuisible
 weekend||m|40
@@ -886,9 +868,7 @@ civil
 quelqu'un
 
 défense||f|50|Action de défendre, de se défendre
-atout||m|38|Carte de la même couleur que celle qui retourne, ou qui, suivant une convention, l’emporte sur les autres
 significatif
-éventail||m|36|Petit dispositif demi-circulaire, composé de lames légères d’ivoire, de nacre, de bois, etc
 plage||f|46|Étendue de sable ou de galets bordant un plan d’eau
 apprentissage||m
 effort||m|46|Action de s’efforcer
@@ -924,7 +904,7 @@ commission||f
 scène||f|51|Partie du théâtre où les acteurs jouent devant le public
 fermé|||45|Qui n’est pas ouvert
 dommage||m|47|Dégât matériel ou préjudice moral
-content
+content|||47|Satisfait, heureux
 jamais
 coche||m|32|Ancien chariot couvert dont le corps n’était pas suspendu et dans lequel on voyageait
 professeur||m
@@ -981,6 +961,7 @@ actif|||45|Qui agit ou qui a la vertu d’agir
 agence||f|47|Organisme gérant des affaires pour le compte d'autrui
 sens||m
 côte||f|48|Chacun des os qui forment la cage thoracique
+stock||m|42|Entrepôt, réserve
 pied||m|50|Partie du corps humain située à l’extrémité des jambes
 temps||m
 masse||f|47|Amas de plusieurs parties qui font corps ensemble
@@ -1273,6 +1254,7 @@ réaction||f|47|Action d’un corps sur un autre qui agit ou vient d’agir sur 
 a priori
 exister|||42|Être actuellement, en acte ne pas être imaginé, en puissance, mais avoir une réalité
 sport||m|50|Quelqu’une des sortes d’exercices physiques, de jeux d’adresse ou de force
+victoire||f|50|Avantage qu’on remporte sur les ennemis dans une guerre, dans une bataille
 cœur||m
 mentionner
 médicament||m
@@ -1358,7 +1340,7 @@ s'habiller
 océan||m|44|Étendue d’eau salée couvrant la majeure partie de la Terre
 en vie
 ennemi||m|46|Concept antagoniste, en conflit avec un autre
-limite||f
+limite||f|49|Restriction ; point réel fini au-delà duquel on ne doit pas aller
 ordre||m
 bière||f|45|Boisson alcoolique fabriquée à partir des parties glucidiques de végétaux et d’eau, soumise à fermentation
 lune||f|46|Satellite naturel de la Terre, qui tourne autour de celle-ci en un cycle de vingt-sept jours sept heures quarante-trois…
@@ -1496,6 +1478,7 @@ frontière||f|46|Les limites d’un état ou d’une contrée en tant qu’elles
 camion||m|43|Véhicule terrestre automobile équipé d’un, deux ou trois essieux directeurs ainsi que de un à trois essieux porteurs et…
 débat||m|48|Action de débattre
 évasion||f|40|Action de s’évader
+phase|||47|États successifs par lesquels passent certains phénomènes de la vie, de l’histoire
 tard
 conflit||m|46|Lutte armée, combat entre deux ou plusieurs personnes ou puissances qui se disputent un droit
 querelle||f|36|Contestation, démêlé, dispute mêlée d’aigreur et d’animosité
@@ -1877,7 +1860,7 @@ promouvoir
 sévère|||42|Qui est rigide ou sans indulgence
 extraction minière
 compteur||m|39|Celui qui compte
-personnel||m|50|Ensemble des personnes attachées à un service public, à une entreprise privée, à une maison 
+personnel||m
 meunier||m|36|Personne qui possède ou qui exploite un moulin ou une minoterie 
 vente au détail||f
 parleur||m|34|Celui qui parle beaucoup, qui parle trop
@@ -2402,6 +2385,7 @@ préparation||f
 plainte||f|45|Gémissement ; lamentation
 enregistrement||m
 exposition||f
+content
 c'est ça !
 huit|||49
 demain
@@ -2852,7 +2836,7 @@ annuler|||41|Rendre nul
 examiner|||41|Observer avec attention, avec réflexion
 costume||m|42|Manière spécifique de se vêtir avec une connotation historique ou régionale
 tropical|||34|Relatif aux tropiques
-contenu||m
+contenu||m|47|Ensemble de choses se trouvant à l’intérieur d’un récipient ou d’un ensemble
 brevet||m|41|Titre ou diplôme qui était délivré au nom de l’état
 infini|||40|Qui n’a ni commencement ni fin, qui est sans bornes et sans limites
 permettre|||49|Donner liberté, pouvoir de faire, de dire
@@ -3087,7 +3071,6 @@ sorcière||f|38|Femme à qui on attribue le pouvoir surnaturel de lancer des sor
 mettre en place de
 pomme de terre||f
 préférence||f
-canapé||m|42|Sorte de siège long à dossier, où plusieurs personnes peuvent être assises ensemble et qui peut servir aussi de lit de…
 anonyme|||42|Qui n’a pas de nom
 confiture||f|35|Mélange gélifié de sucre, de pulpe ou de purée d'une ou plusieurs espèces de fruits
 harmonie||f|40|Concours et accord de divers sons
@@ -3498,7 +3481,7 @@ skier|||31|Se déplacer sur la neige en utilisant des skis
 disponibilité||f
 spiritueux||m
 poignet||m|38|Articulation par laquelle l’avant-bras se joint à la main
-disque||m
+disque||m|45|Disque intervertébral. Cartilage entre deux vertèbres
 musicien||m|40|Personne qui joue ou compose de la musique
 cent
 neveu||m|41|Fils du frère ou de la sœur
@@ -4276,6 +4259,7 @@ certitude||f|40|Assurance pleine et entière d’une chose
 surveillance||f
 coiffeur||m|37|Personne dont le métier est de couper et coiffer les cheveux, et éventuellement la barbe
 autour||m|52|Oiseau de proie de l’ordre des Accipitriformes, famille des Accipitridés, dont certaines espèces sont utilisées en…
+couvercle||m|35|Pièce fixée ou non à un récipient et qui s’adapte à son ouverture pour le fermer plus ou moins hermétiquement
 cadran||m|34|Surface sur laquelle sont tracés les chiffres des heures et où la marche du temps est indiquée soit par l’ombre d’un…
 appétit||m|40|Désir sélectif pour combler une sensation de faim, en parlant de l’alimentation
 sous-marin||m
@@ -4291,6 +4275,7 @@ s'enfuir
 ouistiti
 pourri|||40|ou Qui est en état de pourriture ou de corruption
 joyau||m|32|Ornement précieux d’or, d’argent, de pierreries, qui sert à la parure, comme les bracelets, les pendants d’oreilles, etc
+canapé||m|42|Sorte de siège long à dossier, où plusieurs personnes peuvent être assises ensemble et qui peut servir aussi de lit de…
 éclipse||f|36|Occultation totale ou partielle d'un corps céleste par un autre
 régler|||45|Tirer avec la règle des lignes droites sur du papier, du carton, etc
 menuisier||m|32|Artisan qui travaille le bois pour en faire des meubles ou des pièces utiles pour les bâtiments
@@ -4371,6 +4356,7 @@ explorateur||m
 verbal|||37|Qui est relatif aux mots, au langage (écrit ou oral)
 plouf||m|28
 correspondance||f
+renvoyer|||40|Envoyer à nouveau
 gouvernemental
 thérapeutique
 jeter un coup d’œil
@@ -4500,6 +4486,7 @@ prémisse||f|28|Chacune des deux propositions d’un syllogisme, la majeure et l
 recyclage||m|38|Action de recycler
 métrique||f|33|Connaissance de la quantité métrique et des différentes espèces de vers, dans les langues prosodiques
 comptable||mf|40|Celui, celle qui fait profession de tenir la comptabilité
+canne
 teindre|||29|Faire prendre à une étoffe ou à autre chose une couleur différente de celle qu’elle avait, en la plongeant dans un…
 assemblée des fidèles||f
 duchesse||f|39|Épouse d’un duc
@@ -5198,3 +5185,16 @@ circonstance||f
 absorption||f
 accusation||f
 petite-fille||f
+astronaute||mf
+cramoisi||m|25
+émeraude||f|32|Minéral du groupe des silicates, sous-groupe des cyclosilicates, variété de béryl, dont la couleur verte provient de…
+roux||m|42|Couleur rousse, d’un rouge très orangé. #AD4F09
+sève||f|32|Liquide nutritif formé des sucs que les racines puisent dans le sol et répandent dans toutes les parties d’un végétal
+jument||f|33|Femelle du cheval
+faisable|||34|Qui peut se faire ; qui n’est pas impossible
+déclarer coupable
+miniature||f|36|Lettrine ornée, tracée au vermillon, qui forme l’en-tête des chapitres d’un manuscrit ou d’un missel
+pré||m|44|Champ où pousse de l’herbe (naturelle ou cultivée), où l’on recueille du foin, ou qui sert au pâturage
+officieux|||31|Qui est prompt à rendre de bons offices, serviable
+fil||m
+adaptateur||m

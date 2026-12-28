@@ -1,0 +1,49 @@
+# Arma y prueba el juego y la app de Android. La página solo se publica desde main.
+name: Pruebas
+on:
+  push:
+    paths-ignore: ["docs/**", "**.md"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pruebas-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  juego:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm run -s construir && npm run -s prueba
+      - uses: actions/upload-artifact@v4
+        with: { name: juego, path: dist/, include-hidden-files: true, retention-days: 7 }
+  android:
+    needs: juego
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.14.3" }
+      - run: npm run -s construir && gradle -p android assembleRelease
+  pagina:
+    if: github.ref == 'refs/heads/main'
+    needs: juego
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.p.outputs.page_url }}" }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: juego, path: dist }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist/web }
+      - id: p
+        uses: actions/deploy-pages@v4

@@ -324,6 +324,7 @@ razón||f|54|La facultad de la mente humana mediante la cual se distingue de la 
 dicho||m|54|Frase familiar, concisa y descriptiva, que en ocasiones puede ser graciosa y contener rimas de la tradición popular
 forma||f|58|Apariencia, figura, disposición, configuración, silueta o estructura externa y visible de algo
 desarrollo||m
+corazón||m|52|Órgano de los animales que se ocupa de bombear la sangre
 acta|||42|Documento formal que testifica por escrito lo ocurrido, determinado, tratado o pactado en una junta
 cerrar|||46|Colocar o modificar algo para evitar su apertura
 cerca
@@ -364,7 +365,6 @@ programa||m|54|Determinada serie de actividades o acciones a realizarse
 realmente|||53|En realidad; de manera real, efectiva o veraz
 corriente||f|46|Masa de gas o líquido que tiene un movimiento diferente al fluido que lo rodea
 actual|||52|Relativo al tiempo presente
-
 aquí|||58|En la proximidad del que habla o comunica
 ejemplo||m|55|Hecho u acción que demuestra y facilita el entendimiento de una idea, definición o regla
 experiencia||f
@@ -392,7 +392,6 @@ bocado||m|33|Cantidad de alimentos u otra materia que aproximadamente cabe en un
 acción||f|51|Acto de llevar a cabo algo; desgaste de energía que produce unos resultados
 yo||m
 claro|||55|De tono cromático poco subido
-coraje||m|42|Fuerza del ánimo para enfrentar problemas o dificultades, en especial los que ponen en riesgo la propia integridad
 principal|||52|Primero en rango, importancia o jerarquía dentro de un conjunto
 diversión||f|41|Acción de divertir, divertirse, recrearse o entretenerse. Pasar el tiempo de forma muy agradable
 divertido|||46|Alegre, festivo y de buen humor
@@ -402,10 +401,8 @@ madre||f|54|Progenitora de sexo femenino
 carretera||f|46|Vía de dominio y uso público, proyectada y construida fundamentalmente para la circulación de vehículos
 costar|||38|Tener un valor en dinero
 cortar|||44|Separar un objeto en dos partes mediante un cuchillo u otro objeto cortante
-echar|||45|Impulsar o empujar algo hacia algún lugar
 campo||m|52|Región rural
 plano||m|45|Sucesión de puntos
-multa||f|43|Sanción económica que la autoridad hacendaria impone a los contribuyentes que en alguna forma han infringido la ley
 reposo||m|37|Acción o efecto de reposar o de reposarse
 descansar|||42|Interrumpir el trabajo, dejar de trabajar
 verano||m|49|Estación del año, entre la primavera y el otoño, que se da en latitudes más altas que las marcadas por los trópicos
@@ -432,7 +429,7 @@ incluir|||44|Poner una cosa dentro de otra dentro de sus límites
 similar|||48|Que tiene características comunes
 período||m|48|Tiempo que abarca toda la duración de una cosa
 posición||f|50|Lugar, ubicación
-vinilo||m|35
+récor||m
 cuenta||f|58|Acción o efecto de contar
 envejecerse
 club||m|50|Asociación fundada en torno a un interés común, especialmente deportivo o social
@@ -477,7 +474,7 @@ abajo|||50|Hacia un lugar o parte inferior, o en un lugar o parte inferior
 romperse|||34|Romper (uso pronominal de ...)
 resultado||m|51|Efecto de una acción, de un hecho o de un cálculo
 capacitación||f
-condiciones
+término||m|49|Último punto hasta donde llega una cosa
 oír|||43|Percibir sonidos con el oído
 fuerza||f|52|Lo que es capaz de realizar grandes cambios en una persona o en una cosa
 
@@ -547,7 +544,6 @@ imagen||f|52|Representación visual de una cosa
 cantidad||f|52|Todo lo que es capaz de aumentar o disminuir y que puede medirse o numerarse
 conducir|||43|Llevar₁, transportar₁ de una parte a otra
 comer|||51|Ingerir o tomar alimentos
-fieltro||m|28
 tamaño||m|48|Espacio tridimensional que ocupa la forma de un ser vivo o de una cosa
 rápido|||50|Que se mueve a gran velocidad o rapidez
 medio
@@ -582,7 +578,6 @@ número||m
 original
 papel||m|52|Material poroso, elaborado a partir de la pulpa de las fibras de diversos vegetales, y utilizado como soporte para la…
 perro||m|49|Variedad doméstica del lobo de muchas y diversas razas, compañero del hombre desde tiempos prehistóricos
-etapa||f|47|Tramo de vereda o camino en una trayectoria determinada
 serio|||50|Que se comporta con gravedad y circunspección
 lengua||f|49|Órgano ubicado en el interior de la boca de personas y animales, con ella se percibe el sentido del gusto y se…
 sangre||f|50|Líquido rojo viscoso que circula por venas y arterias de los animales superiores, llevando el oxígeno a las células del…
@@ -593,7 +588,6 @@ genial|||48|Concerniente al genio o carácter
 decisión||f|50|Determinación, resolución, transacción de una controversia, fallo, sobre algo que se discute
 disfrutar|||46|Percibir o gozar los productos y utilidades de una cosa
 situación||f|53|Manera, forma de estar situado, localizado
-registrar|||40|Inspeccionar algún objeto
 añadir|||42|Incorporar, adicionar o agregar un elemento a un conjunto o a otra cosa
 artículo||m|54|Cada una de las partes en que se divide un escrito
 tecnología||f
@@ -626,7 +620,6 @@ probable|||47|Que se puede probar
 moderno|||44|Que pertenece a una época reciente o actual
 regreso||m|47|Acción o efecto de regresar
 morir|||48|Llegar al fin de la vida propia. Dejar de estar vivo
-dado||m|52|Pequeño objeto con forma de cubo cuyas seis caras están marcadas con puntos que representan los números del uno al seis…
 hija||f|51
 cama||f|49|Mueble que sirve para recostarse sobre él para dormir, generalmente consiste de un armazón que soporta un colchón…
 voz||f|52|Sonido producido por las cuerdas vocales del hombre
@@ -698,18 +691,14 @@ río||m|51|Corriente de agua de caudal importante que discurre por tierra desde 
 respeto||m|50|Reconocimiento que uno hace de las cualidades superiores de una persona, tales como su posición social o moral, que se…
 liberación||f
 oficial|||52|Militar con grado superior al suboficial
-bastón||m|36|Vara o palo, generalmente de madera con empuñadura y contera, usada para apoyarse al caminar
+plantilla||f|40|Suela sobre la cual los zapateros arman el calzado
 código||m|50|En la teoría de la comunicación, es el conjunto de rasgos que tiene el mensaje para que pueda ser entendido por el…
-pico||m|44|Estructura óseo-vascular que cubre la boca y nariz de las aves, adaptada a sus hábitos alimentarios
 extraño
 aumentar|||46|Hacer más grande una cantidad, número, extensión, volumen, importancia o magnitud
 incremento||m
 legal|||49|Propio de o relacionado con la ley
-cubierta||f|44|Lo que se pone encima de algo para protegerlo o taparlo
-esconder|||39|Ocultar, apartar de la vista con algún fin
 elección||f|48|Acción o efecto de elegir
 parecer|||48|Tener cierto aspecto o apariencia; verse o ser considerado de determinada manera
-rellenar|||34
 álbum||m|44|Libro o carpeta cuyas hojas contienen marcos para añadir imágenes tales como fotografías o láminas
 estudiante||mf
 depósito||m|42|Contrato por el que se entrega a una persona un bien para que lo guarde y custodie con obligación de restituirlo…
@@ -747,6 +736,7 @@ trato||m|47|Efecto y acción de tratar o convenir
 campaña||f|51|Extensión campestre llana, en contraposición al monte
 cruz||f|49|Figura formada por dos líneas o barras perpendiculares
 pasar
+crédito||m|47|Deuda que alguno tiene a su favor
 sierra||f|45|Herramienta que sirve para cortar madera u otros materiales
 región||f|52|Gran división administrativa de una nación
 enorme|||48|Grande en exceso
@@ -758,12 +748,11 @@ viajar|||46|Desplazarse de un sitio a otro, en especial si la distancia es aprec
 viaje||m|51|Acción o efecto de viajar
 velocidad||f|48|Cantidad de espacio que se recorre por unidad de tiempo
 hielo||m|44|Estado sólido del agua
-contento|||44|Gustoso, alegre, satisfecho
-materia||f
 individuo||m|44|Persona, considerada separadamente de los demás
 mensaje||m|51|Acción o encargo de decir algo, o bien llevar una cosa
 interesante
 previo|||44|Que está, es u ocurre primero o delante en el tiempo o en sucesión; que antecede, que va antes
+feria||f|44|Conjunto de instalaciones recreativas que se montan, generalmente al aire libre, para celebrar un evento especial
 gota||f|40|Volumen pequeño de agua u otro líquido delimitado casi completamente por superficies libres y generalmente con forma…
 considerar
 no poder
@@ -777,12 +766,10 @@ ayuda
 verdad||f|57|Conformidad de las cosas con el concepto que de ellas forma la mente
 bajar|||46|Ir a un lugar más bajo que el inicial
 asombroso|||37|Que produce o causa espanto, susto o gran admiración
-castellano
 minuto||m|47|Cada una de las sesenta partes en que se divide la hora, a su vez dividido en sesenta segundos
 naturaleza||f
 completar|||42|Hacer que algo llegue hasta su plena realización, que quede cabalmente terminado
 visita||f|49|Acción y efecto de acudir a un sitio
-escalera||f|41|Construcción formada por una serie de escalones, permitiendo al usuario desplazarse entre los distintos planos de un…
 vender|||46|Transferir la propiedad de algo o prestar un servicio a cambio de un precio o pago
 oscuridad||f|43|Falta de claridad o de luz que dificulta la visibilidad de las cosas
 nota||f|51|Señalización para facilitar el reconocimiento de algo o para darlo a conocer
@@ -803,7 +790,6 @@ movimiento||m
 programar|||37|Organizar con anticipación las actividades, partes o contenidos de un evento o serie de eventos, detallando su…
 súper|||45|Que es superior, de lo mejor, buenísimo
 recoger|||43|Volver a tomar una cosa
-acelerarse
 almacenar|||37|Guardar o poner (algo), mientras no está en uso, en un lugar destinado para ello (por ejemplo un almacén, una bodega o…
 
 cargar|||42|Juntar y disponer los objetos sobre una persona o animal para su transporte
@@ -846,7 +832,6 @@ líder||mf|49|Persona que, en un grupo organizado, toma las decisiones y dirige 
 bar||m|45|Establecimiento comercial para la venta de bebidas, especialmente alcohólicas, para consumo en el local
 anual|||46|Que sucede o se repite cada año
 foco||m|40|Punto físico en el que convergen los rayos de luz reflejados o refractados por una lente o espejo
-
 batalla||f|48|Escaramuza en una guerra
 regla||f|45|Norma a la que debe ajustarse la conducta humana, en la práctica de la vida, el ejercicio de una ciencia, arte, oficio…
 mandar|||44|Dar órdenes a un subalterno o súbdito
@@ -861,8 +846,6 @@ piso||m|48|Acción o efecto de pisar
 título||m
 llegar a
 exitoso|||40|Que tiene éxito y buena fama
-entrelínea||f
-feria||f|44|Conjunto de instalaciones recreativas que se montan, generalmente al aire libre, para celebrar un evento especial
 dejar caer
 recorrido||m|44|Distancia total de un tramo o trayecto
 positivo|||46|Que no da lugar a dudas
@@ -878,7 +861,6 @@ maravilla||f|42|Acontecimiento o cosa impresionante que provoca admiración
 baile||m|45|Acción o efecto de bailar
 bailar|||44|Mover el cuerpo de forma rítmica, generalmente acompañado de música
 amo||m|48|Hombre que está a la cabeza o a cargo de algo, especialmente de una casa, hacienda. animal o familia
-acción||f
 acceso||m|50|Acción de llegar, entrar o acercarse
 peor|||52|Comparativo irregular de malo
 fin de semana||m
@@ -886,9 +868,7 @@ civil
 alguien
 profesional||mf
 defensa||f|51|Acción o efecto de proteger algo contra una ofensiva o daño
-triunfo||m
 importante
-abanico||m|36|Instrumento, a modo de una lámina de material ligero, usada para mover el aire
 playa||f|47|Arenal o pedregal costero y más o menos llano
 aprendizaje||m
 esfuerzo||m|49|Empleo de la fuerza física o mental para hacer algo
@@ -924,7 +904,7 @@ comisión||f|50|Acción de cometer
 escena||f|48|El sitio o tablado donde representan los actores
 cerrado|||45|cerrado ¦ plural: cerrados ¦ femenino: cerrada ¦ femenino plural: cerradas
 daño||m|49|Acción o efecto de dañar
-contento
+contento|||44|Gustoso, alegre, satisfecho
 alguna vez
 coche||m|47|Carruaje con dos o, más comúnmente, cuatro ruedas, destinado al transporte de personas que pueden ir cómodamente…
 profesor||m|50|Persona que enseña una disciplina específica en el nivel secundario o superior
@@ -981,6 +961,7 @@ activo|||45|Que es capaz de causar efecto o ser fuente de acciones
 oficina||f
 sentido||m
 costa||f|50|Región de tierra seca fronteriza con el mar o, por extensión, con una masa de agua (río, lago, etc.)
+stock||m|38
 pie||m|49|Miembro del cuerpo que se encuentra al final de las piernas y debajo del tobillo
 temple||m|36|Condición de la atmósfera o estado del ambiente, con referencia al grado de calor, frío, sequedad o humedad, etc
 masa||f|46|Sustancia blanda que puede fácilmente moldearse, y que es producida de la mezcla de líquidos y polvos
@@ -1273,7 +1254,8 @@ reacción||f|46|Hecho o acción que se opone o resiste a otra, obrando en sentid
 
 existir|||44|Tener realidad; ser real o verdadero; tener existencia
 deporte||m|47|Cualquier actividad en la que se sigue un conjunto de reglas, con frecuencia llevada a cabo con afán competitivo
-corazón||m|52|Órgano de los animales que se ocupa de bombear la sangre
+victoria||f|50|Hecho de vencer o triunfar en una batalla o competición (sobre un contrario o una fuerza o tendencia no deseada)
+corazón||m
 mencionar|||44|Hacer mención o referencia de una persona o de una cosa
 medicina||f|47|Arte o ciencia de la prevención, el alivio y la curación de las enfermedades de las personas
 puerto||m|51|Lugar abrigado de la costa que permite que los barcos acosten con seguridad y puedan proceder a labores de carga y…
@@ -1496,6 +1478,7 @@ bosque||m|46|Terreno cubierto por árboles y otra vegetación
 camión||m|42|Vehículo de cuatro o más ruedas, con una cabina delantera y un espacio abierto o cerrado atrás, para acarrear grandes…
 debate||m|48|Discusión de diversas posturas u opiniones, especialmente si son opuestas o contrapuestas
 fuga||f|42|Acción o efecto de fugarse o de huir apresuradamente
+fase||f|46|Cada uno de los diversos aspectos que presenta un fenómeno natural o una cosa, doctrina, proceso, etc
 tarde
 conflicto||m|47|Batalla, combate, lucha, pelea
 discusión||f
@@ -1642,7 +1625,7 @@ posibilidad||f
 independencia||f
 definición||f
 sentencia||f|46|Frase que supone una enseñanza
-echar
+echar|||45|Impulsar o empujar algo hacia algún lugar
 rama||f|43|Partes del árbol que nace en el tronco y de las que surgen, hojas, flores y frutos
 amigo
 defecto||m|42|Falla en la forma, o constitución de algo
@@ -1758,7 +1741,7 @@ desconocido
 fuerte
 merecer|||35|Ser digno de aprecio, valor, reconocimiento o atención. Tener mérito (para algo)
 crudo|||40|Se dice del alimento que no ha sido sometido a la acción del fuego o del calor, para obtener un alimento más fácil de…
-registrar
+registrar|||40|Inspeccionar algún objeto
 altura||f|48|Distancia vertical de un punto a la base, longitud vertical
 sombrero||m|41|Prenda de vestir que protege y adorna la cabeza
 proteína||f|38|Cadena de aminoácidos, parte esencial de células y virus. Una de las tres clases principales de alimentos
@@ -1786,7 +1769,7 @@ sufrimiento||m
 alquilar|||38|Pactar la cesión de derechos sobre un bien o servicio de manera temporal a cambio de un pago regular
 estructura||f
 cargar
-condenar|||38|Pronunciar el juez sentencia imponiendo pena
+condenar
 reemplazar
 postura||f|44|Pose o posición del cuerpo
 pila||f|40|Conjunto de cosas puestas unas sobre otras
@@ -1927,7 +1910,7 @@ ganar
 bolsillo||m|43|Bolsa pequeña, ubicada en algunas prendas de vestir, que se usa para guardar cosas
 en vez de
 dedo||m|45|Cada uno de los apéndices en que termina la mano
-esconder
+esconder|||39|Ocultar, apartar de la vista con algún fin
 mojado|||38|Que está impregnado por algún líquido
 guitarra||f|43|Instrumento músico de cuerda, que se compone de una caja de madera, a modo de óvalo estrechado por el medio, con un…
 agudo|||37|Que tiene punta, filo, corte, etcétera
@@ -2285,7 +2268,7 @@ iniciativa||f
 comodidad||f|40|Calidad o cualidad de cómodo
 minoría||f|41|Grupo numérico que representa un pequeño porcentaje sobre el conjunto total
 aspecto||m|47|Apariencia externa de un ser
-cubierta||f
+cubierta||f|44|Lo que se pone encima de algo para protegerlo o taparlo
 riel||f|30|Barra pequeña de metal en bruto
 reparar|||40|Volver a poner en buen estado
 monumento conmemorativo||m
@@ -2402,6 +2385,7 @@ preparación||f
 queja||f|43|Manifestación de pena, dolor o sentimiento
 inscripción||f
 exposición||f
+
 como sea
 ocho|||49|Siete y uno
 mañana
@@ -3013,7 +2997,7 @@ traumatismo||m
 tragedia||f|43|Tipo de drama (obra de teatro) en que el personaje principal sufre las consecuencias funestas de un sino o destino…
 patrulla||f|38|Grupo de guardias, soldados u otros agentes del orden que recorren periódicamente una zona para vigilarla
 significativo
-escalera||f
+escalera||f|41|Construcción formada por una serie de escalones, permitiendo al usuario desplazarse entre los distintos planos de un…
 judicial|||48|Concerniente a la administración de justicia
 adoptar|||42|Llevar a cabo una adopción, el acto de recibir a alguien en una relación de parentesco (como hijo o pariente propios)…
 exploración||f
@@ -3087,7 +3071,6 @@ bruja||f|39|Mujer a la que se le atribuyen poderes mágicos y sobrenaturales, en
 sustituir|||39|Poner una cosa o persona en lugar de otra
 patata||f|35|Planta herbácea, caducifolia, de la familia de las solanáceas, de tallo erecto o decumbente de hasta 1 m de largo…
 preferencia||f
-sofá||m|40|Parte del mobiliario usada como asiento confortable
 anónimo|||39|Que no lleva nombre
 
 armonía||f|41|Adecuada proporción y buena correlación de unas cosas con otras
@@ -3474,7 +3457,7 @@ emisión||f|43|Acción o efecto de emitir
 instructor||m
 tinta||f|40|Sustancia fluida, más o menos viscosa, dotada de pigmentos que se aplica para escribir, imprimir o pintar
 notable|||43|Digno de nota, de ser tomado en consideración
-caña||f|41|Tallo hueco y nudoso característico de algunas gramíneas y otras plantas morfológicamente similares, como los juncos…
+caña||f
 miserable|||40|Que está en una condición o situación de pobreza, miseria, carencia o necesidad, especialmente económica
 concentrarse [with en]
 hostil|||38|Que es enemigo o contrario
@@ -3775,7 +3758,7 @@ generador||m|38
 rebanada||f|29
 toalla||f|38|Trozo de tela absorbente cuyo uso principal es secar la humedad del cuerpo humano mediante el contacto directo
 onda||f
-vinilo||m
+vinilo||m|35
 rebelión||f|41|Acción o efecto de rebelarse
 acusador||m|30
 camping||m|34|Campamento ubicado en lugares agrestes, fuera de la urbe
@@ -4276,6 +4259,7 @@ certeza||f
 
 barbero||m|33|Persona cuya ocupación es afeitar, cortar y acondicionar la barba o el cabello
 gavilán||m|29|Ave del orden de las rapaces, de unos tres decímetros de largo desde el pico a la extremidad de la cola, con plumaje…
+tapa||f|41|Pieza utilizada para cubrir un recipiente
 dial||m|32|Superficie circular graduada por donde se mueve una aguja e indica el valor de una determinada magnitud a medir
 deseo||m
 submarino||m|38|Embarcación diseñada para navegar debajo del agua
@@ -4291,6 +4275,7 @@ huir|||42|Alejarse deprisa de un peligro
 patata
 podrido|||36|Echado a perder
 gema||f|33|Cualquier piedra preciosa
+sofá||m|40|Parte del mobiliario usada como asiento confortable
 eclipse||m|37|Hecho en el que la luz procedente de un cuerpo celeste es bloqueada por otro
 regular
 carpintero||m
@@ -4371,6 +4356,7 @@ explorador||m
 verbal|||38|Que pertenece o concierne a la palabra, o la emplea
 salpicadura||f
 correspondencia||f
+echar
 gubernamental
 terapéutico
 mirar
@@ -4500,6 +4486,7 @@ premisa||f|38|Principio por el cual se logran inferencias y alcanzan conclusione
 reciclaje|||36|Proceso cuyo objetivo es convertir desechos o residuos en nuevos productos o en materia prima para su posterior…
 métrica||f|33|Arte que trata de la medida o estructura de los versos, de sus clases y de las distintas combinaciones que con ellos…
 contable||mf|36|persona que lleva libros de contabilidad
+caña||f|41|Tallo hueco y nudoso característico de algunas gramíneas y otras plantas morfológicamente similares, como los juncos…
 teñir|||29
 congregación||f
 duquesa||f|36
@@ -4733,7 +4720,7 @@ hundimiento
 detallista
 audición||f|36|Acción o efecto de oír
 en ejercicio
-plantilla||f|40|Suela sobre la cual los zapateros arman el calzado
+plantilla||f
 taza||f
 observatorio||m
 estufa||f|35|Implemento utilizado para calentar una habitación, que funciona quemando algún tipo de combustuble
@@ -5198,3 +5185,16 @@ circunstancia||f
 absorción||f|37|Acción y efecto de absorber, acción por la cual un líquido penetra un cuerpo cualquiera
 acusación||f|41|Acción o efecto de acusar o de acusarse
 nieta||f|37
+astronauta||mf
+carmín||m|27
+esmeralda||f|36|Piedra preciosa formada por silicato de aluminio y berilio, de fórmula Be₃Al₂(SiO₃)₆, de color verde debido al óxido de…
+castaño||m|37|Árbol robusto de la familia de las fagáceas de tronco grueso, con corteza lisa al principio y agrietada al envejecer
+savia||f|31|Líquido que corre por los vasos de las plantas portando los elementos y sustancias necesarias para su desarrollo
+yegua||f|34|Hembra adulta del caballo
+factible|||36|Posible de hacerse
+condenar|||38|Pronunciar el juez sentencia imponiendo pena
+miniatura||f|36|Modelo a escala reducida de un objeto real
+prado||m|40|Terreno donde se deja crecer o se siembra la hierba para que paste el ganado
+extraoficial
+estambre||m
+adaptador||m|31|Dícese de quién o lo qué adapta

@@ -324,6 +324,7 @@ causa||f
 ditado||m|39|ato de alguém escrever aquilo que se fala
 forma||f|58|aparência externa
 desenvolvimento||m
+coração||m|53|órgão muscular que bombeia o sangue de certos animais
 ata||f|39|registro escrito do que se passou em uma reunião
 fechar|||47|cerrar com chave, aldraba, tranca ou outro meio; encerrar; rematar
 próximo
@@ -364,7 +365,6 @@ programa||m|55|série de comandos a serem seguidos por um computador
 na verdade
 corrente||f|46|fluxo (de água, eletricidade, etc)
 corrente
-vitória||f|51|ato ou efeito de vencer
 aqui|||62|lugar onde situa-se o interlocutor
 exemplo||m|54|descrição de um caso particular que ilustra e facilita o entendimento de uma regra geral
 experiência||f
@@ -392,7 +392,6 @@ bocado||m|41|porção de alimento que se mete na boca de uma só vez
 ação||f|52|efeito de atuar
 si-próprio||m
 claro
-bondade||f|40|qualidade do que é bom, bem
 principal
 diversão||f|43|mudança de direção, desvio
 divertido|||42|alegre
@@ -402,10 +401,8 @@ mãe||f|57|mulher que tem ou teve filhos, naturais ou adotivos
 estrada||f|49|via terrestre por onde passam veículos ou pessoas:
 custar|||40|ser adquirido pelo preço de
 cortar|||46|separar ou dividir por meio de corte
-despedir|||37|terminar unilateralmente (um empregador) o contrato de trabalho de um empregado
 campo||m|53|região fora da cidade
 planta||f|45|qualquer ser vivo do reino dos vegetais
-multa||f|43|ato ou efeito de multar
 repouso||m|38|ato ou efeito de repousar, descanso
 descansar|||43|proporcionar descanso a; livrar de fadiga:
 verão||m|50|estação do ano posterior à primavera e que antecede o outono
@@ -432,7 +429,7 @@ incluir|||44|inserir, pôr, colocar para dentro
 parecido|||43|que se parece; semelhante
 período||m|52|intervalo de tempo decorrido entre dois momentos, acontecimentos ou datas
 posição||f|51|lugar, localização no espaço
-vinil||m|36|radical derivado do hidrocarboneto eteno pela retirada de um átomo de hidrogênio
+registro||m|47|ação de registar (registrar)
 conta||f|56|qualquer operação de aritmética
 envelhecer
 clube||m|51|grupo de pessoas que se reúnem para estudo, diversão, jogos, esportes, etc
@@ -547,7 +544,6 @@ figura||f|47|formato exterior de um corpo
 quantidade||f
 conduzir|||42|servir de condutor
 comer|||51|consumir como alimento
-feltro||m|26
 tamanho||m|49|grandeza
 rápido|||51|que anda depressa
 médio|||50|que está a meio caminho entre dois extremos
@@ -582,7 +578,6 @@ certo
 original
 papel||m|53|folha ou lâmina delgada feita de substâncias de origem vegetal que serve para escrever, imprimir, embrulhar, etc
 cão||m|45|animal mamífero, carnívoro e quadrúpede da família dos canídeos; Canis familiaris
-fase||f|50|cada uma das aparências que a Lua nos apresenta
 sério|||52|que demonstra profundo pensar
 língua||f
 sangue||m|49|líquido vermelho que circula pelos vasos sanguíneos
@@ -593,7 +588,6 @@ legal|||53|de acordo com a lei
 decisão||f|52|ação ou resultado de decidir
 aproveitar
 situação||f|52|ação ou efeito de estar situado
-registrar|||41|anotar fatos por escrito; efetuar lançamentos em livros públicos
 acrescentar
 artigo||m|52|palavra que precede os substantivos para os determinar
 tecnologia||f
@@ -626,7 +620,6 @@ provável|||45|diz-se daquilo que pode ser ou pode acontecer
 moderno|||44|relativo ao passado mais próximo ou à atualidade:
 volta||f
 morrer|||51|perder a vida; falecer
-dado||m|50|poliedro, geralmente um cubo, com faces numeradas ou marcadas usado em alguns jogos
 filha||f|53|mulher ou fêmea que foi gerada pela mãe e concebida pelo pai
 cama||f|50|móvel, normalmente plano e macio, usado para dormir
 voz|||52|som produzido pelas cordas vocais
@@ -698,18 +691,14 @@ rio||m|57|curso por onde passa água doce continuamente (ou durante épocas espe
 respeito||m|52|ato ou efeito de respeitar, atitude de consideração
 libertar|||41
 oficial||mf
-cajado||m|31|amparo de pastor, geralmente com a ponta superior em arco; bordão:
+pessoal||m|53|conjunto de pessoas que trabalham num serviço ou num estabelecimento
 código||m|50|norma de conduta
-picareta||f|29|espécie de ferramenta usada em escavações
 estrangeiro
 aumentar|||48|tornar maior, ampliar:
 aumento||m|50|ato ou efeito de aumentar; ampliação
 jurídico|||42|relativo ao sistema de leis e instituições que formam o poder judiciário
-tampa||f|40|peça com que se tapa uma panela, um vaso, uma caixa, etc
-esconder
 eleição||f|48|processo de escolha dos dirigentes de um país ou instituição através do voto de seus cidadãos ou membros; pleito
 parecer|||47|ter ares, aspecto de; dar a impressão de ser; aparentar
-entupir|||27
 álbum||m|48|tipo de livro onde se colocam fotos
 estudante||mf|46|aquele ou aquela que estuda
 depósito||m|42|ato ou efeito de depositar
@@ -747,6 +736,7 @@ tratamento||m
 campanha||f|51|acampamento de tropas
 cruz||f|48|símbolo formado por dois planos, normalmente linhas, um orientado horizontalmente e outro na vertical, cruzando-se e…
 atravessar
+crédito||m|46|fé; convicção íntima da verdade de alguma coisa
 serra||f|48|instrumento de lâmina de aço dentada e comprida para cortar madeira e outros materiais
 região||f|55|território, área
 enorme|||48|desviado de norma
@@ -758,12 +748,11 @@ viajar|||47|ir de um lugar para outro, geralmente distante
 viagem||f|51|ato de ir de um lugar a outro relativamente afastado
 velocidade||f
 gelo||m|46|água em estado sólido, cristalizada, por estar em temperatura muito baixa
-satisfeito
-conteúdo||m|51|aquilo que está contido ou encerrado em alguma coisa
 indivíduo||m|45|pessoa, ou animal, considerada isoladamente
 mensagem||f|52|uma comunicação que contém alguma informação, notícia, pedido, conselho, etc. enviada por algum meio de comunicação
 interessante
 prévio|||38|dito ou feito antes de algo; antecipado; anterior; preliminar
+feira||f
 gota||f|40|fragmento globular de um líquido
 considerar
 não pode
@@ -777,12 +766,10 @@ socorro|||47|expressa pedimento de ajuda em um estado de emergência
 verdade||f|56|condição daquilo que corresponde à realidade
 descer|||42|ir ou passar de um lugar mais alto para um lugar mais baixo
 surpreendente
-castelão|||33|dono de castelo, habitante de castelo
 minuto||m|46|período de tempo correspondente a 60 segundos
 natureza||f|50|o mundo material, especialmente aquele que cerca o homem e existe independentemente das atividades humanas
 terminar|||47|acabar, encerrar, chegar ao fim
 visita||f|50|ato de visitar (ida a algum lugar com o fim de encontrar alguém, conhecer esse lugar ou realizar algum tipo de inspeção…
-straight||m|32
 vender|||47|trocar algo (por exemplo, produtos e/ou ativos) por dinheiro com alguém
 escuro||m|44|local não iluminado
 nota||f|50|papel-moeda
@@ -803,7 +790,6 @@ movimento||m|52|ato ou efeito de mover(-se)
 programar|||34|fazer o programa de, planejar, projetar
 súper
 colher
-correr
 guardar|||44|manter algo em um local que se julga protegido para poder ter acesso posteriormente; conservar, proteger
 carga||f|46|o que pode ser ou é transportado por pessoas, animais ou veículos
 carregar|||44|meter carga em ou sobre
@@ -846,7 +832,6 @@ líder||m|50|chefe, dirigente
 bar||m|46|dependência de hotel, de restaurante, de estabelecimento onde se vendem bebidas normalmente com um balcão
 anual|||46|que ocorre de ano em ano
 foco||m|48|nitidez de uma imagem
-crédito||m|46|fé; convicção íntima da verdade de alguma coisa
 batalha||f|48|combate entre exércitos, armadas ou esquadrilhas
 lei||f
 governar|||40|regular o andamento de
@@ -861,8 +846,6 @@ piso||m|41|modo de pisar ou andar
 diploma||m|42|título ou documento oficial com que se confere um cargo ou habilitações de alguém
 chegar|||54|pôr em contato
 conseguido
-espaçamento entre linhas||m
-feira||f
 largar|||41|deixar escapar (o que se tem na mão), soltar
 passeio||m|44|ato ou efeito de passear
 positivo|||44|verdadeiro
@@ -878,7 +861,6 @@ maravilha||f|43|ação, indivíduo, acontecimento natural ou qualquer coisa que 
 dança||f|48|arte que consiste em movimentos do corpo, geralmente em sintonia com uma música
 dançar|||46|mover-se ritmadamente ao som de uma música
 mestre||m|48|pessoa que domina um ofício, atividade ou conhecimento
-ação||f
 acesso||m|53|entrada (de), passagem (para)
 pior|||51
 final de semana
@@ -886,9 +868,7 @@ civil
 alguém
 profissional||mf
 defesa||f|51|ato ou efeito de defender
-trunfo||m|31
 significativo
-leque||m|36|ventarola que se abre e se fecha pela sobreposição das suas varetas
 praia||f|51|faixa de terra que é coberta pelo mar quando acontece a maré cheia e que é descoberta quando acontece a maré baixa
 aprendizagem||f
 esforço||m|47|o fato de exercer seus poderes físicos ou mentais
@@ -981,6 +961,7 @@ ativo|||43|diligente, expedito
 agência||f|49|função ou escritório do agente
 significado||m
 costa||f|50|interface entre o mar e a terra
+estoque||m|38|espécie de espada comprida e reta, com lâmina triangular ou quadrangular, que só fere na ponta
 pé||m
 tempo||m
 massa||f|50|substância pastosa, densa
@@ -1273,6 +1254,7 @@ reação||f|47|ação provocada em razão de uma outra anteriormente ocorrida
 a priori
 existir|||45|ter existência, ser real
 esporte||m|47|conjunto de exercícios físicos praticados com método, individualmente ou em equipe
+vitória||f|51|ato ou efeito de vencer
 caroço|||32|semente de um fruto
 mencionar|||41|referir brevemente a algo, nomear
 remédio||m|43|qualquer coisa que seja utilizada na cura ou atenuamento de algum problema
@@ -1496,6 +1478,7 @@ fronteira||f|48|parte extrema de uma área, região etc., a parte limítrofe de 
 caminhão||m|43|carro grande geralmente utilizado no transporte de cargas; camião
 debate||m|46|discussão
 escape||m|39|ato ou efeito de escapar; escapamento
+fase|||50|cada uma das aparências que a Lua nos apresenta
 tarde
 conflito||m|46|guerra
 discussão||f
@@ -1758,7 +1741,7 @@ desconhecido
 alto
 merecer|||38|ser digno de
 cru|||36|que não foi cozido ou não foi cozido o suficiente
-registrar
+registrar|||41|anotar fatos por escrito; efetuar lançamentos em livros públicos
 altura||f|50|comprimento de um objeto medido da base até o topo
 chapéu||m|41|cobertura com copa e aba para a cabeça de homem
 proteína||f|39|composto quaternário de carbono, hidrogênio, oxigênio e nitrogênio, que forma grandes e complexas moléculas compostas…
@@ -1877,7 +1860,7 @@ promover|||47|trabalhar em favor de, favorecer a continuidade de
 duro|||45|difícil de quebrar ou de desfazer
 mineração||f|42|ação ou efeito de minerar; exploração de minas e retirada de minérios
 contador||m|38|profissional responsável por cuidar das finanças da empresa
-pessoal||m|53|conjunto de pessoas que trabalham num serviço ou num estabelecimento
+pessoal||m
 moleiro|||24
 varejo||m|35|revista de um estabelecimento para observar extravio de direitos
 falante||mf|37|aquele que fala:
@@ -2400,8 +2383,9 @@ aposentado
 ferido|||42|magoado
 preparação||f
 queixa||f|42|ato ou efeito de queixar-se
-registro||m|47|ação de registar (registrar)
+registro||m
 exposição|||47|ato ou efeito de expor
+contente|||42|satisfeito
 tanto faz
 oito|||50
 amanhã
@@ -2852,7 +2836,7 @@ anular|||37|invalidar; declarar/tornar nulo
 examinar|||38|analisar com atenção e minúcia
 traje||m|38|roupa
 tropical|||40|do trópico
-conteúdo||m
+conteúdo||m|51|aquilo que está contido ou encerrado em alguma coisa
 patente||f|40|título que assegura a propriedade de uma invenção
 infinito
 ativar|||38|tornar ativo; fazer com que algo ou alguém funcione ou atue
@@ -3087,7 +3071,6 @@ bruxa||f|39|mulher que faz bruxarias; feiticeira; maga; mágica; vidente:
 substituir
 batata||f|42|tubérculo da batateira empregado na alimentação; nome científico: Solanum tuberosum
 preferência||f
-sofá||m|44|móvel que pode possuir braços ou encosto, em que podem sentar-se duas pessoas ou mais
 anônimo|||39|sem nome
 geleia||f|32|conserva feita de sumos ou sucos de frutas ou vegetais e cozida
 harmonia||f|41|acordo perfeito; arranjo consistente, ordenado ou agradável das partes de um todo
@@ -3775,7 +3758,7 @@ gerador||m|39|dispositivo utilizado para a conversão da energia mecânica, quí
 fatia|||37|pedaço de alimento cortado em forma de lâmina com alguma espessura
 toalha||f|40|pano apropriado para cobrir a mesa onde se come
 vibração||f|36|oscilação
-vinil||m
+vinil||m|36|radical derivado do hidrocarboneto eteno pela retirada de um átomo de hidrogênio
 rebelião||f|40|processo político-militar em que um grupo de indivíduos decide não mais acatar ordens ou a autoridade de um poder…
 promotor||m|42|aquele ou aquilo que promove ou determina
 camping||m|33
@@ -4276,6 +4259,7 @@ certeza||f|53|qualidade do que é certo
 supervisão||m
 barbeiro||m|34|indivíduo que tem por ofício barbear e/ou cortar o cabelo a homens
 gavião||m|32|designação comum às aves falconiformes, das família dos acipitrídeos e falconídeos, cosmopolitas, que, em sua maioria…
+tampa||f|40|peça com que se tapa uma panela, um vaso, uma caixa, etc
 
 apetite||m|38|vontade de comer
 submarino||m|39|barco destinado a navegar abaixo do nível das águas
@@ -4291,6 +4275,7 @@ escapar|||44|fugir de confinamento, ganhar ou reaver a liberdade
 xis
 podre|||39|que está em decomposição
 gema||f|34|parte central, amarela, do ovo das aves
+sofá||m|44|móvel que pode possuir braços ou encosto, em que podem sentar-se duas pessoas ou mais
 eclipse||m|38|fenômeno natural que consiste em um corpo celeste fazer sombra em outro
 regular
 marceneiro||m
@@ -4371,6 +4356,7 @@ explorador||m
 verbal|||37|relativo ao verbo
 chape||m|28
 correspondência||f
+demitir|||36|destituir de cargo ou emprego
 governamental
 terapêutico
 olhar de relance
@@ -4500,6 +4486,7 @@ premissa||f|36|uma proposição que ajuda a chegar numa conclusão
 reciclagem||f
 métrica||f|32|arte, na poesia, que ensina como produzir versos medidos
 contador||m
+colmo||m
 tingir|||26
 assembleia
 duquesa||f|34
@@ -5198,3 +5185,16 @@ circunstância||f
 absorção||f|37|ato ou efeito de absorver
 acusação||f|43|ato ou efeito de acusar
 neta||f|38|filha do filho ou da filha
+astronauta||mf
+carmim|||24
+esmeralda||f|36|pedra preciosa translúcida normalmente de cor verde
+castanho-avermelhado
+seiva||f|30|líquido nutritivo que circula nas plantas
+égua||f|33|fêmea do cavalo
+possível
+condenar|||36|declarar(-se) ou reconhecer(-se) culpado; imputar(-se) culpa
+miniatura||f|36|pintura ou fotografia delicada e de pequenas dimensões
+prado||m
+extraoficial
+fio||m|43|linha
+adaptador||m|30|aquele que adapta
