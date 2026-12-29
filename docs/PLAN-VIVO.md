@@ -1,6 +1,6 @@
 # Plan vivo de Palabras
 
-Estados: **Completado · En proceso · No completado · Del autor**. Versión 1.0.0, 28 de diciembre de 2026.
+Estados: **Completado · En proceso · No completado · Del autor**. Versión 1.1.0, 29 de diciembre de 2026.
 
 ## 1. Las diez fases
 No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea mejor.
@@ -22,7 +22,7 @@ No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea
 | Orden | Paso | Quién | Listo cuando |
 |---|---|---|---|
 | 1 | Jugar en celulares reales y corregir lo que duela | Autor reporta, IA corrige | Nadie se traba en los tres primeros niveles |
-| 2 | Versión `v1.0.0` en Releases con los paquetes de computador y el APK | Autor la crea; el flujo sube los paquetes | El botón de descargas entrega archivos |
+| 2 | Versión `v1.1.0` en Releases con los paquetes de computador y el APK | Autor la crea; el flujo sube los paquetes | El botón de descargas entrega archivos |
 | 3 | Nombre, enlace de donación y precio | Autor | `PREGUNTAS.md` contestado |
 | 4 | Cuenta de Google Play, productos y AdMob; prueba cerrada con 12 personas por 14 días | Autor abre, IA conecta | Una compra y un anuncio de prueba correctos |
 | 5 | Lectura nativa, una lengua por vez | Personas nativas | Cada lengua tiene quien responde por ella |
@@ -49,6 +49,7 @@ No es una línea recta: se vuelve a una fase cuando aparece una falla o una idea
 | Web gratis, abierta y con descargas | En proceso | Publicada el 28 de diciembre; faltan las descargas en Releases |
 | Edición completa para PC y tiendas de pago | Completado | `dist/completo.html` y paquetes |
 | Sin internet y con partida propia | Completado | Archivo para guardar y traer |
+| Luz, relieve, agua, atmósfera y ciclo de día y noche (29‑dic) | Completado | `src/4b-luz.js`, `ARTE.md`; falta medirlo en celulares |
 | Mundo libre sin fin y con coherencia | Completado | Semilla, nivel y repaso |
 | Accesibilidad e inclusión | Completado | Ajustes |
 | Investigar parecidos | Completado | `INVESTIGACION.md` |

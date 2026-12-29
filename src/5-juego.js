@@ -12,7 +12,7 @@ function foto(c) { return (FOTO[c] ??= new Promise((ok) => { const u = URL.creat
 function vestir(c, x = 0.5) {
   const P = PALETA[c], r = document.documentElement.style; for (const [k, v] of Object.entries({ papel: P.p, tinta: P.t, x: P.x, y: P.y, cielo: P.a, bajo: P.b })) r.setProperty('--' + k, v);
   const ti = puesto('tinta'); r.setProperty('--trazo', ti < 0 ? P.x : TELAS[ti] === P.p ? P.x : PALETA[ti].x); document.documentElement.dataset.ciudad = c; $('meta[name=theme-color]').content = P.t; puente?.barra?.(0, P.t, P.t);
-  const f = $('#fondo'); f.style.setProperty('--pos', x * 100 + '%'); if (_temaC !== c) { _temaC = c; f.style.backgroundImage = ''; foto(c).then((u) => { if (_temaC === c && u) f.style.backgroundImage = `url(${u})`; }); } const me = puesto('melodia'); musica(me < 0 ? c : me);
+  const f = $('#fondo'); f.style.setProperty('--pos', x * 100 + '%'); if (_temaC !== c) { _temaC = c; f.style.backgroundImage = ''; foto(c).then((u) => { if (_temaC === c && u) f.style.backgroundImage = `url(${u})`; }); } Luz.ir(c, x); const me = puesto('melodia'); musica(me < 0 ? c : me);
 }
 const ropa = () => ({ abrigo: puesto('abrigo'), sombrero: puesto('sombrero'), morral: puesto('morral') }); const mancha = (g, l) => errata(puesto('mancha'), g, l);
 const palabraHTML = (l, e, o = {}) => { const a = articulo(l, e), lc = S.aj.lectura || o.lec ? lectura(l, e) : ''; return `<span class="pal" lang="${l}">${a ? `<i>${a}</i>` : ''}${esc(e.w)}</span>${lc && lc !== e.w ? `<small class="lec">${esc(l === 'ja' && e.lec ? aHira(e.lec) + ' · ' + lc : lc)}</small>` : ''}`; };

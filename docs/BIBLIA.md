@@ -83,6 +83,7 @@ Tamaño del texto, alto contraste, letra más legible, menos movimiento, rueda a
 | `src/2-estado.js` | Partida, ediciones y baúl |
 | `src/3-sonido.js` | Música y efectos sintetizados, voz y micrófono |
 | `src/4-arte.js` | Ciudades y personajes dibujados con código |
+| `src/4b-luz.js` | Luz, relieve, agua, cielo y partículas (WebGL 2) |
 | `src/5-juego.js` | Rueda, tablero y ejercicios |
 | `src/6-pantallas.js` | Pantallas, tienda, ajustes y arranque |
 | `textos/*.txt` | Interfaz, historia, cartas y frases por lengua |

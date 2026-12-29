@@ -2,7 +2,7 @@
 const EDICION = document.documentElement.dataset.edicion || 'web'; // web · normal (tiendas gratis, con anuncios) · completo (de pago)
 const puente = window.AndroidBridge || null, iosP = window.webkit?.messageHandlers?.palabras || null;
 const LLAVE = 'palabras.v1'; const UIS = ['es', 'en', 'fr', 'pt', 'it', 'de', 'ru', 'ja', 'zh', 'hi'];
-const nuevo = () => ({ v: 1, ui: '', ap: '', nivel: 1, paso: 0, curso: null, tipos: 30, baul: [], puesto: {}, compras: [], lenguas: {}, postal: {}, vistos: {}, fin: false, aj: { sonido: 0.8, musica: 0.35, voz: 0.9, texto: 1, contraste: false, legible: false, quieto: matchMedia('(prefers-reduced-motion: reduce)').matches, zurda: false, barrido: false, vibrar: true, lectura: true } });
+const nuevo = () => ({ v: 1, ui: '', ap: '', nivel: 1, paso: 0, curso: null, tipos: 30, baul: [], puesto: {}, compras: [], lenguas: {}, postal: {}, vistos: {}, fin: false, aj: { sonido: 0.8, musica: 0.35, voz: 0.9, texto: 1, contraste: false, legible: false, quieto: matchMedia('(prefers-reduced-motion: reduce)').matches, zurda: false, barrido: false, vibrar: true, lectura: true, efectos: 0, cielo: 0 } });
 let S = nuevo();
 /** Acepta solo una partida con la forma correcta; lo que falte o venga raro toma su valor de fábrica. */
 function sanar(d) {
