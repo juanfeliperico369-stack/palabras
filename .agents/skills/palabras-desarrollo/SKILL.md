@@ -14,6 +14,7 @@ JavaScript sin librerías. `tools/construir.mjs` une `src/*.js` en orden alfabé
 | `src/4-arte.js` | `PALETA`, `panorama(c)`, `nilo(ropa, cara)`, `errata(color, gesto, letra)` |
 | `src/4b-luz.js` | `Luz` (WebGL 2): `relieve(c)` saca la altura del orden de dibujo; tablas por ciudad y programas en `GLSL`. Si falla, queda la imagen quieta |
 | `src/5-juego.js` | `jugarTablero(o)` y `EJ`: parejas, oido, escribe, erratas, frase y habla |
+| `src/5b-juntos.js` | `encargos`, `cuenta(que)`, `deADos`, `reto(codigo)`, `pasaporte`. Los giros viven en `jugarTablero` (`o.giro` 0–9; textos `g0`–`g9`) y se prueban con `node pruebas/giros.mjs` |
 | `src/6-pantallas.js` | Pantallas, `nivelar`, `libre`, `postal`, `baul`, `anuncio`, ajustes y arranque |
 | `textos/xx.txt` | Secciones `# ui`, `# ciudades`, `# paginas`, `# cartas` y `# frases` |
 | `web/pagina.html` | Página oficial; toma sus textos de `# ui` con `data-t` |

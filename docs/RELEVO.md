@@ -1,4 +1,4 @@
-# Relevo · Palabras 1.1.0
+# Relevo · Palabras 1.2.0
 
 ## Prompt para la IA que sigue
 
@@ -31,7 +31,7 @@ Continúas **Palabras** (`juanfeliperico369-stack/palabras`), de OneZero · Infi
 **Sigue, en este orden**
 1. Lo que reporte el autor al jugar en su celular.
 2. La página ya está publicada. Cada unión a `main` la actualiza.
-3. Versión `v1.1.0`, que el autor ya aprobó: él la crea en la página de Releases (la sesión en la nube no puede subir etiquetas). El flujo `Escritorio` le agrega los seis paquetes; el APK firmado se adjunta a mano.
+3. Versión `v1.2.0`, que el autor ya aprobó: él la crea en la página de Releases (la sesión en la nube no puede subir etiquetas). El flujo `Escritorio` le agrega los seis paquetes; el APK firmado se adjunta a mano.
 4. Compras y anuncios reales en la prueba cerrada de Google Play.
 5. Revisión nativa, una lengua a la vez.
 6. AdMob en iPhone (`ios/Palabras/Tienda.swift`, caso `anuncio`).

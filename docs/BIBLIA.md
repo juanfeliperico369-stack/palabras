@@ -28,6 +28,27 @@ Después vienen la página, la palabra del mundo, una pieza para el baúl y, en 
 | Baúl | 100 piezas: 10 ciudades × 10 clases. Cada nivel regala una |
 | Mundo libre | Tableros sin fin, en cualquier ciudad ya visitada, con una carta de Nilo al terminar |
 | Postal del día | Un tablero diario, igual para todo el mundo |
+| Giros de oficio | El tercer tramo de cada nivel, desde el 2, y uno de cada tres tableros del mundo libre cambian de regla según la ciudad |
+| Encargos | Tres al día, iguales para todos. Pagan 15, 15 y 35 tipos. No hay castigo por faltar |
+| De a dos | Un celular, turnos. Cada casilla nueva vale un punto y cada palabra de más, otro. No cuenta como avance |
+| Reto con código | Lengua + dificultad + cuatro signos (`EN1-K7QD`). El mismo código da el mismo tablero mientras no cambie el léxico |
+| Pasaporte | Un sello por ciudad que crece con el oficio: 1, 20 y 60 tableros |
+| Cuaderno para llevar | Archivo de texto con tabuladores: palabra, lectura y significado |
+
+| Ciudad | Giro | Qué cambia |
+|---|---|---|
+| Medellín | Tipos al revés | Letras en espejo, como el plomo |
+| Nueva Orleans | De oído | La pista solo suena. Sin voz en el equipo, el tablero es normal |
+| Lisboa | Marea | La rueda gira |
+| Lyon | Un mismo hilo | Una letra hallada aparece en todas sus casillas |
+| Nápoles | Sin contar | Cada palabra de más regala una letra |
+| Leipzig | Índice | Inicial y vecinas del diccionario en vez del significado |
+| Irkutsk | Deshielo | La pista se ve cuando otra palabra la toca |
+| Jaipur | Constelación | El tablero se descubre al llenarlo |
+| Suzhou | El blanco también habla | Las letras de la rueda se borran a los cinco segundos |
+| Kanazawa | Reparar con oro | Cada palabra empieza con un pedazo dorado |
+
+Destapar una letra siempre devuelve el significado, así nadie se queda trabado.
 
 **Mundo sin fin:** cada tablero nace de una semilla (lengua, ciudad y número), del nivel de quien juega y de las palabras que le toca repasar. Por eso no se repite y conserva sentido.
 
@@ -85,6 +106,7 @@ Tamaño del texto, alto contraste, letra más legible, menos movimiento, rueda a
 | `src/4-arte.js` | Ciudades y personajes dibujados con código |
 | `src/4b-luz.js` | Luz, relieve, agua, cielo y partículas (WebGL 2) |
 | `src/5-juego.js` | Rueda, tablero y ejercicios |
+| `src/5b-juntos.js` | Encargos, duelo, retos, pasaporte y exportar el cuaderno |
 | `src/6-pantallas.js` | Pantallas, tienda, ajustes y arranque |
 | `textos/*.txt` | Interfaz, historia, cartas y frases por lengua |
 | `datos/lexico/` | Léxico generado con `tools/lexico.py` |

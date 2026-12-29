@@ -2,7 +2,7 @@
 const EDICION = document.documentElement.dataset.edicion || 'web'; // web · normal (tiendas gratis, con anuncios) · completo (de pago)
 const puente = window.AndroidBridge || null, iosP = window.webkit?.messageHandlers?.palabras || null;
 const LLAVE = 'palabras.v1'; const UIS = ['es', 'en', 'fr', 'pt', 'it', 'de', 'ru', 'ja', 'zh', 'hi'];
-const nuevo = () => ({ v: 1, ui: '', ap: '', nivel: 1, paso: 0, curso: null, tipos: 30, baul: [], puesto: {}, compras: [], lenguas: {}, postal: {}, vistos: {}, fin: false, aj: { sonido: 0.8, musica: 0.35, voz: 0.9, texto: 1, contraste: false, legible: false, quieto: matchMedia('(prefers-reduced-motion: reduce)').matches, zurda: false, barrido: false, vibrar: true, lectura: true, efectos: 0, cielo: 0 } });
+const nuevo = () => ({ v: 1, ui: '', ap: '', nivel: 1, paso: 0, curso: null, tipos: 30, baul: [], puesto: {}, compras: [], lenguas: {}, postal: {}, vistos: {}, enc: { f: '', v: {}, ok: [] }, fin: false, aj: { sonido: 0.8, musica: 0.35, voz: 0.9, texto: 1, contraste: false, legible: false, quieto: matchMedia('(prefers-reduced-motion: reduce)').matches, zurda: false, barrido: false, vibrar: true, lectura: true, efectos: 0, cielo: 0 } });
 let S = nuevo();
 /** Acepta solo una partida con la forma correcta; lo que falte o venga raro toma su valor de fábrica. */
 function sanar(d) {
@@ -13,8 +13,9 @@ function sanar(d) {
   for (let c = 0; c < 10; c++) { const x = d.puesto?.[c]; if (Number.isInteger(x) && x >= -1 && x < 10) n.puesto[c] = x; }
   for (const l of Object.keys(LENGUAS)) { const q = d.lenguas?.[l]; if (!q || typeof q !== 'object') continue; const sr = {}; for (const [w, v] of Object.entries(q.sr || {})) if (w.length < 40 && Array.isArray(v) && v.length === 3 && v.every(Number.isFinite)) sr[w] = v; n.lenguas[l] = { t: ent(q.t, 0, 1e6, 0), sr, of: Array.from({ length: 10 }, (_, i) => ent(q.of?.[i], 0, 1e6, 0)) }; }
   for (const k in n.aj) if (typeof d.aj?.[k] === typeof n.aj[k]) n.aj[k] = d.aj[k]; if (typeof d.postal === 'object' && d.postal) for (const [k, v] of Object.entries(d.postal).slice(-20)) if (/^[a-z]{2}\d{4}-\d\d-\d\d$/.test(k) && Number.isFinite(v)) n.postal[k] = v;
-  const c = d.curso; if (c && c.l === n.ap && c.T && Array.isArray(c.T.palabras) && Array.isArray(c.T.rueda) && c.T.palabras.every((p) => Lexico.de(c.l).porClave.has(p.k) && p.x >= 0 && p.y >= 0 && p.x < 12 && p.y < 12)) n.curso = { l: c.l, id: String(c.id), T: c.T, hechas: Array.isArray(c.hechas) ? c.hechas.map(String) : [], vistas: Array.isArray(c.vistas) ? c.vistas.map(String) : [], ayudas: ent(c.ayudas, 0, 999, 0), extras: Array.isArray(c.extras) ? c.extras.map(String) : [] };
-  if (d.vistos && typeof d.vistos === 'object') for (const k of ['rueda', 'casilla']) if (d.vistos[k]) n.vistos[k] = 1; return n;
+  const c = d.curso; if (c && c.l === n.ap && c.T && Array.isArray(c.T.palabras) && Array.isArray(c.T.rueda) && c.T.palabras.every((p) => Lexico.de(c.l).porClave.has(p.k) && p.x >= 0 && p.y >= 0 && p.x < 12 && p.y < 12)) n.curso = { l: c.l, id: String(c.id), T: c.T, hechas: Array.isArray(c.hechas) ? c.hechas.map(String) : [], vistas: Array.isArray(c.vistas) ? c.vistas.map(String) : [], ayudas: ent(c.ayudas, 0, 999, 0), extras: Array.isArray(c.extras) ? c.extras.map(String) : [], reg: Array.isArray(c.reg) ? c.reg.map(String) : [] };
+  if (d.vistos && typeof d.vistos === 'object') for (const k of ['rueda', 'casilla', ...Array.from({ length: 10 }, (_, i) => 'g' + i)]) if (d.vistos[k]) n.vistos[k] = 1;
+  const q = d.enc; if (q && typeof q === 'object' && /^\d{4}-\d\d-\d\d$/.test(q.f) && Array.isArray(q.ok)) { n.enc = { f: q.f, v: {}, ok: [...new Set(q.ok.filter((x) => Number.isInteger(x) && x >= 0 && x < 6))] }; for (let i = 0; i < 6; i++) n.enc.v[i] = ent(q.v?.[i], 0, 99, 0); } return n;
 }
 const guardarYa = () => { try { localStorage.setItem(LLAVE, JSON.stringify(S)); } catch { /* sin espacio o en privado: se sigue jugando */ } };
 let _g = 0; const guardar = () => { clearTimeout(_g); _g = setTimeout(guardarYa, 250); };
