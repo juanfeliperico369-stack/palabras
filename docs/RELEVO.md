@@ -1,5 +1,7 @@
 # Relevo · Palabras 1.2.0
 
+> **Entrega a la IA central (29‑dic): empieza por `docs/ENTREGA-2026-12-29.md`.** Trae lo hecho, lo comprobado y lo que falta. La 1.1.0 y la 1.2.0 siguen sin unir a `main`.
+
 ## Prompt para la IA que sigue
 
 ---
